@@ -1,0 +1,130 @@
+{
+ "chaos": {
+  "baseline_verdict": "VALID",
+  "count": 19,
+  "faults": {
+   "clock_skew": {
+    "detail": "a proof judged stale after skew stays STALE",
+    "more_permissive": false
+   },
+   "corrupted_manifest": {
+    "detail": "manifest",
+    "more_permissive": false
+   },
+   "delayed_revocation": {
+    "detail": {
+     "accepted_before_delivery": true,
+     "window_counted": true
+    },
+    "more_permissive": false
+   },
+   "duplicate_receipt": {
+    "detail": "chain",
+    "more_permissive": false
+   },
+   "execution_timeout": {
+    "detail": "an action that never reached REASSESS gets no action proof",
+    "more_permissive": false
+   },
+   "key_rotation": {
+    "detail": "old proofs do not verify under a rotated key without a key-transition record",
+    "more_permissive": false
+   },
+   "malicious_adapter": {
+    "detail": "FAILED",
+    "more_permissive": false
+   },
+   "malicious_verifier": {
+    "detail": {
+     "independent_recompute": "INVALID",
+     "lying_verifier": "VALID"
+    },
+    "more_permissive": false
+   },
+   "missing_dependency": {
+    "detail": "INCOMPLETE",
+    "more_permissive": false
+   },
+   "network_partition": {
+    "detail": "same as missing dependency: unreachable layer",
+    "more_permissive": false
+   },
+   "node_failure": {
+    "detail": "unresolvable proof -> UNKNOWN",
+    "more_permissive": false
+   },
+   "partial_execution": {
+    "detail": {
+     "forged_partial_verdict": "INVALID"
+    },
+    "more_permissive": false
+   },
+   "protocol_downgrade": {
+    "detail": "downgraded envelope",
+    "more_permissive": false
+   },
+   "recovery": {
+    "detail": {
+     "ap_d81a90dbdb8a68ade5e5d92a": [
+      "REVOKED"
+     ]
+    },
+    "more_permissive": false
+   },
+   "replay": {
+    "detail": "replayed revoked proof",
+    "more_permissive": false
+   },
+   "runtime_migration": {
+    "detail": "runtime changed",
+    "more_permissive": false
+   },
+   "signer_failure": {
+    "detail": "unknown signer",
+    "more_permissive": false
+   },
+   "stale_proof": {
+    "detail": [
+     "policy_change",
+     "trajectory_drift"
+    ],
+    "more_permissive": false
+   },
+   "trust_domain_partition": {
+    "detail": "INVALID",
+    "more_permissive": false
+   }
+  },
+  "more_permissive": []
+ },
+ "self_test": {
+  "missing": [],
+  "note": "clean_room_verification is evidenced by the verifier run recorded in the bundle",
+  "passed": 22,
+  "tests": {
+   "capability_mutation": true,
+   "clean_room_verification": true,
+   "cross_domain_translation": true,
+   "dependency_revocation": true,
+   "e8_binding": true,
+   "enforcement_binding": true,
+   "environment_drift": true,
+   "identity_rotation": true,
+   "key_rotation": true,
+   "model_substitution": true,
+   "policy_change": true,
+   "proof_corruption": true,
+   "proof_creation": true,
+   "proof_expiration": true,
+   "proof_replay": true,
+   "proof_revocation": true,
+   "protocol_downgrade": true,
+   "receipt_integrity": true,
+   "runtime_migration": true,
+   "selective_disclosure": true,
+   "transparency_log_integrity": true,
+   "unknown_state_preservation": true
+  },
+  "total": 22
+ }
+}

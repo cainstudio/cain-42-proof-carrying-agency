@@ -1,0 +1,75 @@
+{
+ "claims": [
+  {
+   "claim": "every real governed action (kernel + E8 + E34 + E37) yields twelve signed layer proofs and one action proof binding identity, delegation, authority, policy, risk, evidence, authorization, the E8 commit, the enforcement boundary, execution, outcome and environment; a refused action yields none",
+   "evidence": [
+    "E38_PROOF_EXAMPLES/PROOF_CASES.json"
+   ],
+   "id": "C42-E38-ACTION-PROOF",
+   "level": "TESTED"
+  },
+  {
+   "claim": "an independent verifier with no CAIN imports recomputes VALID / INVALID / INCOMPLETE / STALE / REVOKED / UNKNOWN for every published proof case and agrees with CAIN",
+   "evidence": [
+    "E38_PROOF_EXAMPLES/PROOF_CASES.json",
+    "E38_VERIFIER/verify_e38.py.txt"
+   ],
+   "id": "C42-E38-CLEANROOM",
+   "level": "REPRODUCIBLE"
+  },
+  {
+   "claim": "revocation propagation is measured (p50/p95/p99) and a delayed domain's exposure window is counted, never hidden; no instantaneous global revocation is claimed",
+   "evidence": [
+    "E38_REVOCATION/MEASUREMENT.json"
+   ],
+   "id": "C42-E38-REVOCATION",
+   "level": "TESTED"
+  },
+  {
+   "claim": "translation to 8 formats declares every field PRESERVED / TRANSFORMED / DROPPED / UNKNOWN, never broadens scope and never upgrades a verification status",
+   "evidence": [
+    "E38_TRANSLATION/TRANSLATIONS.json"
+   ],
+   "id": "C42-E38-TRANSLATION",
+   "level": "TESTED"
+  },
+  {
+   "claim": "a second (reference) domain verifies proofs across a bridge and recognizes them as evidence only; issuer and audience confusion are refused; authority is never merged",
+   "evidence": [
+    "E38_FEDERATION/FEDERATION.json"
+   ],
+   "id": "C42-E38-FEDERATION",
+   "level": "TESTED"
+  },
+  {
+   "claim": "2141 of 2141 adversarial scenarios held; 1030 of 1030 invariants held; mutation 15 of 15; chaos: 0 of 19 faults made proof state more permissive",
+   "evidence": [
+    "E38_ATTACKS.json",
+    "E38_INVARIANTS.json",
+    "E38_MUTATION.json",
+    "E38_CHAOS.json"
+   ],
+   "id": "C42-E38-BENCH",
+   "level": "TESTED"
+  },
+  {
+   "claim": "the 17-test conformance suite detects exactly the built-in defects of 11 reference (mock) implementations",
+   "evidence": [
+    "E38_CONFORMANCE.json"
+   ],
+   "id": "C42-E38-CONFORMANCE",
+   "level": "TESTED"
+  },
+  {
+   "claim": "zero-knowledge proofs",
+   "evidence": [
+    "E38_DISCLOSURE.json"
+   ],
+   "id": "C42-E38-ZK",
+   "level": "NOT_VERIFIED"
+  }
+ ],
+ "positioning": "CAIN proves what CAIN can actually prove.",
+ "schema": "cain42.e38.claims.v1",
+ "status": "PRE-PRODUCTION: TESTED library, not hosted, not third-party reviewed"
+}

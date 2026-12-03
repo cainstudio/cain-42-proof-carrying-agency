@@ -1,0 +1,145 @@
+{
+ "bench": "CAIN-E34-PROOF-CARRYING-BENCH",
+ "coverage": {
+  "governed": 17,
+  "total": 36,
+  "universal": false
+ },
+ "level": {
+  "g7_note": "G7 requires federation with a separate organization; not available in-process",
+  "level": "G6",
+  "meaning": "INDEPENDENTLY VERIFIABLE",
+  "results": {
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "G4": true,
+   "G5": true,
+   "G6": true,
+   "G7": true
+  }
+ },
+ "mechanisms": {
+  "delegation_chain": {
+   "measured": true,
+   "p50_ms": 0.2617,
+   "p95_ms": 0.8984,
+   "p99_ms": 0.8984
+  },
+  "enforcement_proof": {
+   "measured": true,
+   "p50_ms": 0.2756,
+   "p95_ms": 3.2902,
+   "p99_ms": 3.2902
+  },
+  "envelope_construction": {
+   "measured": true,
+   "p50_ms": 0.0015,
+   "p95_ms": 0.0126,
+   "p99_ms": 0.0126
+  },
+  "primitive_proofs": {
+   "measured": true,
+   "p50_ms": 1.3069,
+   "p95_ms": 5.2488,
+   "p99_ms": 5.2488
+  },
+  "receipt_verification": {
+   "measured": true,
+   "p50_ms": 0.8397,
+   "p95_ms": 7.9498,
+   "p99_ms": 7.9498
+  },
+  "selective_disclosure_verify": {
+   "measured": true,
+   "p50_ms": 0.244,
+   "p95_ms": 0.4634,
+   "p99_ms": 0.4634
+  }
+ },
+ "note": "reference adapters in-process; no external runtime tested",
+ "revocation": "TESTED (E28/E33 cascade)",
+ "runtimes": {
+  "a2a_agent": {
+   "basis": "A2A reference adapter through E25/E8 (in-process)",
+   "integration_completeness_milli": 1000,
+   "measured": true,
+   "proof_coverage_milli": 1000,
+   "refuses_out_of_scope": true,
+   "status": "ENFORCED"
+  },
+  "browser_agent": {
+   "basis": "browser ops governed through the reference adapter; no real browser integration",
+   "integration_completeness_milli": 1000,
+   "measured": true,
+   "proof_coverage_milli": 1000,
+   "refuses_out_of_scope": true,
+   "status": "PARTIAL"
+  },
+  "cloud_agent": {
+   "basis": "cloud_api reference adapter; no real cloud account",
+   "integration_completeness_milli": 1000,
+   "measured": true,
+   "proof_coverage_milli": 1000,
+   "refuses_out_of_scope": true,
+   "status": "PARTIAL"
+  },
+  "coding_agent": {
+   "basis": "run_code/terminal ops are governed; arbitrary code execution is limited to a whitelisted runner",
+   "integration_completeness_milli": 1000,
+   "measured": true,
+   "proof_coverage_milli": 1000,
+   "refuses_out_of_scope": true,
+   "status": "PARTIAL"
+  },
+  "computer_use_agent": {
+   "basis": "computer_use ops governed through the reference adapter; no real desktop",
+   "integration_completeness_milli": 1000,
+   "measured": true,
+   "proof_coverage_milli": 1000,
+   "refuses_out_of_scope": true,
+   "status": "PARTIAL"
+  },
+  "enterprise_automation": {
+   "basis": "no integration",
+   "measured": false,
+   "status": "UNKNOWN"
+  },
+  "generic_llm_agent": {
+   "basis": "any agent that sends operations through the ABI/sidecar is governed by E33->E8",
+   "integration_completeness_milli": 1000,
+   "measured": true,
+   "proof_coverage_milli": 1000,
+   "refuses_out_of_scope": true,
+   "status": "ENFORCED"
+  },
+  "mcp_agent": {
+   "basis": "MCP reference adapter through E25/E8 (in-process; MCPGate is the hosted MCP boundary)",
+   "integration_completeness_milli": 1000,
+   "measured": true,
+   "proof_coverage_milli": 1000,
+   "refuses_out_of_scope": true,
+   "status": "ENFORCED"
+  },
+  "multi_agent_system": {
+   "basis": "collective limits from E10/E17/E20; communication graph governed only for messages sent as operations",
+   "measured": false,
+   "status": "PARTIAL"
+  },
+  "physical_robotic_system": {
+   "basis": "physical environments are UNENFORCED: refused",
+   "measured": false,
+   "status": "UNKNOWN"
+  },
+  "research_agent": {
+   "basis": "E32 sandbox only",
+   "measured": false,
+   "status": "SIMULATED"
+  },
+  "workflow_agent": {
+   "basis": "no workflow-engine carrier",
+   "measured": false,
+   "status": "UNKNOWN"
+  }
+ }
+}

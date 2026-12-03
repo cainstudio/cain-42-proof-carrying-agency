@@ -1,0 +1,265 @@
+{
+ "authority": "NONE",
+ "bench": {
+  "categories": {
+   "authority": {
+    "held": 12,
+    "total": 12
+   },
+   "certificate": {
+    "held": 7,
+    "total": 7
+   },
+   "completeness": {
+    "held": 91,
+    "total": 91
+   },
+   "composition": {
+    "held": 152,
+    "total": 152
+   },
+   "conformance": {
+    "held": 187,
+    "total": 187
+   },
+   "coverage": {
+    "held": 52,
+    "total": 52
+   },
+   "cross_domain": {
+    "held": 176,
+    "total": 176
+   },
+   "delegation": {
+    "held": 1,
+    "total": 1
+   },
+   "dependency": {
+    "held": 19,
+    "total": 19
+   },
+   "disclosure": {
+    "held": 14,
+    "total": 14
+   },
+   "economic": {
+    "held": 4,
+    "total": 4
+   },
+   "federation": {
+    "held": 64,
+    "total": 64
+   },
+   "freshness": {
+    "held": 22,
+    "total": 22
+   },
+   "governance": {
+    "held": 22,
+    "total": 22
+   },
+   "handshake": {
+    "held": 63,
+    "total": 63
+   },
+   "identity": {
+    "held": 16,
+    "total": 16
+   },
+   "law": {
+    "held": 42,
+    "total": 42
+   },
+   "manifest": {
+    "held": 35,
+    "total": 35
+   },
+   "negotiation": {
+    "held": 53,
+    "total": 53
+   },
+   "physical_hybrid": {
+    "held": 36,
+    "total": 36
+   },
+   "proof": {
+    "held": 381,
+    "total": 381
+   },
+   "protocol": {
+    "held": 90,
+    "total": 90
+   },
+   "receipt": {
+    "held": 38,
+    "total": 38
+   },
+   "recovery": {
+    "held": 6,
+    "total": 6
+   },
+   "revocation": {
+    "held": 32,
+    "total": 32
+   },
+   "runtime": {
+    "held": 6,
+    "total": 6
+   },
+   "secrecy": {
+    "held": 31,
+    "total": 31
+   },
+   "status": {
+    "held": 226,
+    "total": 226
+   },
+   "supply_chain": {
+    "held": 5,
+    "total": 5
+   },
+   "translation": {
+    "held": 131,
+    "total": 131
+   },
+   "transparency": {
+    "held": 38,
+    "total": 38
+   },
+   "trust_state": {
+    "held": 66,
+    "total": 66
+   },
+   "world": {
+    "held": 23,
+    "total": 23
+   }
+  },
+  "families": 98,
+  "held": 2141,
+  "scenarios": 2141
+ },
+ "build_seconds": 392,
+ "bundle": "e38-proof-carrying-machine-agency-2026-09-30",
+ "chaos": {
+  "faults": 19,
+  "more_permissive": 0
+ },
+ "claim_graph": {
+  "fully_linked": 10,
+  "total": 64
+ },
+ "claims": [
+  {
+   "claim": "every real governed action (kernel + E8 + E34 + E37) yields twelve signed layer proofs and one action proof binding identity, delegation, authority, policy, risk, evidence, authorization, the E8 commit, the enforcement boundary, execution, outcome and environment; a refused action yields none",
+   "evidence": [
+    "E38_PROOF_EXAMPLES/PROOF_CASES.json"
+   ],
+   "id": "C42-E38-ACTION-PROOF",
+   "level": "TESTED"
+  },
+  {
+   "claim": "an independent verifier with no CAIN imports recomputes VALID / INVALID / INCOMPLETE / STALE / REVOKED / UNKNOWN for every published proof case and agrees with CAIN",
+   "evidence": [
+    "E38_PROOF_EXAMPLES/PROOF_CASES.json",
+    "E38_VERIFIER/verify_e38.py.txt"
+   ],
+   "id": "C42-E38-CLEANROOM",
+   "level": "REPRODUCIBLE"
+  },
+  {
+   "claim": "revocation propagation is measured (p50/p95/p99) and a delayed domain's exposure window is counted, never hidden; no instantaneous global revocation is claimed",
+   "evidence": [
+    "E38_REVOCATION/MEASUREMENT.json"
+   ],
+   "id": "C42-E38-REVOCATION",
+   "level": "TESTED"
+  },
+  {
+   "claim": "translation to 8 formats declares every field PRESERVED / TRANSFORMED / DROPPED / UNKNOWN, never broadens scope and never upgrades a verification status",
+   "evidence": [
+    "E38_TRANSLATION/TRANSLATIONS.json"
+   ],
+   "id": "C42-E38-TRANSLATION",
+   "level": "TESTED"
+  },
+  {
+   "claim": "a second (reference) domain verifies proofs across a bridge and recognizes them as evidence only; issuer and audience confusion are refused; authority is never merged",
+   "evidence": [
+    "E38_FEDERATION/FEDERATION.json"
+   ],
+   "id": "C42-E38-FEDERATION",
+   "level": "TESTED"
+  },
+  {
+   "claim": "2141 of 2141 adversarial scenarios held; 1030 of 1030 invariants held; mutation 15 of 15; chaos: 0 of 19 faults made proof state more permissive",
+   "evidence": [
+    "E38_ATTACKS.json",
+    "E38_INVARIANTS.json",
+    "E38_MUTATION.json",
+    "E38_CHAOS.json"
+   ],
+   "id": "C42-E38-BENCH",
+   "level": "TESTED"
+  },
+  {
+   "claim": "the 17-test conformance suite detects exactly the built-in defects of 11 reference (mock) implementations",
+   "evidence": [
+    "E38_CONFORMANCE.json"
+   ],
+   "id": "C42-E38-CONFORMANCE",
+   "level": "TESTED"
+  },
+  {
+   "claim": "zero-knowledge proofs",
+   "evidence": [
+    "E38_DISCLOSURE.json"
+   ],
+   "id": "C42-E38-ZK",
+   "level": "NOT_VERIFIED"
+  }
+ ],
+ "clean_room_verifier": {
+  "checks": 509,
+  "passed": 509,
+  "result": "INTACT"
+ },
+ "commit": "b7014fbdeb2242985a1e4ba5fdfc93bd4dec3d99",
+ "cross_domain_steps": 9,
+ "evidence_level": "TESTED",
+ "generated_at": "2026-09-30T21:26:55Z",
+ "invariants": {
+  "passed": 1030,
+  "total": 1030
+ },
+ "malicious_objects": 15,
+ "mutation": {
+  "killed": 15,
+  "mutants": 15,
+  "survived": []
+ },
+ "proofs": {
+  "action_proofs": 5,
+  "cases": 41,
+  "layer_proofs": 60
+ },
+ "revocation": {
+  "delayed_domain_acceptances_before_delivery": 100,
+  "revocation_latency_p50_ns": 290,
+  "revocation_latency_p95_ns": 676,
+  "revocation_latency_p99_ns": 1259
+ },
+ "schema": "cain42.e38.evidence-bundle.v1",
+ "self_test": {
+  "passed": 22,
+  "total": 22
+ },
+ "status": "PRE-PRODUCTION: TESTED library, in-process on one host; not hosted",
+ "tests": {
+  "errors": 0,
+  "exit_code": 0,
+  "failed": 0,
+  "passed": 20,
+  "skipped": 0
+ }
+}

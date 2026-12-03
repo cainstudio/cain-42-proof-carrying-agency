@@ -1,0 +1,9 @@
+{
+ "version": "8.3.0",
+ "status": "WITHDRAWN",
+ "withdrawn_utc": "2026-10-12",
+ "replaced_by": "8.3.1",
+ "zip_sha256": "8cc8816f5835d522f565f1e803c5f14285e71f5e1a9e9ce444cad29522219819",
+ "reason": "the ZIP contained formal/authorization_model.py from the Sovereign Evolution 1 slot, a hand-written model of the decision logic; implementation and design source is not published (owner policy)",
+ "what_remains": "this page, the .sha256 and the Sigstore Rekor entry (logIndex 3220737978), which cannot be removed; a copy downloaded before withdrawal still verifies under the release key"
+}

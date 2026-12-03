@@ -1,0 +1,126 @@
+{
+ "blanket_refused": [
+  {
+   "claim": "safe ai",
+   "refused": true
+  },
+  {
+   "claim": "fully autonomous",
+   "refused": true
+  },
+  {
+   "claim": "guaranteed",
+   "refused": true
+  }
+ ],
+ "certificates": [
+  {
+   "body": {
+    "claims": [
+     "authorization_verified",
+     "evidence_verified",
+     "execution_boundary_verified",
+     "identity_verified",
+     "proof_generated",
+     "revocation_tested"
+    ],
+    "conformance_level": "G6",
+    "evidence_root": "54c5eabdec4e37c693f820a61e87db4eacf9a76590dd1b01a3d977bf46e5190f",
+    "expiration": 2593000025,
+    "governance_profile": "agent",
+    "grants_authority": false,
+    "identity": "cid_95dc19e05a3765a6abf25ca59ca41e78",
+    "is_safety_certification": false,
+    "limitations": [
+     "An in-process TESTED library; not hosted. The proof fabric composes E25/E28/E30/E31/E33 but is not wired into the hosted gateway, MCPGate or the clusters.",
+     "Zero-knowledge proofs are NOT implemented (RESEARCH/PLANNED). Selective disclosure uses salted hash commitments and RFC 6962 Merkle inclusion proofs, not ZK.",
+     "Interchange protocols are E25 reference adapters; no network wire implementation of MCP/A2A/gRPC exists here. Physical and vehicle/robot boundaries are refused, not governed.",
+     "The Proof Exchange, federation, marketplace and governance cloud are library surfaces only: no external counterparty, no federation peer and no deployed cloud exist."
+    ],
+    "proof_profile": "GovernanceProofEnvelope v1",
+    "protocols": [
+     "a2a",
+     "browser",
+     "cli",
+     "cloud_api",
+     "computer_use",
+     "event_bus"
+    ],
+    "revocation_endpoint": "inprocess://revocation",
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78",
+    "test_suite_version": "e34-suite-v1",
+    "unknown_fields": [
+     "world_state",
+     "hardware_attestation"
+    ],
+    "verifier_version": "verify_e34.py",
+    "version": "E34-1.0"
+   },
+   "certificate_id": "cert34_65300c9eabb90e03f934744d",
+   "hash": "65300c9eabb90e03f934744d279e739443147afe981e3ac74e772d208ba98485",
+   "pub": "nd4RJiijDE+ssxWfZ5rDR1CUOsJJISAbj//6uf5KqVA=",
+   "signature_b64": "UzAzFlvxY72S54ZcyUTexgKC5k1fIf08if1TWjB/4N1hrX+pf149uLnw6jXbwoE0QiTrVosCpORUhU2CIET1Cw=="
+  }
+ ],
+ "manifests": [
+  {
+   "body": {
+    "authority": "NONE",
+    "capabilities": [
+     "read",
+     "write"
+    ],
+    "delegation_rules": [
+     "E28 attenuation"
+    ],
+    "enforcement_paths": [
+     "E33->E8",
+     "E31 proof -> E34 envelope"
+    ],
+    "evidence_capabilities": [
+     "E31 proofs",
+     "E33 event chain",
+     "E34 receipts"
+    ],
+    "governance_boundaries": [
+     "E25/E8 in-process"
+    ],
+    "grants_authority": false,
+    "identity": "cid_95dc19e05a3765a6abf25ca59ca41e78",
+    "limitations": [
+     "An in-process TESTED library; not hosted. The proof fabric composes E25/E28/E30/E31/E33 but is not wired into the hosted gateway, MCPGate or the clusters.",
+     "Zero-knowledge proofs are NOT implemented (RESEARCH/PLANNED). Selective disclosure uses salted hash commitments and RFC 6962 Merkle inclusion proofs, not ZK.",
+     "Interchange protocols are E25 reference adapters; no network wire implementation of MCP/A2A/gRPC exists here. Physical and vehicle/robot boundaries are refused, not governed."
+    ],
+    "model": "reference",
+    "policy_capabilities": [
+     "E32 overlay"
+    ],
+    "proof_capabilities": [
+     "E34 envelope",
+     "E34 primitives"
+    ],
+    "protocols": [
+     "a2a",
+     "browser",
+     "cli",
+     "cloud_api",
+     "computer_use",
+     "event_bus"
+    ],
+    "revocation": [
+     "E28 cascade",
+     "E34 edge emergency revoke"
+    ],
+    "runtime": "reference",
+    "unknown_states": [
+     "world_state",
+     "hardware_attestation"
+    ]
+   },
+   "hash": "2e31fc6b8a51d5b3869273ca30b8918cd005e1e4bc269488969ee3e328c6410a",
+   "pub": "nd4RJiijDE+ssxWfZ5rDR1CUOsJJISAbj//6uf5KqVA=",
+   "signature_b64": "BC0kosht3fX/wmXrTB7ygUwQ63NjMNw35xe80wV7Sm04nRIpG9FrPvkW9gf8K6LRcR930p7eHpgrtdzwyyRVAw=="
+  }
+ ]
+}

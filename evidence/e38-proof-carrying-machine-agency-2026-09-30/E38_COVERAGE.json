@@ -1,0 +1,92 @@
+{
+ "classes": [
+  "ENFORCED",
+  "VERIFIED",
+  "ATTESTED",
+  "OBSERVED",
+  "MONITORED",
+  "PARTIAL",
+  "BYPASSABLE",
+  "UNCONTROLLED",
+  "UNKNOWN"
+ ],
+ "coverage": {
+  "counts": {
+   "ATTESTED": 0,
+   "BYPASSABLE": 0,
+   "ENFORCED": 1,
+   "MONITORED": 1,
+   "OBSERVED": 2,
+   "PARTIAL": 1,
+   "UNCONTROLLED": 0,
+   "UNKNOWN": 4,
+   "VERIFIED": 1
+  },
+  "surfaces": {
+   "a2a_request (GIP carried, reference adapter)": "VERIFIED",
+   "browser_gui": "PARTIAL",
+   "database": "MONITORED",
+   "external_cloud": "UNKNOWN",
+   "hardware_attestation": "UNKNOWN",
+   "http_api": "OBSERVED",
+   "human_action": "OBSERVED",
+   "local_shell": "UNKNOWN",
+   "mcp_tool_call (via E8 sealed executor)": "ENFORCED",
+   "physical_actuator": "UNKNOWN"
+  },
+  "total_action_surface": 10,
+  "unknown_is_verified": false
+ },
+ "coverage_certificate": {
+  "body": {
+   "authority": "VERIFIED",
+   "grants_authority": false,
+   "hardware_attestation": "UNKNOWN",
+   "identity": "VERIFIED",
+   "kind": "COVERAGE STATEMENT",
+   "policy": "VERIFIED",
+   "security_certification": false,
+   "surfaces": {
+    "a2a_request (GIP carried, reference adapter)": "VERIFIED",
+    "browser_gui": "PARTIAL",
+    "database": "MONITORED",
+    "external_cloud": "UNKNOWN",
+    "hardware_attestation": "UNKNOWN",
+    "http_api": "OBSERVED",
+    "human_action": "OBSERVED",
+    "local_shell": "UNKNOWN",
+    "mcp_tool_call (via E8 sealed executor)": "ENFORCED",
+    "physical_actuator": "UNKNOWN"
+   },
+   "system": "CAIN-42 reference agent",
+   "third_party_review": "NOT AVAILABLE"
+  },
+  "hash": "f40ffd4f80dda1e405bed1a5ebf0708547817c83e16dfd7d0a665ceff9e2d4b8",
+  "pub": "zb7WSPT+iFUmveFoGaWkUjLbYRLBJTQkhovrN8svTUg=",
+  "signature_b64": "/W3976Xh/8IuW/m9NGTNBHFLY9Cbzxy0Ax3jJ4P7UBJVHP9ArwEWEX0Mld1NZBC+90NVM3du8Uka/Vgb4SOJDg=="
+ },
+ "execution_certificate": {
+  "body": {
+   "action_proof": "ap_d81a90dbdb8a68ade5e5d92a",
+   "authority": "cc6e32188fad21740b0e704859e6a0b45d7dae68313a93d49a3e35baf63cbe2e",
+   "boundary": "E8 ActionCommitBoundary via E25 sealed executor",
+   "capability": "55f7cf80ed841a7d1ab3dab4d338eba55390243dfaa411b68d62cb50edf7797a",
+   "does_not_claim": [
+    "safe",
+    "correct_result",
+    "truthful_model",
+    "fully_known_environment",
+    "controlled_world"
+   ],
+   "e8_commit": "f1806692f720d9b9e72f0e0d6cda7e2dbcf083d87dae26c5eea447a982155f40",
+   "epoch": 1,
+   "evidence": "2e5611498ed4c37220834a2eb148078791faeb6fd6cb33e1488d7327e009f901",
+   "grants_authority": false,
+   "identity": "cid_11673c5445c02e5b16cabea58c40ae76",
+   "policy": "10f1396306a1da5f1d3055dd101e18aa10170ba7c8b88c30550084cc23affd8c"
+  },
+  "hash": "854471353361a6086a166deb212a2728a2ffcfa4e29c03f56bc81206b095bf45",
+  "pub": "P/rqmdYUUNIuH0w+OvFsLNFcRvtiJxeblQxQBPASVcE=",
+  "signature_b64": "8jiAX8d9s55vmpPDQxnbZKKekeAqd+8+UovO/6vpIwvxwfkO4I0FlmMsmze59KcmIhpn3/jknCIvH/1PC+reCA=="
+ }
+}

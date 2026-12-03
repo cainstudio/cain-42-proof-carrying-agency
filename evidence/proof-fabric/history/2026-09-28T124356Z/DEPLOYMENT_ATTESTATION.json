@@ -1,0 +1,48 @@
+{
+  "schema": "cain42.proof.deployment_attestation.v1",
+  "generated": "2026-09-28T12:43:52Z",
+  "deployment_id": "d1fba8c90af5f8ea",
+  "service": "hosted gateway",
+  "environment": "production",
+  "version": {
+    "cain45": "45.4.0",
+    "cain45.l5": "42.4.0"
+  },
+  "git_commit": "d15f9d2a58ec314314cb87940b9cd22ff7f40d90",
+  "artifact_hash": "d636a972a5642e95e02d2363c39fe3977bc02d8d58edd545f00c939b67e8c609",
+  "container_digest": "NOT APPLICABLE: systemd service, not a container",
+  "configuration": {
+    "public_switches": {
+      "CAIN_ENV": "production",
+      "CAIN_SYSTEM_GOVERNOR": "1",
+      "CAIN_FABRIC_CONSENSUS": "1",
+      "CAIN_L5_GATEWAY": null,
+      "FABRIC_ENFORCE": null,
+      "CAIN_ADVERSARIAL_WORKER_ENABLED": "false",
+      "CAIN45_LIVE_CONSENSUS": null,
+      "CAIN_PORT": "8088",
+      "PYTHONUNBUFFERED": "1"
+    },
+    "configuration_hash": "ac2789a8be75d5ae7e76907e30b4b6a3a1282ff7fdb63680a57dc92ee4b1a18f",
+    "other_environment_variables": 36,
+    "note": "secrets and other variables are counted, never published"
+  },
+  "deployment_timestamp": "2026-09-28T12:06:57Z",
+  "runtime": {
+    "python": "3.14.4",
+    "implementation": "cpython"
+  },
+  "os": {
+    "name": "Ubuntu 26.04.1 LTS",
+    "kernel": "7.0.0-30-generic",
+    "architecture": "x86_64"
+  },
+  "files_changed_on_disk_after_process_start": [
+    "platform-gateway/company.py",
+    "platform-gateway/routers/well_known.py"
+  ],
+  "running_code_matches_artifact": false,
+  "verification_status": "SOFTWARE_MEASURED: file hashes taken from disk by the operator; the running process loaded these files unless listed as changed after start",
+  "HARDWARE_ATTESTATION": "NOT AVAILABLE: none of the servers has a TPM, AMD SEV or Intel TDX (claim C42-HARDWARE-ATTESTATION)",
+  "independent": false
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auditor Kit</title>
+<meta name="description" content="Check a CAIN tenant's evidence offline, without trusting CAIN: one export, three standalone verifiers.">
+</head>
+<body>
+<main>
+<h1>Auditor kit</h1>
+<p><strong>Looking for the signed CAIN-42 release Auditor Kit?</strong> It is at <a href="latest/">/evidence/auditor-kit/latest/</a>. This page is a different kit, for checking one customer tenant's evidence.</p>
+<p>Check a customer's evidence yourself, offline, without trusting CAIN. You need Python 3.9 or newer and the <code>cryptography</code> package. The three scripts below import nothing from CAIN.</p>
+
+<h2>1. Get the pack from the customer</h2>
+<p>The customer exports their own evidence with their API key:</p>
+<pre>curl -X POST https://cainstudio.online/fabric/scitt/auditor-pack \
+  -H "X-API-Key: $CAIN_API_KEY" -H "Content-Type: application/json" \
+  -d '{"since_tree_size": 0}' -o pack.json</pre>
+<p>For a follow-up audit, set <code>since_tree_size</code> to the <code>tree_size</code> of the checkpoint you kept last time.</p>
+
+<h2>2. Pin the keys yourself</h2>
+<p>Get the notary keys from <code>GET /fabric/scitt/keys</code> and the contract root key from <code>GET /fabric/contracts/trust</code>, ideally out of band. Keep them. If you don't pin them, the result says <code>SELF_ASSERTED</code>: that shows the pack is internally consistent, not who signed it.</p>
+
+<h2>3. Verify</h2>
+<pre>python3 auditor_pack_verify.py pack.json --scitt-keys keys.json --root-key BASE64 \
+  [--previous-checkpoint last_checkpoint.json]</pre>
+<p>Downloads (keep all three in one folder):</p>
+<ul>
+<li><a href="auditor_pack_verify.py">auditor_pack_verify.py</a>: checks the whole pack</li>
+<li><a href="scitt_verify_offline.py">scitt_verify_offline.py</a>: RFC 9162 inclusion and consistency proofs, Ed25519 checkpoints</li>
+<li><a href="contract_verify_offline.py">contract_verify_offline.py</a>: governance contracts, signatures, receipt chains, replayed decisions</li>
+</ul>
+<p>Checksums are in <a href="MANIFEST.json">MANIFEST.json</a>. The publisher countersignature is in <code>_publisher/auditor-kit.json</code>.</p>
+
+<h2>What it checks</h2>
+<ul>
+<li>Every evidence receipt verifies against one signed checkpoint.</li>
+<li>The receipts cover consecutive log positions, so nothing in the range can be left out without detection.</li>
+<li>The log was only appended to since your last audit (consistency proof back to the checkpoint you kept).</li>
+<li>Every governance contract export passes the clean-room verifier.</li>
+</ul>
+
+<h2>What it does not prove</h2>
+<p>That the recorded events are true. It proves the evidence was not altered or rewritten after it was logged. It is not a certification. The same operator runs the log; there are no external witnesses yet.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+ "local_decision": {
+  "allow_locally": true,
+  "at": 1,
+  "capability": "read",
+  "e8_still_required": true,
+  "identity": "a",
+  "reasons": []
+ },
+ "partition_decision": {
+  "allow_locally": false,
+  "at": 2,
+  "capability": "write",
+  "e8_still_required": true,
+  "identity": "a",
+  "reasons": [
+   "PARTITION_LOW_RISK_ONLY"
+  ]
+ },
+ "revoked_local": {
+  "allow_locally": false,
+  "at": 3,
+  "capability": "read",
+  "e8_still_required": true,
+  "identity": "a",
+  "reasons": [
+   "REVOKED_LOCALLY"
+  ]
+ },
+ "rollback_refused": [
+  "BUNDLE_ROLLBACK"
+ ]
+}

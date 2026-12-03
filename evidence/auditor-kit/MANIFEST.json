@@ -1,0 +1,23 @@
+{
+ "bundle": "auditor-kit",
+ "files": {
+  "auditor_pack_verify.py": {
+   "bytes": 6652,
+   "sha256": "5f8a2323619d85387ad065d20294920a66b578c101286f8bc1549f1fabfef159"
+  },
+  "contract_verify_offline.py": {
+   "bytes": 43664,
+   "sha256": "4893bd49ed88200b82aaf1459fc88a125b06d7e8b1c61b75d11f9c866dabd189"
+  },
+  "index.html": {
+   "bytes": 2732,
+   "sha256": "fa4396c6e40144199ef1eb1970e2ebe4a2df84647ccad606c4301b28e81b36f5"
+  },
+  "scitt_verify_offline.py": {
+   "bytes": 5375,
+   "sha256": "7062342a72c418465889306daa108fabb603f723051929363404199eceb00556"
+  }
+ },
+ "note": "standalone verifiers (zero CAIN imports); source of the verifiers only, never the implementation (owner directive)",
+ "schema": "cain.bundle.manifest.v1"
+}

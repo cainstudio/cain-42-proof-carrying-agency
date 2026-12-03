@@ -1,0 +1,131 @@
+{
+  "schema": "cain42.proof.publication_report.v1",
+  "bundle": "proof-fabric",
+  "generated": "2026-09-30T02:40:29Z",
+  "git_commit": "483afe70cf304c7a43d5d1f5389e824a0f186ef8",
+  "publication_status": "UNKNOWN",
+  "blocked_dependencies": [],
+  "release_gate": {},
+  "test_suites": [
+    {
+      "suite": "site",
+      "exit_code": 0,
+      "counts": {
+        "passed": 131,
+        "failed": 0,
+        "error": 0,
+        "skipped": 0,
+        "xfailed": 0
+      },
+      "required": false
+    },
+    {
+      "suite": "gateway",
+      "exit_code": 0,
+      "counts": {
+        "passed": 369,
+        "failed": 0,
+        "error": 0,
+        "skipped": 7,
+        "xfailed": 4
+      },
+      "required": false
+    },
+    {
+      "suite": "l5-governance",
+      "exit_code": 0,
+      "counts": {
+        "passed": 361,
+        "failed": 0,
+        "error": 0,
+        "skipped": 0,
+        "xfailed": 0
+      },
+      "required": false
+    },
+    {
+      "suite": "hypervisor",
+      "exit_code": 0,
+      "counts": {
+        "passed": 607,
+        "failed": 0,
+        "error": 0,
+        "skipped": 0,
+        "xfailed": 4
+      },
+      "required": false
+    },
+    {
+      "suite": "mcp-enforcement",
+      "exit_code": 0,
+      "counts": {
+        "passed": 40,
+        "failed": 0,
+        "error": 0,
+        "skipped": 0,
+        "xfailed": 0
+      },
+      "required": false
+    },
+    {
+      "suite": "byzantine",
+      "exit_code": 0,
+      "counts": {
+        "passed": 455,
+        "failed": 0,
+        "error": 0,
+        "skipped": 0,
+        "xfailed": 0
+      },
+      "required": false
+    }
+  ],
+  "test_totals": {
+    "passed": 1963,
+    "failed": 0,
+    "error": 0,
+    "skipped": 7,
+    "xfailed": 8,
+    "tests": 1978
+  },
+  "evidence_bundle_hash": "513119c4704087acae867211f95366b06ab04ce5a6b52fb0973dc4e1a103a30c",
+  "manifest": {
+    "file": "MANIFEST.json",
+    "schema": "cain42.proof.manifest.v1",
+    "signed": true,
+    "signer": "t1I4vBpOasgbBSWYTN2g7xL1En7qZ6lhgbt6n2OpeG8="
+  },
+  "signature": {
+    "algorithm": "ed25519",
+    "scope": "MANIFEST.json covers every evidence file including this report"
+  },
+  "verifier": {
+    "verifier": "verify_proof_fabric.py",
+    "clean_room": true,
+    "result": "PASS",
+    "checks": 32,
+    "failed": []
+  },
+  "environment": {
+    "python": "3.14.4",
+    "os": "Linux-7.0.0-30-generic-x86_64-with-glibc2.43",
+    "machine": "x86_64",
+    "where": "operator's gateway host (not independent CI)"
+  },
+  "limitations": [
+    "single operator host (not independent CI)",
+    "no third-party review",
+    "source is not public: the verifier is reproducible, the tests need the repository",
+    "no hardware attestation exists"
+  ],
+  "states": [
+    "VERIFIED",
+    "REPRODUCIBLE",
+    "TESTED",
+    "PARTIALLY_VERIFIED",
+    "BLOCKED",
+    "UNVERIFIED",
+    "UNKNOWN",
+    "SUPERSEDED"
+  ]
+}

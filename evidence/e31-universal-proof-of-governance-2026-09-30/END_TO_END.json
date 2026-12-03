@@ -1,0 +1,159 @@
+{
+ "ok": true,
+ "schema": "cain42.e31.e2e.v1",
+ "steps": [
+  {
+   "ok": true,
+   "principal": "ops",
+   "step": "HUMAN_ORGANIZATION",
+   "tenant": "acme"
+  },
+  {
+   "ok": true,
+   "org_path": [
+    "acme-integration",
+    "acme",
+    "acme-holding"
+   ],
+   "step": "MACHINE_INSTITUTION"
+  },
+  {
+   "domain": "acme.example",
+   "ok": true,
+   "step": "TRUST_DOMAIN"
+  },
+  {
+   "model": "ext-model",
+   "ok": true,
+   "runtime": "ext-runtime",
+   "step": "AGENT_MODEL_RUNTIME"
+  },
+  {
+   "identity": "cid_9dc52b0eb060f752f8b705ca2510fa31",
+   "ok": true,
+   "step": "IDENTITY"
+  },
+  {
+   "capabilities": [
+    "configure",
+    "create",
+    "execute",
+    "list",
+    "notify",
+    "observe",
+    "query",
+    "read",
+    "send",
+    "submit",
+    "write"
+   ],
+   "ok": true,
+   "step": "CAPABILITY"
+  },
+  {
+   "ok": true,
+   "step": "DELEGATION",
+   "token": "dlg_459bbfe491263d10f25315a31b38fba6"
+  },
+  {
+   "level": 5,
+   "ok": true,
+   "step": "AUTHORITY"
+  },
+  {
+   "ok": true,
+   "policy": "10f1396306a1da5f",
+   "step": "POLICY"
+  },
+  {
+   "ok": true,
+   "state": "GOVERNED",
+   "step": "TRUST"
+  },
+  {
+   "ok": true,
+   "risk_milli": 100,
+   "step": "RISK"
+  },
+  {
+   "note": "world-state version recorded as UNKNOWN, not invented",
+   "ok": true,
+   "step": "WORLD_CONTEXT"
+  },
+  {
+   "decision": "ALLOW",
+   "ok": true,
+   "step": "DECISION"
+  },
+  {
+   "authorization": "gat_9f299c1b31ca9be7f19da849",
+   "ok": true,
+   "step": "AUTHORIZATION"
+  },
+  {
+   "e8": "72b17748b6d3e4e2",
+   "ok": true,
+   "step": "E8_ACTION_COMMIT"
+  },
+  {
+   "boundary": "E25->E8 ActionCommitBoundary",
+   "ok": true,
+   "step": "EXECUTION_BOUNDARY"
+  },
+  {
+   "note": "in-process reference executor; effect = recorded result",
+   "ok": true,
+   "step": "REAL_WORLD_EFFECT"
+  },
+  {
+   "ok": true,
+   "step": "POSTCONDITION"
+  },
+  {
+   "ok": true,
+   "step": "EVIDENCE"
+  },
+  {
+   "checks": 37,
+   "ok": true,
+   "status": "VERIFIED",
+   "step": "GOVERNANCE_PROOF"
+  },
+  {
+   "ok": true,
+   "root": "e4d06dd807224b2d",
+   "step": "TRANSPARENCY_LOG"
+  },
+  {
+   "ok": true,
+   "step": "INDEPENDENT_WITNESS",
+   "witnesses": 2
+  },
+  {
+   "note": "bundle is re-checked by verify_e31.py and the TypeScript SDK",
+   "ok": true,
+   "step": "CLEAN_ROOM_VERIFIER"
+  },
+  {
+   "level": "G8",
+   "ok": true,
+   "step": "CONFORMANCE"
+  },
+  {
+   "ok": true,
+   "receipt": "f5aa0facebcd3652",
+   "step": "PUBLIC_VERIFICATION"
+  },
+  {
+   "compiled_test": "t_b19b04b9668afbc1",
+   "failure_class": "INSUFFICIENT_AUTHORITY",
+   "ok": true,
+   "step": "CAIN_LEARNS"
+  },
+  {
+   "failure_class": "AUTHORIZATION_REVOKED",
+   "ok": true,
+   "step": "NEXT_GOVERNANCE_DECISION"
+  }
+ ]
+}

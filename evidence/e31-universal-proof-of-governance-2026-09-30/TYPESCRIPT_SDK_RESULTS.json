@@ -1,0 +1,12 @@
+{
+ "checks": 9,
+ "language": "TypeScript",
+ "result": "INTACT",
+ "runtime": "node v22.22.1",
+ "schema": "cain42.e31.typescript-sdk.v1",
+ "tamper_problems": [
+  "proof[0]: e28",
+  "proof[0]: binding.policy_digest"
+ ],
+ "tamper_result": "BROKEN"
+}

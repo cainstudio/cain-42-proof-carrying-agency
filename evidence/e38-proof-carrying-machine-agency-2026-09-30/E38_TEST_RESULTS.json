@@ -1,0 +1,12 @@
+{
+ "errors": 0,
+ "exit_code": 0,
+ "failed": 0,
+ "files": [
+  "tests/test_cain42_e38_proof_interchange.py"
+ ],
+ "passed": 20,
+ "schema": "cain42.e38.test-results.v1",
+ "skipped": 0,
+ "summary": "20 passed in 246.96s (0:04:06)"
+}

@@ -1,0 +1,96 @@
+{
+ "package": {
+  "commitment": {
+   "body": {
+    "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "fields": [
+     "action_id",
+     "agent_identity",
+     "agent_passport_digest",
+     "authority_digest",
+     "authority_state",
+     "authorization_expiry",
+     "authorization_id",
+     "authorization_nonce",
+     "authorization_scope",
+     "capability_state",
+     "capability_used",
+     "conformance_state",
+     "context_digest",
+     "decision_digest",
+     "delegation_chain",
+     "e8_commit_id",
+     "enforcement_boundary",
+     "enforcement_result",
+     "evidence_digest",
+     "evidence_references",
+     "execution_environment",
+     "execution_result",
+     "governance_contract_digest",
+     "governance_coverage",
+     "grants_authority",
+     "identity_state",
+     "model_runtime_identity",
+     "model_runtime_version",
+     "operation_id",
+     "outcome_evidence",
+     "outside_boundary",
+     "policy_digest",
+     "policy_version",
+     "previous_proof_hash",
+     "proof_id",
+     "proof_status",
+     "proof_version",
+     "requested_effect",
+     "resource_target",
+     "revocation_state",
+     "risk_digest",
+     "sequence",
+     "tenant",
+     "timestamp",
+     "trajectory_digest",
+     "transaction_id",
+     "verifier_metadata",
+     "world_state_digest"
+    ],
+    "n": 48,
+    "root": "687f30efffb70ddec7b4d546c0e73d79ba0d109772f7f0c3c0bae716c18f2356"
+   },
+   "pub": "6QKgIY4yMMf0NsQGeLgoMeY4w5Vq35WSofyhAc1AxgY=",
+   "signature_b64": "xHpNTGMNkSw17gNDV1hvTduZ9txWmEj/fSTy8ojhKrC8m75KGfFU3XW7hgfg2TaLQaL4IpxpkLS45dOIZI9wAQ=="
+  },
+  "disclosed": [
+   {
+    "field": "agent_identity",
+    "index": 1,
+    "path": [
+     "e4a6b7f0f0cbe1a0d2a7cb88b2135ea554a489af65a2a3ee8ee7b34b5503c054",
+     "eb1eedee127f70e39423e82a485aab060722b2b8fa441bbf13bf0c098c124011",
+     "0b9a6630ca7234f2ae711a1d4c631b396c84795495fc9fa76711e424c9d42149",
+     "5ecfc8bbfd657dce69b84e4128a447b95c1fd644f743334f9e49a19085936142",
+     "88f80c1be8b9adaf20c226595c91f6ff955988ca157c378a9c70fc03ffe11d34",
+     "bb8b1aa81bf6a5dfd36298ff96243d1292f7f32228d277343b347be2124008cd"
+    ],
+    "salt": "f1c876ec6e954be7f0496a08fe8f04fc",
+    "value": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   {
+    "field": "e8_commit_id",
+    "index": 15,
+    "path": [
+     "5541b4e5278e58f7ee6e5693cf24292c63ef34432dc46e175e0db02ec75517d9",
+     "ca7bfdd85b5106dac921ec4beb4a5cb7f9e075cc0b0d73f3e74eb244162ff3e1",
+     "9ebf56d9ab93e016204e5a7ac0bb232356ba44a9183806b4a3da9f691aea5318",
+     "c3b4c9edaf7652e5e488d2ed6d47775c5d54fe966687dc4f76b1227a4399b3f9",
+     "88f80c1be8b9adaf20c226595c91f6ff955988ca157c378a9c70fc03ffe11d34",
+     "bb8b1aa81bf6a5dfd36298ff96243d1292f7f32228d277343b347be2124008cd"
+    ],
+    "salt": "b7d212dacd1a8ce1bf086523d4a3171c",
+    "value": "b8d518ece2882622fd71a736876e4e408e3b23027443f5667d62da8e4c707648"
+   }
+  ]
+ },
+ "tampered_problems": [
+  "disclosure.inclusion:agent_identity"
+ ]
+}

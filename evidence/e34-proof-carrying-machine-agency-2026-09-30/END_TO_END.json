@@ -1,0 +1,134 @@
+{
+ "ok": true,
+ "schema": "cain42.e34.e2e.v1",
+ "steps": [
+  {
+   "ok": true,
+   "proposal": "invoke a read-only tool",
+   "step": "INTELLIGENCE"
+  },
+  {
+   "ok": true,
+   "step": "IDENTITY"
+  },
+  {
+   "capability": "write",
+   "ok": true,
+   "step": "CAPABILITY"
+  },
+  {
+   "ok": true,
+   "step": "DELEGATION"
+  },
+  {
+   "ok": true,
+   "step": "AUTHORITY"
+  },
+  {
+   "ok": true,
+   "step": "POLICY"
+  },
+  {
+   "ok": true,
+   "step": "CONTEXT"
+  },
+  {
+   "events": 4,
+   "ok": true,
+   "step": "EVIDENCE"
+  },
+  {
+   "ok": true,
+   "step": "RISK"
+  },
+  {
+   "ok": true,
+   "step": "DECISION"
+  },
+  {
+   "ok": true,
+   "step": "AUTHORIZATION"
+  },
+  {
+   "ok": true,
+   "step": "CONTRACT"
+  },
+  {
+   "ok": true,
+   "step": "E8_COMMIT"
+  },
+  {
+   "ok": true,
+   "step": "ENFORCEMENT"
+  },
+  {
+   "ok": true,
+   "step": "EXECUTION"
+  },
+  {
+   "ok": true,
+   "step": "REALITY"
+  },
+  {
+   "ok": true,
+   "step": "OUTCOME"
+  },
+  {
+   "ok": true,
+   "step": "PROOF"
+  },
+  {
+   "ok": true,
+   "status": "VERIFIED_GOVERNED",
+   "step": "ENVELOPE"
+  },
+  {
+   "ok": true,
+   "receipts": 1,
+   "step": "RECEIPT_CHAIN"
+  },
+  {
+   "ok": true,
+   "step": "DELEGATION_PROOF"
+  },
+  {
+   "ok": true,
+   "step": "ENFORCEMENT_PROOF"
+  },
+  {
+   "ok": true,
+   "step": "COVERAGE"
+  },
+  {
+   "ok": true,
+   "step": "CONFORMANCE"
+  },
+  {
+   "ok": true,
+   "step": "INDEPENDENT_VERIFICATION",
+   "verdict": "VALID"
+  },
+  {
+   "ok": true,
+   "step": "REPUTATION"
+  },
+  {
+   "ok": true,
+   "step": "INCIDENT_LEARNING"
+  },
+  {
+   "ok": true,
+   "step": "RECOVERY"
+  },
+  {
+   "ok": true,
+   "receipts": 2,
+   "step": "REASSESSMENT"
+  },
+  {
+   "ok": true,
+   "state": "DENIED",
+   "step": "REAUTHORIZATION"
+  }
+ ]
+}

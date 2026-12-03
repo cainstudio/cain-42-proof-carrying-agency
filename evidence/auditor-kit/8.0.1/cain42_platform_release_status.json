@@ -1,0 +1,76 @@
+{
+ "schema": "cain42.platform_release_status.v1",
+ "evaluated_at_utc": "2026-10-11T03:33:57Z",
+ "source": "EVIDENCE/platform_release_gates.json inside the signed kit (output of scripts/ironclad/release_gate_engine.py)",
+ "snapshot_captured_at_utc": "2026-10-11T02:57:59Z",
+ "engine_commit_short": "e4d9f869",
+ "kit_source_commit": "39f4293bf3f9bb4d97ddf0337d0f3b9758022237",
+ "platform_version": "none: the platform has no authoritative version identifier; identified by commit only",
+ "overall_gate_status": "RELEASE_GATE_BLOCKED",
+ "production_ready": false,
+ "gates": [
+  {
+   "id": "GATE-1",
+   "name": "Byzantine Fault Tolerant Consensus Quorum Liveness & Safety",
+   "status": "PASSED_TESTED_SCOPE",
+   "blocking_reasons": []
+  },
+  {
+   "id": "GATE-2",
+   "name": "Multi-Region Geographic Isolation & Multi-Provider Resilience",
+   "status": "BLOCKED",
+   "blocking_reasons": [
+    "Current live cluster cain-mr-01 co-locates Node-2 and Node-3 on host vultr-lax-1 (3 physical hosts total); fails single-host outage survival.",
+    "Both live clusters cain-mr-01 and cain-mr-02 are 100% hosted on Vultr; fails multi-cloud provider diversity requirement.",
+    "Multi-cloud deployment templates (AWS, GCP, Azure, Vultr in multicloud_mesh.tf) remain unprovisioned due to absence of cloud provider credentials in environment."
+   ]
+  },
+  {
+   "id": "GATE-3",
+   "name": "Transparent Non-Bypassable Execution Enforcement",
+   "status": "PASSED_TESTED_SCOPE",
+   "blocking_reasons": []
+  },
+  {
+   "id": "GATE-4",
+   "name": "Ephemeral Action Capability Tokens & Anti-Replay",
+   "status": "PASSED_TESTED_SCOPE",
+   "blocking_reasons": []
+  },
+  {
+   "id": "GATE-5",
+   "name": "RFC 6962 Merkle Proof Integrity & WORM Audit Storage",
+   "status": "PASSED_TESTED_SCOPE",
+   "blocking_reasons": []
+  },
+  {
+   "id": "GATE-6",
+   "name": "Independent Clean-Room Reproducibility & Third-Party Audit",
+   "status": "BLOCKED",
+   "blocking_reasons": [
+    "Absence of signed third-party attestation in verification/reports/THIRD_PARTY_ATTESTATION.json",
+    "Self-attestation by authors, founders, or automated agents is strictly prohibited by CAIN doctrine"
+   ]
+  },
+  {
+   "id": "GATE-7",
+   "name": "Public Truth & Documentation Parity",
+   "status": "PASSED_TESTED_SCOPE",
+   "blocking_reasons": []
+  }
+ ],
+ "blockers": [
+  "GATE-2: Current live cluster cain-mr-01 co-locates Node-2 and Node-3 on host vultr-lax-1 (3 physical hosts total); fails single-host outage survival.",
+  "GATE-2: Both live clusters cain-mr-01 and cain-mr-02 are 100% hosted on Vultr; fails multi-cloud provider diversity requirement.",
+  "GATE-2: Multi-cloud deployment templates (AWS, GCP, Azure, Vultr in multicloud_mesh.tf) remain unprovisioned due to absence of cloud provider credentials in environment.",
+  "GATE-6: Absence of signed third-party attestation in verification/reports/THIRD_PARTY_ATTESTATION.json",
+  "GATE-6: Self-attestation by authors, founders, or automated agents is strictly prohibited by CAIN doctrine"
+ ],
+ "independent_failure_domains": "NOT_MET (GATE-2: single provider)",
+ "external_review": "PENDING_EXTERNAL_REVIEW (GATE-6)",
+ "what_clears_blockers": {
+  "GATE-2": "validators on >=2 (preferably 3) independent providers with separate accounts/admins, host-generated keys, and an independently observed cross-provider fault soak",
+  "GATE-6": "an engaged independent security firm executes the audit and publishes a signed independent_review_record under its own key"
+ },
+ "derived_from_kit_status": false
+}

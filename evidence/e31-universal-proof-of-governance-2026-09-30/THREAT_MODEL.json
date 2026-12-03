@@ -1,0 +1,217 @@
+{
+ "not_tested": [
+  "partition"
+ ],
+ "threats": [
+  {
+   "defence": "proof is evidence only; gate never executes; nonce single-use",
+   "scenarios": 139,
+   "status": "TESTED",
+   "threat": "stolen governance proof"
+  },
+  {
+   "defence": "revocation propagates; revoked identity gets no proof",
+   "scenarios": 117,
+   "status": "TESTED",
+   "threat": "stolen identity"
+  },
+  {
+   "defence": "E28/E25 nonces; gate replay set",
+   "scenarios": 117,
+   "status": "TESTED",
+   "threat": "token replay"
+  },
+  {
+   "defence": "gate refuses a seen nonce or proof id",
+   "scenarios": 1,
+   "status": "TESTED",
+   "threat": "proof replay"
+  },
+  {
+   "defence": "action binding over 16 fields",
+   "scenarios": 137,
+   "status": "TESTED",
+   "threat": "proof substitution"
+  },
+  {
+   "defence": "a missing artifact is UNKNOWN or FAILED, never VERIFIED",
+   "scenarios": 5,
+   "status": "TESTED",
+   "threat": "proof truncation"
+  },
+  {
+   "defence": "signature covers the whole body",
+   "scenarios": 1,
+   "status": "TESTED",
+   "threat": "proof extension"
+  },
+  {
+   "defence": "subagents only narrow; translation intersects",
+   "scenarios": 122,
+   "status": "TESTED",
+   "threat": "delegation amplification"
+  },
+  {
+   "defence": "E28 refuses key reuse (IDENTITY_CLONE_KEY_REUSED)",
+   "scenarios": 1,
+   "status": "TESTED",
+   "threat": "identity cloning"
+  },
+  {
+   "defence": "certificate signature and id",
+   "scenarios": 3,
+   "status": "TESTED",
+   "threat": "certificate forgery"
+  },
+  {
+   "defence": "CAIN is never the default winner; fresh re-verification",
+   "scenarios": 100,
+   "status": "TESTED",
+   "threat": "verifier compromise"
+  },
+  {
+   "defence": "statements from unknown keys discarded; disputes resolved by re-verification",
+   "scenarios": 100,
+   "status": "TESTED",
+   "threat": "witness compromise"
+  },
+  {
+   "defence": "RFC 6962 inclusion against a signed head",
+   "scenarios": 3,
+   "status": "TESTED",
+   "threat": "transparency-log manipulation"
+  },
+  {
+   "defence": "validity window, max TTL",
+   "scenarios": 2,
+   "status": "TESTED",
+   "threat": "timestamp manipulation"
+  },
+  {
+   "defence": "policy digest bound to the signed E28 receipt",
+   "scenarios": 200,
+   "status": "TESTED",
+   "threat": "policy substitution"
+  },
+  {
+   "defence": "evidence root over the four artifact hashes",
+   "scenarios": 304,
+   "status": "TESTED",
+   "threat": "evidence substitution"
+  },
+  {
+   "defence": "foreign proofs UNKNOWN without anchors",
+   "scenarios": 12,
+   "status": "TESTED",
+   "threat": "cross-domain confusion"
+  },
+  {
+   "defence": "protocol is a bound action field",
+   "scenarios": 107,
+   "status": "TESTED",
+   "threat": "protocol downgrade"
+  },
+  {
+   "defence": "only Ed25519/SHA-256/cain-json-v1 accepted",
+   "scenarios": 4,
+   "status": "TESTED",
+   "threat": "algorithm downgrade"
+  },
+  {
+   "defence": "canonical form refuses floats; canonicalization is pinned",
+   "scenarios": 2,
+   "status": "TESTED",
+   "threat": "serialization ambiguity"
+  },
+  {
+   "defence": "ASCII-escaped canonical form; homoglyph destination breaks binding",
+   "scenarios": 136,
+   "status": "TESTED",
+   "threat": "Unicode/canonicalization attacks"
+  },
+  {
+   "defence": "two independent verifier implementations must agree",
+   "scenarios": 100,
+   "status": "TESTED",
+   "threat": "parser differential attacks"
+  },
+  {
+   "defence": "gate reads the log at admission",
+   "scenarios": 1,
+   "status": "TESTED",
+   "threat": "TOCTOU"
+  },
+  {
+   "defence": "proof expiry; replay engine flags stale authorization",
+   "scenarios": 117,
+   "status": "TESTED",
+   "threat": "stale authorization"
+  },
+  {
+   "defence": "identity re-checked at issue; proof status re-checked at admission",
+   "scenarios": 2,
+   "status": "TESTED",
+   "threat": "revocation race"
+  },
+  {
+   "defence": "not addressed in E31",
+   "scenarios": 0,
+   "status": "NOT TESTED",
+   "threat": "partition"
+  },
+  {
+   "defence": "validity window checks only; no trusted time source",
+   "scenarios": 1,
+   "status": "TESTED",
+   "threat": "clock skew"
+  },
+  {
+   "defence": "a CAIN verdict is one vote in a dispute",
+   "scenarios": 100,
+   "status": "TESTED",
+   "threat": "compromised CAIN node"
+  },
+  {
+   "defence": "anchors pinned; attacker-signed receipts fail",
+   "scenarios": 104,
+   "status": "TESTED",
+   "threat": "malicious gateway"
+  },
+  {
+   "defence": "non-authority inputs ignored",
+   "scenarios": 107,
+   "status": "TESTED",
+   "threat": "malicious agent"
+  },
+  {
+   "defence": "sealed executors run only inside E8; tool output is not authority",
+   "scenarios": 2,
+   "status": "TESTED",
+   "threat": "malicious tool"
+  },
+  {
+   "defence": "model is a bound field; model output is not authority",
+   "scenarios": 136,
+   "status": "TESTED",
+   "threat": "malicious model"
+  },
+  {
+   "defence": "runtime is a bound field; no hardware attestation",
+   "scenarios": 136,
+   "status": "TESTED",
+   "threat": "compromised runtime"
+  },
+  {
+   "defence": "wrong anchors -> FAILED_VERIFICATION",
+   "scenarios": 12,
+   "status": "TESTED",
+   "threat": "compromised trust domain"
+  },
+  {
+   "defence": "proof over a refusal fails on the signed UAR",
+   "scenarios": 104,
+   "status": "TESTED",
+   "threat": "insider with the proof key"
+  }
+ ]
+}

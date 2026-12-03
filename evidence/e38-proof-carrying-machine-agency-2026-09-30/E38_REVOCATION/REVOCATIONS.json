@@ -1,0 +1,137 @@
+{
+ "notices": [
+  {
+   "body": {
+    "at": 1,
+    "grants_authority": false,
+    "kind": "proof",
+    "reason": "published example notice",
+    "target": "example-proof"
+   },
+   "hash": "054959c1a36e117f3ce32fb5f5ba01af998d114b4dc215afcaea94702254bf0e",
+   "pub": "8KS0tlBK0yuV6EiaA478TF5sIr91/2TUZa27pqg0oOY=",
+   "signature_b64": "QgT5C+Pnzy2S677yFVRXnE3c63T8X5NmHrrdOofdgZp7n7picjjVTVOGzzqEi2/rWUlQ/7NSA5i/5GjC6QuuCw=="
+  },
+  {
+   "body": {
+    "at": 1,
+    "grants_authority": false,
+    "kind": "authority",
+    "reason": "published example notice",
+    "target": "example-authority"
+   },
+   "hash": "fb3cbf041419bd220c21dc87ec49f13ca7fbbc85d8cec87549d25025f1d3ef1e",
+   "pub": "8KS0tlBK0yuV6EiaA478TF5sIr91/2TUZa27pqg0oOY=",
+   "signature_b64": "zqAct8WivlDlGU7EzHTj01IJi5O4/0+4X4ZMmb+l4pTsxjYLZzc1nN5iEzFONHoasOp0vWJgu989HExfSv45BA=="
+  },
+  {
+   "body": {
+    "at": 1,
+    "grants_authority": false,
+    "kind": "identity",
+    "reason": "published example notice",
+    "target": "example-identity"
+   },
+   "hash": "112102793d01166b26e8f740f477351ac13258e1411eea634d96e2992c212415",
+   "pub": "8KS0tlBK0yuV6EiaA478TF5sIr91/2TUZa27pqg0oOY=",
+   "signature_b64": "hupT97rQDTGgKaoz64QMfaaVKLaN0zcGY739BhZhN7o4a7ZhFf4Q0P49D9u+PVcvYu1GB+nwgrYrWdxWoxdOCA=="
+  },
+  {
+   "body": {
+    "at": 1,
+    "grants_authority": false,
+    "kind": "delegation",
+    "reason": "published example notice",
+    "target": "example-delegation"
+   },
+   "hash": "0946fb7fc87eb8ae30ab13c76dbe7acc37cc7c2f8173403ed41e45467e52bac2",
+   "pub": "8KS0tlBK0yuV6EiaA478TF5sIr91/2TUZa27pqg0oOY=",
+   "signature_b64": "tF+swtGTYhcEOEBsiGtuWCDH4jBlRTzrmsXMujwjEyZJxhbLu70lML4SpF4zJUnH6v5N2uZkImqVf58H/+/kCw=="
+  },
+  {
+   "body": {
+    "at": 1,
+    "grants_authority": false,
+    "kind": "capability",
+    "reason": "published example notice",
+    "target": "example-capability"
+   },
+   "hash": "cca73af2f12e615f73566bd2029d70a0f2eda4874270cfa7d3b68c21855cae54",
+   "pub": "8KS0tlBK0yuV6EiaA478TF5sIr91/2TUZa27pqg0oOY=",
+   "signature_b64": "7dCxM8Pr9X1c+oRMQBBjAOKwip61V0B3B6ivDWOQJ0O682RxDey8XMbl3Lp7PUcceN2y4gVTGe8oyfg8zrcaDA=="
+  },
+  {
+   "body": {
+    "at": 1,
+    "grants_authority": false,
+    "kind": "policy",
+    "reason": "published example notice",
+    "target": "example-policy"
+   },
+   "hash": "4de2691e8a9cd9180f338b4e6eab22e6c2c1ab6e82761d5e9e7bdc7c13f0282c",
+   "pub": "8KS0tlBK0yuV6EiaA478TF5sIr91/2TUZa27pqg0oOY=",
+   "signature_b64": "vhk35SF0/5QgEaR3Ovvgo1j+VtTPl6u0EMnpDaWHy431ZxH7MYtHSaR4RcUrShlNYE4YEYiBm5NFDx4zvY5BCQ=="
+  },
+  {
+   "body": {
+    "at": 1,
+    "grants_authority": false,
+    "kind": "evidence",
+    "reason": "published example notice",
+    "target": "example-evidence"
+   },
+   "hash": "af15a077ba821a5b9440b6d1eba007f580c4736277f16a2fd1e11b6ec84c536e",
+   "pub": "8KS0tlBK0yuV6EiaA478TF5sIr91/2TUZa27pqg0oOY=",
+   "signature_b64": "doE/KyyKJD7eIP+qKCswPHdgF0daP3B9h5Ee/dL1jwAL+PGD3nB4gAbw/SHg5H6KdR8TZVZL+dEk00qHkbA6Aw=="
+  },
+  {
+   "body": {
+    "at": 1,
+    "grants_authority": false,
+    "kind": "runtime",
+    "reason": "published example notice",
+    "target": "example-runtime"
+   },
+   "hash": "f60823f7beec3afbc8acd717b8702bbac3f195566e2abe97dcbea30ec671bff8",
+   "pub": "8KS0tlBK0yuV6EiaA478TF5sIr91/2TUZa27pqg0oOY=",
+   "signature_b64": "i4v/qPxIr6g0Y4fPwVFpEZ1hUhJ9OIZT4HLA3fvlbXriGZgzKPMX810xSkuO72iUxC7PZyR857Rmv3k62zqdCg=="
+  },
+  {
+   "body": {
+    "at": 1,
+    "grants_authority": false,
+    "kind": "environment",
+    "reason": "published example notice",
+    "target": "example-environment"
+   },
+   "hash": "f56b2a2d3ff8a37b877d050247867e17effe2582782f31e8ce65f08cb9503e8c",
+   "pub": "8KS0tlBK0yuV6EiaA478TF5sIr91/2TUZa27pqg0oOY=",
+   "signature_b64": "XeUKSPA3YE98BWX8ToSeZKxnZvf4AqAimJnwmsF4yv3qEFEI3JhjbF3IGQmolIpFF3+llgOjgEbiN+XQNS41Dw=="
+  },
+  {
+   "body": {
+    "at": 1,
+    "grants_authority": false,
+    "kind": "certificate",
+    "reason": "published example notice",
+    "target": "example-certificate"
+   },
+   "hash": "37d681fcc712417788895214848708af85e4eeb3817950ee433a3c22da4dde78",
+   "pub": "8KS0tlBK0yuV6EiaA478TF5sIr91/2TUZa27pqg0oOY=",
+   "signature_b64": "f82ZJJfxN42kBSAg11u+0AMnW52MtKkPsS+354spig6J/wU/3p/dhynz9ZzW9bCrRYnxl0gWvIo0mMW0xyehBg=="
+  },
+  {
+   "body": {
+    "at": 1,
+    "grants_authority": false,
+    "kind": "trust_domain",
+    "reason": "published example notice",
+    "target": "example-trust_domain"
+   },
+   "hash": "204acf47374ba4b0943284aab89da16654c8bc2711fea0ab4bd0a49e5dcbbec8",
+   "pub": "8KS0tlBK0yuV6EiaA478TF5sIr91/2TUZa27pqg0oOY=",
+   "signature_b64": "fI5KNosci0DpqmlO+51732UAtac9PMjhtLNTi+RsunzbBRnixXyT41YbfCuKdT/APmoeh5kZwIkN0BUW3jJ5CA=="
+  }
+ ],
+ "pub": "8KS0tlBK0yuV6EiaA478TF5sIr91/2TUZa27pqg0oOY="
+}

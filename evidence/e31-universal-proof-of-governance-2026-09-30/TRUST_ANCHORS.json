@@ -1,0 +1,38 @@
+{
+ "anchor_sets": {
+  "e2e": {
+   "e25": "bPWNBDj0FOTJGDTpku602z3Z05z3EJ5IwL7M5MVsghY=",
+   "e28": "dpOCx5E6363v1rQ1bNShOga72xbaP7bnUouBfVmeehM=",
+   "log": "yB9RwuDbzWXFbwlLEhSZ/VJvC+aMAuoKDntupJ5BTAw=",
+   "observers": [
+    "xWQIkmPoMhsAqqRNxAF0akfzac/YVwzkmfOASeT0TB4="
+   ],
+   "proof": "iRgyHKVnc4mgHxOPuMV93G79dtbne4BjvMjjFhpGKrY=",
+   "proof_kids": {
+    "fff1a9e33befe3c2": {
+     "pub": "iRgyHKVnc4mgHxOPuMV93G79dtbne4BjvMjjFhpGKrY=",
+     "retired_at": null
+    }
+   },
+   "uar": "8Sbvv9Mt4NM+u2Wu+CBGtFSi71MmCzM6GEeqtiXr5z0="
+  },
+  "pool": {
+   "e25": "DbYVpwhsqLoYe0+c2UKLuXrPihERw1jREbc7pu2TIwM=",
+   "e28": "YLe3f4i1llTiYM7X5B24miNx9z9QsLu9JYN+wZXmAPE=",
+   "log": "Iehmufrka94he0+TrDxyicm5FX+vXjCAQ30+/fkRsRc=",
+   "observers": [
+    "M4I601eecfQYFI3aM5a83EGCJWTn2dz6M2MXE6Be0uc="
+   ],
+   "proof": "vDEGvRGCXID3inqtOFSzdfmwTFD3QVyr8xRG7jtwx2Y=",
+   "proof_kids": {
+    "dbb5e578725844ff": {
+     "pub": "vDEGvRGCXID3inqtOFSzdfmwTFD3QVyr8xRG7jtwx2Y=",
+     "retired_at": null
+    }
+   },
+   "uar": "99tC/ofiSBlpFzIz3orNXx1plfuH0tXr/gr8dGaah/E="
+  }
+ },
+ "note": "published with the proofs; checks internal consistency, not operator ownership",
+ "schema": "cain42.e31.anchors.v1"
+}

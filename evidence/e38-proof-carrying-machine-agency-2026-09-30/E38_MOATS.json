@@ -1,0 +1,62 @@
+{
+ "MOAT 19": {
+  "adoption": "NONE",
+  "market_moat": "NOT ESTABLISHED",
+  "name": "Proof Interoperability",
+  "technical_status": "TESTED library"
+ },
+ "MOAT 20": {
+  "adoption": "NONE",
+  "market_moat": "NOT ESTABLISHED",
+  "name": "Governance Receipts",
+  "technical_status": "TESTED library"
+ },
+ "MOAT 21": {
+  "adoption": "NONE",
+  "market_moat": "NOT ESTABLISHED",
+  "name": "Governability Manifests",
+  "technical_status": "TESTED library"
+ },
+ "MOAT 22": {
+  "adoption": "NONE",
+  "market_moat": "NOT ESTABLISHED",
+  "name": "Cross-Domain Verification",
+  "technical_status": "TESTED library"
+ },
+ "MOAT 23": {
+  "adoption": "NONE",
+  "market_moat": "NOT ESTABLISHED",
+  "name": "Governance Conformance",
+  "technical_status": "TESTED library"
+ },
+ "MOAT 24": {
+  "adoption": "NONE",
+  "market_moat": "NOT ESTABLISHED",
+  "name": "Proof Dependency Graph",
+  "technical_status": "TESTED library"
+ },
+ "MOAT 25": {
+  "adoption": "NONE",
+  "market_moat": "NOT ESTABLISHED",
+  "name": "Governance Coverage Intelligence",
+  "technical_status": "TESTED library"
+ },
+ "MOAT 26": {
+  "adoption": "NONE",
+  "market_moat": "NOT ESTABLISHED",
+  "name": "Governance Translation",
+  "technical_status": "TESTED library"
+ },
+ "MOAT 27": {
+  "adoption": "NONE",
+  "market_moat": "NOT ESTABLISHED",
+  "name": "Governance Evidence Network",
+  "technical_status": "NOT ESTABLISHED (no network; single operator)"
+ },
+ "MOAT 28": {
+  "adoption": "NONE",
+  "market_moat": "NOT ESTABLISHED",
+  "name": "Independent Verification Ecosystem",
+  "technical_status": "PARTIAL: clean-room verifiers exist; no external verifier ecosystem"
+ }
+}

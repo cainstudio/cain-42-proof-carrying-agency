@@ -1,0 +1,13 @@
+{
+ "recognized": {
+  "authority_crossed_domain_automatically": false,
+  "recognized_authority": {
+   "read": [
+    "docs/x"
+   ]
+  },
+  "status": "RECOGNIZED_AS_EVIDENCE"
+ },
+ "revoked_status": "REVOKED",
+ "untrusted_status": "UNKNOWN"
+}

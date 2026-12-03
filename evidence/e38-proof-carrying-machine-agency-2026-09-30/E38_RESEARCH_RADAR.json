@@ -1,0 +1,150 @@
+{
+ "items": [
+  {
+   "auto_implemented": false,
+   "claim": "SCITT architecture: signed statements registered in an append-only transparency service that issues receipts verifiable offline",
+   "id": "R38-01",
+   "implementation_candidate": "map log entries/checkpoints to SCITT signed statements + COSE receipts (proposal; not implemented)",
+   "implemented": false,
+   "kind": "standards-track IETF WG document (the cited source is Internet-Draft -14; RFC publication was reported by secondary summaries and was not checked here)",
+   "maturity_class": "EXPERIMENTAL",
+   "relevance": "RELEVANT",
+   "source": "https://www.ietf.org/archive/id/draft-ietf-scitt-architecture-14.html",
+   "why_relevant": "CAINGovernanceTransparencyLogV2 is the same shape (append-only RFC 6962 log, inclusion + consistency, signed checkpoints)"
+  },
+  {
+   "auto_implemented": false,
+   "claim": "SCITT reference APIs for registering statements and retrieving receipts",
+   "id": "R38-02",
+   "implementation_candidate": "HTTP binding of the E38 transparency log (proposal)",
+   "implemented": false,
+   "kind": "IETF WG Internet-Draft",
+   "maturity_class": "EXPERIMENTAL",
+   "relevance": "RELEVANT",
+   "source": "https://datatracker.ietf.org/doc/html/draft-ietf-scitt-scrapi-11",
+   "why_relevant": "a registry/resolver API for E38 proofs could follow SCRAPI endpoints"
+  },
+  {
+   "auto_implemented": false,
+   "claim": "Notarized Agents: receiver-attested confidential receipts for AI agent actions",
+   "id": "R38-03",
+   "implementation_candidate": "receiver co-signature on CAINGovernanceReceiptChain entries (proposal)",
+   "implemented": false,
+   "kind": "arXiv preprint",
+   "maturity_class": "RESEARCH",
+   "relevance": "RELEVANT",
+   "source": "https://arxiv.org/pdf/2606.04193",
+   "why_relevant": "closest published idea to E38 action receipts attested by the receiving side"
+  },
+  {
+   "auto_implemented": false,
+   "claim": "W3C Verifiable Credentials Data Model v2.0",
+   "id": "R38-04",
+   "implementation_candidate": "translation target 'vc_2_0' for layer proofs (proposal)",
+   "implemented": false,
+   "kind": "W3C Recommendation page",
+   "maturity_class": "STANDARDIZED",
+   "relevance": "RELEVANT",
+   "source": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "why_relevant": "credential shape for layer proofs (identity/capability) consumable by non-CAIN verifiers"
+  },
+  {
+   "auto_implemented": false,
+   "claim": "Securing Verifiable Credentials using JOSE and COSE (includes SD-JWT)",
+   "id": "R38-05",
+   "implementation_candidate": "SD-JWT export of CAINSelectiveProofDisclosure facts (proposal)",
+   "implemented": false,
+   "kind": "W3C specification",
+   "maturity_class": "STANDARDIZED",
+   "relevance": "RELEVANT",
+   "source": "https://www.w3.org/TR/vc-jose-cose/",
+   "why_relevant": "E38 selective disclosure uses salted commitments + Merkle paths; SD-JWT is the interoperable equivalent"
+  },
+  {
+   "auto_implemented": false,
+   "claim": "SD-JWT-based Verifiable Credentials",
+   "id": "R38-06",
+   "implementation_candidate": "as above",
+   "implemented": false,
+   "kind": "IETF OAuth WG Internet-Draft",
+   "maturity_class": "EXPERIMENTAL",
+   "relevance": "RELEVANT",
+   "source": "https://www.ietf.org/archive/id/draft-ietf-oauth-sd-jwt-vc-13.html",
+   "why_relevant": "candidate carrier for portable identity/capability proofs"
+  },
+  {
+   "auto_implemented": false,
+   "claim": "MCP authorization (OAuth 2.1, RFC 8707 resource indicators, RFC 9728 protected resource metadata)",
+   "id": "R38-07",
+   "implementation_candidate": "live conformance against a spec-conformant MCP server (NOT TESTED yet)",
+   "implemented": false,
+   "kind": "published MCP specification version",
+   "maturity_class": "PRODUCTION",
+   "relevance": "RELEVANT",
+   "source": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "why_relevant": "translation target mcp_auth_context follows this vocabulary"
+  },
+  {
+   "auto_implemented": false,
+   "claim": "A2ABreak: systematic security analysis of the A2A protocol",
+   "id": "R38-08",
+   "implementation_candidate": "add A2ABreak attack classes to the E38 lab (proposal)",
+   "implemented": false,
+   "kind": "arXiv preprint",
+   "maturity_class": "RESEARCH",
+   "relevance": "RELEVANT",
+   "source": "https://arxiv.org/pdf/2609.10871",
+   "why_relevant": "threat input for the a2a_context translation and the handshake (agent card spoofing, downgrade)"
+  },
+  {
+   "auto_implemented": false,
+   "claim": "A2A architecture overview (agent cards, JSON-RPC/gRPC/REST bindings)",
+   "id": "R38-09",
+   "implementation_candidate": "verify against the primary A2A v1.0 spec before any support claim",
+   "implemented": false,
+   "kind": "secondary technical overview (not the specification itself)",
+   "maturity_class": "PRODUCTION",
+   "relevance": "RELEVANT",
+   "source": "https://tyk.io/learning-center/a2a-protocol-architecture-and-technical-specification/",
+   "why_relevant": "GIP v2 attaches to A2A through message metadata"
+  },
+  {
+   "auto_implemented": false,
+   "claim": "AI agent authentication and authorization composed from WIMSE, SPIFFE and OAuth",
+   "id": "R38-10",
+   "implementation_candidate": "SPIFFE-ID subject in identity layer proofs (proposal)",
+   "implemented": false,
+   "kind": "IETF Internet-Draft (individual)",
+   "maturity_class": "EXPERIMENTAL",
+   "relevance": "RELEVANT",
+   "source": "https://datatracker.ietf.org/doc/html/draft-klrc-aiagent-auth-00",
+   "why_relevant": "identity-proof subject format candidates"
+  },
+  {
+   "auto_implemented": false,
+   "claim": "AIP: agent identity protocol for verifiable delegation across MCP and A2A",
+   "id": "R38-11",
+   "implementation_candidate": "compare CAINDelegationProof fields to AIP (proposal)",
+   "implemented": false,
+   "kind": "arXiv preprint",
+   "maturity_class": "RESEARCH",
+   "relevance": "RELEVANT",
+   "source": "https://arxiv.org/pdf/2603.24775",
+   "why_relevant": "delegation proofs must survive protocol boundaries"
+  },
+  {
+   "auto_implemented": false,
+   "claim": "OWASP Top 10 for Agentic Applications 2026 (ASI01-ASI10)",
+   "id": "R38-12",
+   "implementation_candidate": "tag E38 lab families with ASI ids (proposal)",
+   "implemented": false,
+   "kind": "OWASP GenAI Security Project",
+   "maturity_class": "ADOPTED",
+   "relevance": "RELEVANT",
+   "source": "https://genai.owasp.org/",
+   "why_relevant": "ASI03 identity/privilege abuse and ASI07 insecure inter-agent communication map to E38 identity + federation attacks"
+  }
+ ],
+ "method": "web search; claims limited to each source's title/abstract; nothing implemented automatically",
+ "swept_at": "2026-09-30"
+}

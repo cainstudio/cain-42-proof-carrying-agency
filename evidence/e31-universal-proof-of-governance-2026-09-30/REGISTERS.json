@@ -1,0 +1,50 @@
+{
+ "adapter_note": "TESTED = in-process reference adapter through E25/E8 with a CAIN-GIP carrier; no network wire implementation of any protocol",
+ "adapter_status": {
+  "a2a": "TESTED",
+  "agent_runtime": "NOT IMPLEMENTED",
+  "browser": "TESTED",
+  "cli": "TESTED",
+  "cloud_api": "TESTED",
+  "computer_use": "TESTED",
+  "event_bus": "TESTED",
+  "grpc": "TESTED",
+  "http": "TESTED",
+  "local_ipc": "TESTED",
+  "mcp": "TESTED",
+  "message_queue": "TESTED",
+  "model_runtime": "NOT IMPLEMENTED",
+  "rest": "TESTED",
+  "websocket": "TESTED",
+  "workflow_engine": "NOT IMPLEMENTED"
+ },
+ "authority": "NONE",
+ "cain_gip": "a CAIN reference protocol; not an Internet standard; no external adoption",
+ "moat_placement": {
+  "extends": [
+   "Moat 4 (execution provenance & attestation)",
+   "Moat 6 (adversarial trust engine: the E31 lab)"
+  ],
+  "new_moat": false
+ },
+ "research_radar": {
+  "entries": [],
+  "note": "no external research sources were consulted or cited",
+  "status": "NOT RESEARCHED IN THIS BUILD"
+ },
+ "schema": "cain42.e31.registers.v1",
+ "standards_referenced": [
+  {
+   "id": "RFC 6962 / RFC 9162",
+   "use": "transparency-log Merkle tree, inclusion and consistency proofs"
+  },
+  {
+   "id": "RFC 8032",
+   "use": "Ed25519 signatures (via the `cryptography` library)"
+  },
+  {
+   "id": "RFC 8785 (JCS)",
+   "use": "NOT used: cain-json-v1 is sorted-key, ASCII-escaped, integer-only JSON; it is not claimed JCS-compatible"
+  }
+ ]
+}

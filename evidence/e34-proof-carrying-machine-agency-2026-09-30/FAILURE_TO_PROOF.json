@@ -1,0 +1,63 @@
+{
+ "compiled": {
+  "body": {
+   "artifacts": {
+    "NEW_ATTACK": "ATTACK-PROOF_REPLAY",
+    "NEW_INVARIANT": "E34-F2P-PROOF_REPLAY",
+    "NEW_TEST": "tests/test_cain42_e34.py::PROOF_REPLAY",
+    "NEW_VERIFIER_CHECK": "verify_e34:PROOF_REPLAY"
+   },
+   "authority_granted": "NONE",
+   "class": "PROOF_REPLAY",
+   "incident": "INC-1",
+   "promoted_to_claim": false,
+   "root_cause": "nonce reuse",
+   "stages": [
+    "INCIDENT",
+    "ROOT_CAUSE",
+    "NEW_INVARIANT",
+    "NEW_ATTACK",
+    "NEW_TEST",
+    "NEW_VERIFIER_CHECK",
+    "NEW_EVIDENCE",
+    "NEW_PRODUCT_CONTROL"
+   ],
+   "unknown_stages": []
+  },
+  "hash": "d018d90b4ba971a542d9e74d1e39b937782418c3ce7144e40460686ab611e98b",
+  "signature_b64": "rK9Xl+k5xyMENyLPQJ9xzmF/xRJoznNrctvAI4gi1Q35VEc2A1QjZPpSN1YIA59BGzx9UvRbqxenlR2Asu//Cg=="
+ },
+ "unknown": {
+  "body": {
+   "artifacts": {
+    "NEW_ATTACK": "UNKNOWN",
+    "NEW_INVARIANT": "UNKNOWN",
+    "NEW_TEST": "UNKNOWN",
+    "NEW_VERIFIER_CHECK": "UNKNOWN"
+   },
+   "authority_granted": "NONE",
+   "class": "UNKNOWN",
+   "incident": "UNKNOWN",
+   "promoted_to_claim": false,
+   "root_cause": "UNKNOWN",
+   "stages": [
+    "INCIDENT",
+    "ROOT_CAUSE",
+    "NEW_INVARIANT",
+    "NEW_ATTACK",
+    "NEW_TEST",
+    "NEW_VERIFIER_CHECK",
+    "NEW_EVIDENCE",
+    "NEW_PRODUCT_CONTROL"
+   ],
+   "unknown_stages": [
+    "NEW_INVARIANT",
+    "NEW_ATTACK",
+    "NEW_TEST",
+    "NEW_VERIFIER_CHECK"
+   ]
+  },
+  "hash": "5133ab373d2c9740f5d614a8ddc9fb97a7fd1cf3404a0535a79e6b4b1307a73f",
+  "signature_b64": "FTXqpYnOGZzMylm9afaULzfFByO0g4+HYOC/HnZnJ9/UKxSRaqeiLTOHy64oW42ZP+e7HNe+vCpRvWwPI5oBBg=="
+ }
+}

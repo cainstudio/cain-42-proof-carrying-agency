@@ -1,0 +1,188 @@
+{
+ "canonical": [
+  {
+   "body": {
+    "i": 0,
+    "s": "v0"
+   },
+   "digest": "41d0c3dff4b05949e689574bdd2d0f8e689fd57be0fd43990414f680a5cbca0e",
+   "domain": "CAIN42/E38-LAYER-PROOF/v1"
+  },
+  {
+   "body": {
+    "i": 1,
+    "s": "v1"
+   },
+   "digest": "20989cb173486f88e0faef7b91127b4b14db2049b506c36a37ff82c33a6e62e8",
+   "domain": "CAIN42/E38-ACTION-PROOF/v1"
+  },
+  {
+   "body": {
+    "i": 2,
+    "s": "v2"
+   },
+   "digest": "6c21305ab9efdbd3e08b73d1904326300005fe8bbc7c16f0c6fba59f9ffba0b2",
+   "domain": "CAIN42/E38-COMPOSITE/v1"
+  },
+  {
+   "body": {
+    "i": 3,
+    "s": "v3"
+   },
+   "digest": "ffbbb3927207f82b8d7605899f6a6f7ea4480d736dd5181f0cb9f3242c3aab7a",
+   "domain": "CAIN42/E38-REVOCATION/v1"
+  },
+  {
+   "body": {
+    "i": 4,
+    "s": "v4"
+   },
+   "digest": "6ddc9e66b340ca0b5abeb36cce9bea7f1ded9072ab55792beb9e1cd79169a2f0",
+   "domain": "CAIN42/E38-MANIFEST/v1"
+  },
+  {
+   "body": {
+    "i": 5,
+    "s": "v5"
+   },
+   "digest": "a2c9c7f9f4268633b2ce967b7e175b00746e362a13961308856f89f63f78b487",
+   "domain": "CAIN42/E38-HANDSHAKE/v1"
+  },
+  {
+   "body": {
+    "i": 6,
+    "s": "v6"
+   },
+   "digest": "cd5c36eaf42463966d756c92cf3abbf21d2fa9f60270279504da4f07502838d8",
+   "domain": "CAIN42/E38-NEGOTIATION/v1"
+  },
+  {
+   "body": {
+    "i": 7,
+    "s": "v7"
+   },
+   "digest": "866d1f74378aa7414564e420f9b8a2ddeea5b41ace06f2ec63b5c5aa6fdc97e1",
+   "domain": "CAIN42/E38-TRANSLATION/v1"
+  },
+  {
+   "body": {
+    "i": 8,
+    "s": "v8"
+   },
+   "digest": "87cabff6b3efae4ea0237d193e00db83be31e5f8ef5b2bf382edcc4b22b391b8",
+   "domain": "CAIN42/E38-RECEIPT/v1"
+  },
+  {
+   "body": {
+    "i": 9,
+    "s": "v9"
+   },
+   "digest": "6797092cdaaf2cb85beaefaa56cfd1a70a0f7c49634e83f62dc530992726fd04",
+   "domain": "CAIN42/E38-LOG-HEAD/v1"
+  },
+  {
+   "body": {
+    "i": 10,
+    "s": "v10"
+   },
+   "digest": "e377b0601bc5ce58e91a8e80e2211ccb1948e1545bec8966f211a1c2fa92f393",
+   "domain": "CAIN42/E38-FEDERATION/v1"
+  },
+  {
+   "body": {
+    "i": 11,
+    "s": "v11"
+   },
+   "digest": "8e21fa8afe6464a56e0ec33aab84e01fb791f525ed1ebe4da4a725e013fc5649",
+   "domain": "CAIN42/E38-BRIDGE/v1"
+  },
+  {
+   "body": {
+    "i": 12,
+    "s": "v12"
+   },
+   "digest": "0a09ab058d9dc85e55cf0a025d9bb0e3e9f6597bcb6e777c0e9fe5f7227a0750",
+   "domain": "CAIN42/E38-COVERAGE-CERT/v1"
+  },
+  {
+   "body": {
+    "i": 13,
+    "s": "v13"
+   },
+   "digest": "df002faa18a3e1f884eb892c86bb408de1ee04145cff11495ffe79e2a99a0467",
+   "domain": "CAIN42/E38-EXECUTION-CERT/v1"
+  },
+  {
+   "body": {
+    "i": 14,
+    "s": "v14"
+   },
+   "digest": "f56fe21bb166c2e455c70dea760f0144d1e88e9f13b676aba4e5e2efc57c49c4",
+   "domain": "CAIN42/E38-CONFORMANCE-CERT/v1"
+  },
+  {
+   "body": {
+    "i": 15,
+    "s": "v15"
+   },
+   "digest": "801b6306ef1048ded9295ce7903c5432ae07191966a8b265b9f450dc52f5c0d7",
+   "domain": "CAIN42/E38-EVIDENCE-CERT/v1"
+  },
+  {
+   "body": {
+    "i": 16,
+    "s": "v16"
+   },
+   "digest": "26520af2171b06c41a7fae9e04b3fd975565c4a901592d195730bfa413e5d5ce",
+   "domain": "CAIN42/E38-DISCLOSURE/v1"
+  },
+  {
+   "body": {
+    "i": 17,
+    "s": "v17"
+   },
+   "digest": "c7c49fd1aa4e282033be2bdbae4622103cdad52f097cf6b9116fa4519f8ab714",
+   "domain": "CAIN42/E38-CLAIM-GRAPH/v1"
+  },
+  {
+   "body": {
+    "i": 18,
+    "s": "v18"
+   },
+   "digest": "fb97b644d0e95e4b9b6b7fdaeb1ae3cacdd53f2fba6c523ec5d5e3adfa03f828",
+   "domain": "CAIN42/E38-FAILURE/v1"
+  },
+  {
+   "body": {
+    "i": 19,
+    "s": "v19"
+   },
+   "digest": "7ca6b33a58c10e002ee5ecb76bed20963c1ae074ea19419d61753a69e505426c",
+   "domain": "CAIN42/E38-RECOVERY/v1"
+  },
+  {
+   "body": {
+    "i": 20,
+    "s": "v20"
+   },
+   "digest": "a3597243251072d97c583ca7358634216d189882d254d5ea71c0eca045197006",
+   "domain": "CAIN42/E38-GIP/v1"
+  },
+  {
+   "body": {
+    "i": 21,
+    "s": "v21"
+   },
+   "digest": "667126d8532028ae4a1aa2023babc58f4134be8d21b3e59a4943026366be1085",
+   "domain": "CAIN42/E38-MASTER/v1"
+  }
+ ],
+ "verdict_rules": [
+  "INVALID: bad signature/issuer/schema, invalid dependency, cycle, conflict, layer confusion",
+  "REVOKED: any revoked target in the closure",
+  "STALE: proof or dependency judged stale",
+  "INCOMPLETE: missing layer/dependency, no E8, simulated/predicted/counterfactual basis, unverified layer, hidden dependency",
+  "UNKNOWN: unresolvable",
+  "VALID otherwise"
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "blocks": [
+  "identity",
+  "authority",
+  "delegation",
+  "capabilities",
+  "policy",
+  "risk",
+  "evidence",
+  "authorization",
+  "execution",
+  "enforcement",
+  "outcome",
+  "revocation",
+  "continuity",
+  "environment",
+  "provenance",
+  "governance_coverage",
+  "verification_status"
+ ],
+ "carriers": {
+  "a2a": [
+   "metadata",
+   "cain.gip"
+  ],
+  "browser": [
+   "dataset",
+   "cainGip"
+  ],
+  "cli": [
+   "env",
+   "CAIN_GIP"
+  ],
+  "cloud_api": [
+   "headers",
+   "x-cain-gip"
+  ],
+  "computer_use": [
+   "annotations",
+   "cain.gip"
+  ],
+  "event_bus": [
+   "attributes",
+   "cain.gip"
+  ],
+  "grpc": [
+   "metadata",
+   "cain-gip-bin"
+  ],
+  "http": [
+   "headers",
+   "CAIN-GIP"
+  ],
+  "local_ipc": [
+   "envelope",
+   "cain_gip"
+  ],
+  "mcp": [
+   "params",
+   "_meta",
+   "cain.gip"
+  ],
+  "rest": [
+   "headers",
+   "CAIN-GIP"
+  ],
+  "websocket": [
+   "frame",
+   "cain_gip"
+  ]
+ },
+ "gip_version": "cain-gip/2.0",
+ "handshake_dimensions": [
+  "IDENTITY",
+  "CAPABILITY",
+  "AUTHORITY",
+  "POLICY",
+  "RISK",
+  "EVIDENCE",
+  "ENFORCEMENT",
+  "PROOF",
+  "REVOCATION",
+  "PROTOCOL",
+  "VERSION",
+  "TRUST_DOMAIN"
+ ],
+ "protocols": [
+  "mcp",
+  "a2a",
+  "http",
+  "rest",
+  "grpc",
+  "websocket",
+  "event_bus",
+  "local_ipc",
+  "cli",
+  "browser",
+  "computer_use",
+  "cloud_api"
+ ],
+ "status": "reference layer around MCP/A2A; not an Internet or MCP/A2A standard; carriage tested in-process only",
+ "translation_targets": [
+  "oauth_introspection",
+  "oidc_claims",
+  "mcp_auth_context",
+  "a2a_context",
+  "enterprise_iam",
+  "capability_token",
+  "machine_contract",
+  "audit_record"
+ ]
+}

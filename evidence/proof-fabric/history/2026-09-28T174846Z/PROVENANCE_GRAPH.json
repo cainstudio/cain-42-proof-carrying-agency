@@ -1,0 +1,1380 @@
+{
+  "schema": "cain42.proof.provenance_graph.v1",
+  "generated": "2026-09-28T17:48:46Z",
+  "chain": "SOURCE -> COMMIT -> BUILD -> ARTIFACT -> DEPLOYMENT -> TEST -> RESULT ; EVIDENCE -> CLAIM ; EVIDENCE -> VERIFIER",
+  "honest_gaps": [
+    "BUILD is 'none' (interpreted source); the artifact is the file tree, hashed",
+    "the artifact is the commit plus the listed uncommitted files, not the commit alone",
+    "most evidence bundles were produced by separate runs, not by this deployment; only evidence nodes with an 'observed_in' edge were produced by this deployment"
+  ],
+  "nodes": [
+    {
+      "id": "source:gateway",
+      "kind": "SOURCE",
+      "what": "the gateway's source files (platform-gateway/, cain/, cain45/ *.py)",
+      "published": false,
+      "note": "source not public by operator directive"
+    },
+    {
+      "id": "commit:068b79839a752c633b75dc2a3fe3411fce6724c4",
+      "kind": "COMMIT",
+      "sha": "068b79839a752c633b75dc2a3fe3411fce6724c4"
+    },
+    {
+      "id": "build:none",
+      "kind": "BUILD",
+      "type": "NONE: CPython runs the source files directly (no compile, no package, no container)"
+    },
+    {
+      "id": "artifact:830c275378bd07eca28144104bcc67947ce58b39f59c437698978c34f5a9ac83",
+      "kind": "ARTIFACT",
+      "tree_sha256": "830c275378bd07eca28144104bcc67947ce58b39f59c437698978c34f5a9ac83",
+      "files": 993,
+      "identical_to_commit": 964,
+      "differs_from_commit": 29
+    },
+    {
+      "id": "deployment:90d60e31a85a4664",
+      "kind": "DEPLOYMENT",
+      "started": "2026-09-28T16:49:07Z",
+      "running_code_matches_artifact": true,
+      "hardware_attestation": "NOT AVAILABLE"
+    },
+    {
+      "id": "test:site",
+      "kind": "TEST",
+      "command": "python3 -m pytest -q tests/test_cain42_public_truth_layer.py tests/test_clawx_site.py tests/test_frontend_lock.py tests/test_lab_api.py tests/test_site_chrome.py tests/test_site_profiles.py",
+      "junit_sha256": "84c88f7236cee2af2c305e6f3621b1e10bbce92069af08a92b7814f0174d3620"
+    },
+    {
+      "id": "result:site",
+      "kind": "RESULT",
+      "counts": {
+        "passed": 131,
+        "failed": 0,
+        "error": 0,
+        "skipped": 0,
+        "xfailed": 0
+      },
+      "exit_code": 0
+    },
+    {
+      "id": "test:gateway",
+      "kind": "TEST",
+      "command": "cd platform-gateway && python3 -m pytest -q tests/test_cluster_node_registration_auth.py tests/test_cluster_write_gate.py tests/test_csp.py tests/test_gateway.py   (with CAIN_DATA_DIR set to a scratch directory)",
+      "junit_sha256": "e30be23d3368e2175a706c0985c76cdd4ea351999e570f61f8b8e04341cdd3b8"
+    },
+    {
+      "id": "result:gateway",
+      "kind": "RESULT",
+      "counts": {
+        "passed": 369,
+        "failed": 0,
+        "error": 0,
+        "skipped": 7,
+        "xfailed": 4
+      },
+      "exit_code": 0
+    },
+    {
+      "id": "test:l5-governance",
+      "kind": "TEST",
+      "command": "python3 -m pytest -q tests/test_cag_l5_hosted_governor.py tests/test_cain42_l5_adaptive.py tests/test_cain42_l5_adaptive_bundle.py tests/test_cain42_l5_adaptive_probes.py tests/test_cain42_l5_authority_verifier.py tests/test_cain42_l5_constitution.py tests/test_cain42_l5_gateway_wiring.py tests/test_cain42_l5_identity_authority.py tests/test_cain42_l5_soak_and_verifier.py tests/test_cain42_l5_system_governance.py tests/test_cain42_l5_trajectory_governance.py tests/test_cain42_l5_trajectory_prompt3.py tests/test_cain42_l5_wiring.py",
+      "junit_sha256": "c4853aabbbf17a027c4088dcff5a45bc4a645702165e1bc936882cc59d98cc7f"
+    },
+    {
+      "id": "result:l5-governance",
+      "kind": "RESULT",
+      "counts": {
+        "passed": 361,
+        "failed": 0,
+        "error": 0,
+        "skipped": 0,
+        "xfailed": 0
+      },
+      "exit_code": 0
+    },
+    {
+      "id": "test:hypervisor",
+      "kind": "TEST",
+      "command": "python3 -m pytest -q tests/test_cain45_authority_gaps.py tests/test_cain45_budget_policy.py tests/test_cain45_economics.py tests/test_cain45_escape.py tests/test_cain45_fail_closed.py tests/test_cain45_governance.py tests/test_cain45_hypervisor.py tests/test_cain45_lease_conditions.py tests/test_cain45_live_bundle.py tests/test_cain45_memory.py tests/test_cain45_replay.py tests/test_cain45_stopping.py tests/test_cain45_swarm.py tests/test_cain45_tooling.py tests/test_cain45_trajectory.py tests/test_cain45_world_model.py",
+      "junit_sha256": "39f9daf1932e090204cddb270d059ea40bc802c62f48a50825b16261b45b5490"
+    },
+    {
+      "id": "result:hypervisor",
+      "kind": "RESULT",
+      "counts": {
+        "passed": 607,
+        "failed": 0,
+        "error": 0,
+        "skipped": 0,
+        "xfailed": 4
+      },
+      "exit_code": 0
+    },
+    {
+      "id": "test:mcp-enforcement",
+      "kind": "TEST",
+      "command": "python3 -m pytest -q tests/test_cain_mcp_proxy_jit.py tests/test_mcp_proxy_capability_forgery.py tests/test_mcp_proxy_midflight_revocation.py tests/test_mcp_proxy_model_continuity.py tests/test_mcp_proxy_parameter_binding.py tests/test_mcp_proxy_self_issued_capability.py tests/test_mcp_security_scanner.py tests/test_mcpgate_proxy_gate_proofs.py",
+      "junit_sha256": "aa9986bd3858b8b48e98a9dc254b30050543d6a1cccd33f55a74ed886207a6a7"
+    },
+    {
+      "id": "result:mcp-enforcement",
+      "kind": "RESULT",
+      "counts": {
+        "passed": 40,
+        "failed": 0,
+        "error": 0,
+        "skipped": 0,
+        "xfailed": 0
+      },
+      "exit_code": 0
+    },
+    {
+      "id": "test:byzantine",
+      "kind": "TEST",
+      "command": "python3 -m pytest -q tests/test_cain42_bft_hardening.py tests/test_cain42_byzantine_boundary.py tests/test_cain42_byzantine_certificates.py tests/test_cain42_byzantine_checkpoints.py tests/test_cain42_byzantine_evidence.py tests/test_cain42_byzantine_evidence_verifier.py tests/test_cain42_byzantine_framing.py tests/test_cain42_byzantine_health.py tests/test_cain42_byzantine_omega.py tests/test_cain42_byzantine_propagation.py tests/test_cain42_byzantine_rejoin.py tests/test_cain42_byzantine_swarm.py tests/test_cain42_byzantine_verifier.py tests/test_cain42_pbft_anti_entropy.py tests/test_cain42_pbft_authorization.py tests/test_cain42_pbft_crash_points.py tests/test_cain42_pbft_evolution1.py tests/test_cain42_pbft_evolution2.py tests/test_cain42_pbft_evolution3.py tests/test_cain42_pbft_evolution4_dag.py tests/test_cain42_pbft_evolution5.py tests/test_cain42_pbft_peer_transport.py tests/test_cain42_pbft_progress.py tests/test_cain42_pbft_refinement.py tests/test_cain42_pbft_split_view_liveness.py tests/test_cain42_pbft_stale_primary_framing.py tests/test_cain42_pbft_tool.py tests/test_decision_consensus_anchor.py",
+      "junit_sha256": "d63e10ffe8ffb97395a11ebead9c029ada99c26ee3c7a3a608d704e20d2cc308"
+    },
+    {
+      "id": "result:byzantine",
+      "kind": "RESULT",
+      "counts": {
+        "passed": 455,
+        "failed": 0,
+        "error": 0,
+        "skipped": 0,
+        "xfailed": 0
+      },
+      "exit_code": 0
+    },
+    {
+      "id": "claim:C42-PBFT-QC",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "DISPOSABLE CLUSTER VERIFIED"
+    },
+    {
+      "id": "evidence:pbft-evolution2-2026-09-24",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/pbft-evolution2-2026-09-24/"
+    },
+    {
+      "id": "verifier:pbft-evolution2-2026-09-24/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "claim:C42-FAST-PATH",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "DISPOSABLE CLUSTER VERIFIED"
+    },
+    {
+      "id": "evidence:pbft-evolution3-2026-09-24",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/pbft-evolution3-2026-09-24/"
+    },
+    {
+      "id": "verifier:pbft-evolution3-2026-09-24/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "claim:C42-FAST-PATH-LATENCY",
+      "kind": "CLAIM",
+      "status": "BENCHMARKED",
+      "label": "IMPLEMENTED"
+    },
+    {
+      "id": "claim:C42-DAG-ORDER",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "DISPOSABLE CLUSTER VERIFIED"
+    },
+    {
+      "id": "evidence:dag-evolution4-2026-09-24",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/dag-evolution4-2026-09-24/"
+    },
+    {
+      "id": "verifier:dag-evolution4-2026-09-24/verify_dag_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "f544555b9275d412bdd2b459cf780d351058b3755792f44dfb7f8377a5d58fd5"
+    },
+    {
+      "id": "verifier:dag-evolution4-2026-09-24/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "claim:C42-MCPGATE-ENFORCES",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE + DISPOSABLE CLUSTER VERIFIED"
+    },
+    {
+      "id": "evidence:cain42-proof-package-2026-09-24",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/cain42-proof-package-2026-09-24/"
+    },
+    {
+      "id": "evidence:mcpgate-live-2026-09-27",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/mcpgate-live-2026-09-27/"
+    },
+    {
+      "id": "claim:C42-AGENTS-CANNOT-SELF-AUTHORIZE",
+      "kind": "CLAIM",
+      "status": "SIMULATED",
+      "label": "SIMULATED"
+    },
+    {
+      "id": "evidence:cain42-agent-proof-package-2026-09-24",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/cain42-agent-proof-package-2026-09-24/"
+    },
+    {
+      "id": "claim:C42-INVARIANTS",
+      "kind": "CLAIM",
+      "status": "TESTED",
+      "label": "SIMULATED"
+    },
+    {
+      "id": "evidence:final-2026-09-24",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/final-2026-09-24/"
+    },
+    {
+      "id": "claim:C42-1000-TRAJECTORIES",
+      "kind": "CLAIM",
+      "status": "SIMULATED",
+      "label": "SIMULATED"
+    },
+    {
+      "id": "claim:C42-ORDERING-FAIRNESS",
+      "kind": "CLAIM",
+      "status": "BENCHMARKED",
+      "label": "SIMULATED"
+    },
+    {
+      "id": "claim:C42-LIVE-CLUSTER-EVO2",
+      "kind": "CLAIM",
+      "status": "UNVERIFIED",
+      "label": "NOT ESTABLISHED"
+    },
+    {
+      "id": "claim:C42-PRIVACY-FIREWALL",
+      "kind": "CLAIM",
+      "status": "TESTED",
+      "label": "IMPLEMENTED"
+    },
+    {
+      "id": "claim:C42-INDEPENDENT-FAILURE-DOMAINS",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:four-server-cluster-2026-09-27",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/four-server-cluster-2026-09-27/"
+    },
+    {
+      "id": "verifier:four-server-cluster-2026-09-27/verify_host_loss_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "0f26f9c82d40d9c3da44d878ee25ecfab59413475765515475a314019a15b6cf"
+    },
+    {
+      "id": "verifier:four-server-cluster-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "claim:C42-MULTI-PROVIDER",
+      "kind": "CLAIM",
+      "status": "NOT_IMPLEMENTED",
+      "label": "NOT ESTABLISHED"
+    },
+    {
+      "id": "claim:C42-LIVE-MULTI-REGION",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:hourly-proof-mr02",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/hourly-proof-mr02/"
+    },
+    {
+      "id": "verifier:hourly-proof-mr02/verify_hourly_proofs.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "0618d8d62c0b2ced032a44957bb739af70f6f7d0f0f2a25ddac02dc40c67e30d"
+    },
+    {
+      "id": "verifier:hourly-proof-mr02/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "evidence:multi-region-cluster-2026-09-26",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/multi-region-cluster-2026-09-26/"
+    },
+    {
+      "id": "verifier:multi-region-cluster-2026-09-26/verify_multi_region_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "7e5815cbf62c9cf7bbd3adfefefbbed8fb44ceb4b0cd149f8c7ac4f2cbf2b167"
+    },
+    {
+      "id": "verifier:multi-region-cluster-2026-09-26/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "claim:C42-PARTITION-BYZANTINE",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE + DISPOSABLE CLUSTER VERIFIED"
+    },
+    {
+      "id": "evidence:asymmetric-partition-2026-09-27",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/asymmetric-partition-2026-09-27/"
+    },
+    {
+      "id": "verifier:asymmetric-partition-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "evidence:byzantine-test-2026-09-26",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/byzantine-test-2026-09-26/"
+    },
+    {
+      "id": "verifier:byzantine-test-2026-09-26/verify_byzantine_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "6c23f6b068077fd0f2e1b8272f90ee4ed744526b36cd6ce9a2fec00749a2f8f2"
+    },
+    {
+      "id": "verifier:byzantine-test-2026-09-26/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "evidence:partition-test-2026-09-26",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/partition-test-2026-09-26/"
+    },
+    {
+      "id": "verifier:partition-test-2026-09-26/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "claim:C42-DEGRADED-NETWORK",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:degraded-network-2026-09-27",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/degraded-network-2026-09-27/"
+    },
+    {
+      "id": "verifier:degraded-network-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "evidence:degraded-network-948b189-2026-09-27",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/degraded-network-948b189-2026-09-27/"
+    },
+    {
+      "id": "verifier:degraded-network-948b189-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "claim:C42-DISASTER-RECOVERY",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:restore-drill-2026-09-26",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/restore-drill-2026-09-26/"
+    },
+    {
+      "id": "verifier:restore-drill-2026-09-26/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "evidence:restore-validation",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/restore-validation/"
+    },
+    {
+      "id": "verifier:restore-validation/verify_restore_validation.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "0a8fb1138df6b35ee0b6cb651a23e9ce29c4b47fa75b5669d08d4547f984ebc4"
+    },
+    {
+      "id": "evidence:storage-loss-drill-2026-09-27",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/storage-loss-drill-2026-09-27/"
+    },
+    {
+      "id": "verifier:storage-loss-drill-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "claim:C42-ROLLBACK",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:rollback-drill-2026-09-26",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/rollback-drill-2026-09-26/"
+    },
+    {
+      "id": "claim:C42-REPRODUCIBLE-RELEASE",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:release-cain-mr-02-521f84c",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/release-cain-mr-02-521f84c/"
+    },
+    {
+      "id": "verifier:release-cain-mr-02-521f84c/verify_release_manifest.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "4353e1d0c31b2b50248c3c531ce20825f82eb90ee66223331932745719a7a0ec"
+    },
+    {
+      "id": "evidence:release-cain-mr-02-948b189",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/release-cain-mr-02-948b189/"
+    },
+    {
+      "id": "verifier:release-cain-mr-02-948b189/verify_release_manifest.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "4353e1d0c31b2b50248c3c531ce20825f82eb90ee66223331932745719a7a0ec"
+    },
+    {
+      "id": "claim:C42-HOSTED-CONSENSUS",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:hosted-consensus-2026-09-27",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/hosted-consensus-2026-09-27/"
+    },
+    {
+      "id": "verifier:hosted-consensus-2026-09-27/verify_hosted_decision.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "e3a4ceff12c81987af5672cf047ab9935e0e0d95a1ec7b61bf14e39091b1f3f1"
+    },
+    {
+      "id": "verifier:hosted-consensus-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "claim:C42-DECISION-RECORD-SIGNING",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:decision-signing-2026-09-27",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/decision-signing-2026-09-27/"
+    },
+    {
+      "id": "verifier:decision-signing-2026-09-27/verify_decision_record.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "78051196a7a7a7e288020d037366fad0a3c4f83c176d8b4469687c50547a64c6"
+    },
+    {
+      "id": "claim:C42-HARDWARE-ATTESTATION",
+      "kind": "CLAIM",
+      "status": "NOT_IMPLEMENTED",
+      "label": "NOT ESTABLISHED"
+    },
+    {
+      "id": "claim:C42-FORMAL-VERIFICATION",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "OFFLINE VERIFIED"
+    },
+    {
+      "id": "evidence:formal-2026-09-27",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/formal-2026-09-27/"
+    },
+    {
+      "id": "claim:C42-SOAK-72H",
+      "kind": "CLAIM",
+      "status": "FAILED",
+      "label": "FAILED"
+    },
+    {
+      "id": "evidence:soak-72h-2026-09-25",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/soak-72h-2026-09-25/"
+    },
+    {
+      "id": "verifier:soak-72h-2026-09-25/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "verifier:soak-72h-2026-09-25/verify_soak.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "deed0270d115ba2cf509820cc7ec464fa835c76420971921558d4e14ac1e0cb4"
+    },
+    {
+      "id": "verifier:soak-72h-2026-09-25/verify_soak.v2.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "8d9f0a48faf4fea54c38c3795d8b76103cf3dfb3bc92ffe0709a5c9825c7141d"
+    },
+    {
+      "id": "claim:C42-SOAK-72H-MULTIREGION",
+      "kind": "CLAIM",
+      "status": "FAILED",
+      "label": "FAILED"
+    },
+    {
+      "id": "evidence:l5-trajectory-system-2026-09-28",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/l5-trajectory-system-2026-09-28/"
+    },
+    {
+      "id": "verifier:l5-trajectory-system-2026-09-28/verify_l5_unified.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "231435515c65bea6e2285ab658024fef05e788a3f9b7509b06ec51643e833418"
+    },
+    {
+      "id": "verifier:l5-trajectory-system-2026-09-28/verify_system_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "bfe8a4b017f9c762444214b42814487c859c24398980c5cee2446bb87377df4f"
+    },
+    {
+      "id": "evidence:soak-multiregion-2026-09-26",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/soak-multiregion-2026-09-26/"
+    },
+    {
+      "id": "verifier:soak-multiregion-2026-09-26/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "verifier:soak-multiregion-2026-09-26/verify_soak.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "8d9f0a48faf4fea54c38c3795d8b76103cf3dfb3bc92ffe0709a5c9825c7141d"
+    },
+    {
+      "id": "claim:C45-ZOD-LIVE",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:cain45-zod-live-2026-09-27",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/cain45-zod-live-2026-09-27/"
+    },
+    {
+      "id": "verifier:cain45-zod-live-2026-09-27/verify_cain45_zod.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "2695e2faea451abc5d699e436f449958c93de492146caa7632d156a73f0568a4"
+    },
+    {
+      "id": "verifier:cain45-zod-live-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "claim:C42-E6-AUTHORITY-LEASES",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:e6-live-lease-2026-09-28",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/e6-live-lease-2026-09-28/"
+    },
+    {
+      "id": "verifier:e6-live-lease-2026-09-28/verify_e6_lease.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "8ddcee34f1b1bbedd4682229079d3d458cc58006a51ab49ad1b8bc576d4e8b70"
+    },
+    {
+      "id": "verifier:e6-live-lease-2026-09-28/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "claim:C42-E7-AUTHORITY-LAPSE",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:e7-lease-2026-09-28",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/e7-lease-2026-09-28/"
+    },
+    {
+      "id": "verifier:e7-lease-2026-09-28/verify_e7_lease.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "26bac3bae9673597e41a63fa40f523f2347977c54c00c67d90e400c610168039"
+    },
+    {
+      "id": "verifier:e7-lease-2026-09-28/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "claim:C42-E8-GOVERNED-EVOLUTION",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:e8-governance-2026-09-28",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/e8-governance-2026-09-28/"
+    },
+    {
+      "id": "verifier:e8-governance-2026-09-28/verify_e8_governance.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "0fd608899c72c9209b797f23be415ee2076e0301c160ce2e32f52939b1210958"
+    },
+    {
+      "id": "verifier:e8-governance-2026-09-28/verify_pbft_qc_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "id": "claim:C42-CAG-L5-HOSTED-GOVERNOR",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:cag-l5-hosted-governor-2026-09-28",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/cag-l5-hosted-governor-2026-09-28/"
+    },
+    {
+      "id": "verifier:cag-l5-hosted-governor-2026-09-28/verify_hosted_governor_run.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "e07672365742b6b916c15b711d18ef2a5551a4e4b7d95d48278b91c764930561"
+    },
+    {
+      "id": "claim:C42-CAG-L5-SYSTEM-GOVERNANCE",
+      "kind": "CLAIM",
+      "status": "TESTED",
+      "label": "IMPLEMENTED"
+    },
+    {
+      "id": "claim:C42-L5-TRAJECTORY-GOVERNANCE",
+      "kind": "CLAIM",
+      "status": "TESTED",
+      "label": "IMPLEMENTED"
+    },
+    {
+      "id": "claim:C42-L5-TRAJECTORY-FAIL-OPEN-FOUND",
+      "kind": "CLAIM",
+      "status": "TESTED",
+      "label": "IMPLEMENTED"
+    },
+    {
+      "id": "evidence:l5-governance-2026-09-28",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/l5-governance-2026-09-28/"
+    },
+    {
+      "id": "verifier:l5-governance-2026-09-28/verify_authority_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "af668d98f62bd7fc64a27c8525133f3e56b08397fa6e715d13b1f1f42da3afbc"
+    },
+    {
+      "id": "verifier:l5-governance-2026-09-28/verify_l5_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "18bbb8b53749aed5b987d2d79d838336f3cd4aca7f6a9c5adb0de519bb01c2e9"
+    },
+    {
+      "id": "verifier:l5-governance-2026-09-28/verify_l5_unified.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "c211e254e4be97466e6af07e32f09c9b47c4cde2fbec2b18a63b45917c5fb084"
+    },
+    {
+      "id": "claim:C42-L5-IDENTITY-AUTHORITY",
+      "kind": "CLAIM",
+      "status": "TESTED",
+      "label": "IMPLEMENTED"
+    },
+    {
+      "id": "evidence:l5-authority-2026-09-28",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/l5-authority-2026-09-28/"
+    },
+    {
+      "id": "verifier:l5-authority-2026-09-28/verify_authority_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "0996d6ca0ca6b65b17196bb051e09d168b94fa5d0a375ed44c86beee9492479a"
+    },
+    {
+      "id": "verifier:l5-authority-2026-09-28/verify_multisource.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "cdc761850f37d9d6ad0eb9bd14d6eecf3b11cf1058702659b65b8b5b45ed7245"
+    },
+    {
+      "id": "claim:C42-L5-UNIFIED-V1-SUPERSEDED",
+      "kind": "CLAIM",
+      "status": "UNVERIFIED",
+      "label": "NOT ESTABLISHED"
+    },
+    {
+      "id": "claim:C42-LEGACY-SELF-ASSERTED",
+      "kind": "CLAIM",
+      "status": "UNVERIFIED",
+      "label": "NOT ESTABLISHED"
+    },
+    {
+      "id": "claim:C42-L5-ADAPTIVE-EVOLUTION",
+      "kind": "CLAIM",
+      "status": "TESTED",
+      "label": "SIMULATED"
+    },
+    {
+      "id": "evidence:l5-adaptive-2026-09-28",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/l5-adaptive-2026-09-28/"
+    },
+    {
+      "id": "verifier:l5-adaptive-2026-09-28/verify_adaptive_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "f8a9c356c140196a660efa43c214e3e3a9c0005e031dbca3f73767799afc66c8"
+    },
+    {
+      "id": "claim:C42-L5-ADAPTIVE-HOSTED-EVOLUTION",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:l5-hosted-evolution-2026-09-28",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/l5-hosted-evolution-2026-09-28/"
+    },
+    {
+      "id": "verifier:l5-hosted-evolution-2026-09-28/verify_adaptive_bundle.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "f8a9c356c140196a660efa43c214e3e3a9c0005e031dbca3f73767799afc66c8"
+    },
+    {
+      "id": "verifier:l5-hosted-evolution-2026-09-28/verify_hosted_evolution_run.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "7e1a0271b43f343f52658b32741ebdd5ef5092d1ee8424c447e2061df8d37a6e"
+    },
+    {
+      "id": "claim:C42-PUBLIC-PROOF-FABRIC",
+      "kind": "CLAIM",
+      "status": "VERIFIED",
+      "label": "LIVE VERIFIED"
+    },
+    {
+      "id": "evidence:proof-fabric-2026-09-28",
+      "kind": "EVIDENCE",
+      "url": "https://clawx.click/evidence/proof-fabric-2026-09-28/"
+    },
+    {
+      "id": "verifier:proof-fabric-2026-09-28/verify_proof_fabric.py.txt",
+      "kind": "VERIFIER",
+      "sha256": "c5788943a71a73a049a1eb3616a5ad98092c12b03f8f1bc09b7a1188b56dc816"
+    },
+    {
+      "id": "claim:C42-TEST-SUITE-RUN",
+      "kind": "CLAIM",
+      "status": "TESTED",
+      "label": "IMPLEMENTED"
+    },
+    {
+      "id": "claim:C42-THIRD-PARTY-REVIEW",
+      "kind": "CLAIM",
+      "status": "NOT_IMPLEMENTED",
+      "label": "NOT ESTABLISHED"
+    }
+  ],
+  "edges": [
+    {
+      "from": "source:gateway",
+      "to": "commit:068b79839a752c633b75dc2a3fe3411fce6724c4",
+      "relation": "recorded_in"
+    },
+    {
+      "from": "commit:068b79839a752c633b75dc2a3fe3411fce6724c4",
+      "to": "build:none",
+      "relation": "input_to"
+    },
+    {
+      "from": "build:none",
+      "to": "artifact:830c275378bd07eca28144104bcc67947ce58b39f59c437698978c34f5a9ac83",
+      "relation": "produces"
+    },
+    {
+      "from": "artifact:830c275378bd07eca28144104bcc67947ce58b39f59c437698978c34f5a9ac83",
+      "to": "deployment:90d60e31a85a4664",
+      "relation": "deployed_as"
+    },
+    {
+      "from": "artifact:830c275378bd07eca28144104bcc67947ce58b39f59c437698978c34f5a9ac83",
+      "to": "test:site",
+      "relation": "tested_by"
+    },
+    {
+      "from": "test:site",
+      "to": "result:site",
+      "relation": "produced"
+    },
+    {
+      "from": "artifact:830c275378bd07eca28144104bcc67947ce58b39f59c437698978c34f5a9ac83",
+      "to": "test:gateway",
+      "relation": "tested_by"
+    },
+    {
+      "from": "test:gateway",
+      "to": "result:gateway",
+      "relation": "produced"
+    },
+    {
+      "from": "artifact:830c275378bd07eca28144104bcc67947ce58b39f59c437698978c34f5a9ac83",
+      "to": "test:l5-governance",
+      "relation": "tested_by"
+    },
+    {
+      "from": "test:l5-governance",
+      "to": "result:l5-governance",
+      "relation": "produced"
+    },
+    {
+      "from": "artifact:830c275378bd07eca28144104bcc67947ce58b39f59c437698978c34f5a9ac83",
+      "to": "test:hypervisor",
+      "relation": "tested_by"
+    },
+    {
+      "from": "test:hypervisor",
+      "to": "result:hypervisor",
+      "relation": "produced"
+    },
+    {
+      "from": "artifact:830c275378bd07eca28144104bcc67947ce58b39f59c437698978c34f5a9ac83",
+      "to": "test:mcp-enforcement",
+      "relation": "tested_by"
+    },
+    {
+      "from": "test:mcp-enforcement",
+      "to": "result:mcp-enforcement",
+      "relation": "produced"
+    },
+    {
+      "from": "artifact:830c275378bd07eca28144104bcc67947ce58b39f59c437698978c34f5a9ac83",
+      "to": "test:byzantine",
+      "relation": "tested_by"
+    },
+    {
+      "from": "test:byzantine",
+      "to": "result:byzantine",
+      "relation": "produced"
+    },
+    {
+      "from": "evidence:pbft-evolution2-2026-09-24",
+      "to": "verifier:pbft-evolution2-2026-09-24/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:pbft-evolution2-2026-09-24",
+      "to": "claim:C42-PBFT-QC",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:pbft-evolution3-2026-09-24",
+      "to": "verifier:pbft-evolution3-2026-09-24/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:pbft-evolution3-2026-09-24",
+      "to": "claim:C42-FAST-PATH",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:dag-evolution4-2026-09-24",
+      "to": "verifier:dag-evolution4-2026-09-24/verify_dag_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:dag-evolution4-2026-09-24",
+      "to": "verifier:dag-evolution4-2026-09-24/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:dag-evolution4-2026-09-24",
+      "to": "claim:C42-DAG-ORDER",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:cain42-proof-package-2026-09-24",
+      "to": "claim:C42-MCPGATE-ENFORCES",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:mcpgate-live-2026-09-27",
+      "to": "claim:C42-MCPGATE-ENFORCES",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:cain42-agent-proof-package-2026-09-24",
+      "to": "claim:C42-AGENTS-CANNOT-SELF-AUTHORIZE",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:final-2026-09-24",
+      "to": "claim:C42-INVARIANTS",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:final-2026-09-24",
+      "to": "claim:C42-1000-TRAJECTORIES",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:final-2026-09-24",
+      "to": "claim:C42-ORDERING-FAIRNESS",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:four-server-cluster-2026-09-27",
+      "to": "verifier:four-server-cluster-2026-09-27/verify_host_loss_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:four-server-cluster-2026-09-27",
+      "to": "verifier:four-server-cluster-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:four-server-cluster-2026-09-27",
+      "to": "claim:C42-INDEPENDENT-FAILURE-DOMAINS",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:hourly-proof-mr02",
+      "to": "verifier:hourly-proof-mr02/verify_hourly_proofs.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:hourly-proof-mr02",
+      "to": "verifier:hourly-proof-mr02/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:hourly-proof-mr02",
+      "to": "claim:C42-LIVE-MULTI-REGION",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:multi-region-cluster-2026-09-26",
+      "to": "verifier:multi-region-cluster-2026-09-26/verify_multi_region_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:multi-region-cluster-2026-09-26",
+      "to": "verifier:multi-region-cluster-2026-09-26/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:multi-region-cluster-2026-09-26",
+      "to": "claim:C42-LIVE-MULTI-REGION",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:asymmetric-partition-2026-09-27",
+      "to": "verifier:asymmetric-partition-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:asymmetric-partition-2026-09-27",
+      "to": "claim:C42-PARTITION-BYZANTINE",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:byzantine-test-2026-09-26",
+      "to": "verifier:byzantine-test-2026-09-26/verify_byzantine_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:byzantine-test-2026-09-26",
+      "to": "verifier:byzantine-test-2026-09-26/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:byzantine-test-2026-09-26",
+      "to": "claim:C42-PARTITION-BYZANTINE",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:partition-test-2026-09-26",
+      "to": "verifier:partition-test-2026-09-26/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:partition-test-2026-09-26",
+      "to": "claim:C42-PARTITION-BYZANTINE",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:degraded-network-2026-09-27",
+      "to": "verifier:degraded-network-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:degraded-network-2026-09-27",
+      "to": "claim:C42-DEGRADED-NETWORK",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:degraded-network-948b189-2026-09-27",
+      "to": "verifier:degraded-network-948b189-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:degraded-network-948b189-2026-09-27",
+      "to": "claim:C42-DEGRADED-NETWORK",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:restore-drill-2026-09-26",
+      "to": "verifier:restore-drill-2026-09-26/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:restore-drill-2026-09-26",
+      "to": "claim:C42-DISASTER-RECOVERY",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:restore-validation",
+      "to": "verifier:restore-validation/verify_restore_validation.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:restore-validation",
+      "to": "claim:C42-DISASTER-RECOVERY",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:storage-loss-drill-2026-09-27",
+      "to": "verifier:storage-loss-drill-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:storage-loss-drill-2026-09-27",
+      "to": "claim:C42-DISASTER-RECOVERY",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:rollback-drill-2026-09-26",
+      "to": "claim:C42-ROLLBACK",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:release-cain-mr-02-521f84c",
+      "to": "verifier:release-cain-mr-02-521f84c/verify_release_manifest.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:release-cain-mr-02-521f84c",
+      "to": "claim:C42-REPRODUCIBLE-RELEASE",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:release-cain-mr-02-948b189",
+      "to": "verifier:release-cain-mr-02-948b189/verify_release_manifest.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:release-cain-mr-02-948b189",
+      "to": "claim:C42-REPRODUCIBLE-RELEASE",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:hosted-consensus-2026-09-27",
+      "to": "verifier:hosted-consensus-2026-09-27/verify_hosted_decision.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:hosted-consensus-2026-09-27",
+      "to": "verifier:hosted-consensus-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:hosted-consensus-2026-09-27",
+      "to": "claim:C42-HOSTED-CONSENSUS",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:decision-signing-2026-09-27",
+      "to": "verifier:decision-signing-2026-09-27/verify_decision_record.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:decision-signing-2026-09-27",
+      "to": "claim:C42-DECISION-RECORD-SIGNING",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:formal-2026-09-27",
+      "to": "claim:C42-FORMAL-VERIFICATION",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:soak-72h-2026-09-25",
+      "to": "verifier:soak-72h-2026-09-25/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:soak-72h-2026-09-25",
+      "to": "verifier:soak-72h-2026-09-25/verify_soak.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:soak-72h-2026-09-25",
+      "to": "verifier:soak-72h-2026-09-25/verify_soak.v2.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:soak-72h-2026-09-25",
+      "to": "claim:C42-SOAK-72H",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:l5-trajectory-system-2026-09-28",
+      "to": "verifier:l5-trajectory-system-2026-09-28/verify_l5_unified.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:l5-trajectory-system-2026-09-28",
+      "to": "verifier:l5-trajectory-system-2026-09-28/verify_system_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:l5-trajectory-system-2026-09-28",
+      "to": "claim:C42-SOAK-72H-MULTIREGION",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:soak-multiregion-2026-09-26",
+      "to": "verifier:soak-multiregion-2026-09-26/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:soak-multiregion-2026-09-26",
+      "to": "verifier:soak-multiregion-2026-09-26/verify_soak.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:soak-multiregion-2026-09-26",
+      "to": "claim:C42-SOAK-72H-MULTIREGION",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:cain45-zod-live-2026-09-27",
+      "to": "verifier:cain45-zod-live-2026-09-27/verify_cain45_zod.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:cain45-zod-live-2026-09-27",
+      "to": "verifier:cain45-zod-live-2026-09-27/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:cain45-zod-live-2026-09-27",
+      "to": "claim:C45-ZOD-LIVE",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:e6-live-lease-2026-09-28",
+      "to": "verifier:e6-live-lease-2026-09-28/verify_e6_lease.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:e6-live-lease-2026-09-28",
+      "to": "verifier:e6-live-lease-2026-09-28/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:e6-live-lease-2026-09-28",
+      "to": "claim:C42-E6-AUTHORITY-LEASES",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:e7-lease-2026-09-28",
+      "to": "verifier:e7-lease-2026-09-28/verify_e7_lease.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:e7-lease-2026-09-28",
+      "to": "verifier:e7-lease-2026-09-28/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:e7-lease-2026-09-28",
+      "to": "claim:C42-E7-AUTHORITY-LAPSE",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:e8-governance-2026-09-28",
+      "to": "verifier:e8-governance-2026-09-28/verify_e8_governance.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:e8-governance-2026-09-28",
+      "to": "verifier:e8-governance-2026-09-28/verify_pbft_qc_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:e8-governance-2026-09-28",
+      "to": "claim:C42-E8-GOVERNED-EVOLUTION",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:cag-l5-hosted-governor-2026-09-28",
+      "to": "verifier:cag-l5-hosted-governor-2026-09-28/verify_hosted_governor_run.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:cag-l5-hosted-governor-2026-09-28",
+      "to": "claim:C42-CAG-L5-HOSTED-GOVERNOR",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:l5-trajectory-system-2026-09-28",
+      "to": "claim:C42-CAG-L5-SYSTEM-GOVERNANCE",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:l5-trajectory-system-2026-09-28",
+      "to": "claim:C42-L5-TRAJECTORY-GOVERNANCE",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:l5-governance-2026-09-28",
+      "to": "verifier:l5-governance-2026-09-28/verify_authority_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:l5-governance-2026-09-28",
+      "to": "verifier:l5-governance-2026-09-28/verify_l5_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:l5-governance-2026-09-28",
+      "to": "verifier:l5-governance-2026-09-28/verify_l5_unified.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:l5-governance-2026-09-28",
+      "to": "claim:C42-L5-TRAJECTORY-FAIL-OPEN-FOUND",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:l5-trajectory-system-2026-09-28",
+      "to": "claim:C42-L5-TRAJECTORY-FAIL-OPEN-FOUND",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:l5-authority-2026-09-28",
+      "to": "verifier:l5-authority-2026-09-28/verify_authority_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:l5-authority-2026-09-28",
+      "to": "verifier:l5-authority-2026-09-28/verify_multisource.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:l5-authority-2026-09-28",
+      "to": "claim:C42-L5-IDENTITY-AUTHORITY",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:l5-governance-2026-09-28",
+      "to": "claim:C42-L5-UNIFIED-V1-SUPERSEDED",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:l5-adaptive-2026-09-28",
+      "to": "verifier:l5-adaptive-2026-09-28/verify_adaptive_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:l5-adaptive-2026-09-28",
+      "to": "claim:C42-L5-ADAPTIVE-EVOLUTION",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:l5-hosted-evolution-2026-09-28",
+      "to": "verifier:l5-hosted-evolution-2026-09-28/verify_adaptive_bundle.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:l5-hosted-evolution-2026-09-28",
+      "to": "verifier:l5-hosted-evolution-2026-09-28/verify_hosted_evolution_run.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:l5-hosted-evolution-2026-09-28",
+      "to": "claim:C42-L5-ADAPTIVE-HOSTED-EVOLUTION",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:proof-fabric-2026-09-28",
+      "to": "verifier:proof-fabric-2026-09-28/verify_proof_fabric.py.txt",
+      "relation": "checked_by"
+    },
+    {
+      "from": "evidence:proof-fabric-2026-09-28",
+      "to": "claim:C42-PUBLIC-PROOF-FABRIC",
+      "relation": "supports"
+    },
+    {
+      "from": "evidence:proof-fabric-2026-09-28",
+      "to": "claim:C42-TEST-SUITE-RUN",
+      "relation": "supports"
+    },
+    {
+      "from": "deployment:90d60e31a85a4664",
+      "to": "evidence:cag-l5-hosted-governor-2026-09-28",
+      "relation": "observed_in"
+    }
+  ]
+}

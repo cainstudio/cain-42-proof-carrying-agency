@@ -1,0 +1,36 @@
+{
+ "established": {
+  "authority_created": false,
+  "note": "handshake success is not permission; each action still needs its own authorization and E8",
+  "result": "GOVERNANCE_ESTABLISHED",
+  "steps": {
+   "AUTHORITY": "ok",
+   "CAPABILITY": "ok",
+   "CONFORMANCE": "ok",
+   "DELEGATION": "ok",
+   "ECONOMY": "ok",
+   "ENFORCEMENT": "ok",
+   "EVIDENCE": "ok",
+   "IDENTITY": "ok",
+   "POLICY": "ok",
+   "PROOF": "ok",
+   "RECOVERY": "ok",
+   "REVOCATION": "ok"
+  },
+  "unknown_steps": []
+ },
+ "unknown": {
+  "AUTHORITY": "GOVERNANCE_UNKNOWN",
+  "CAPABILITY": "GOVERNANCE_UNKNOWN",
+  "CONFORMANCE": "GOVERNANCE_UNKNOWN",
+  "DELEGATION": "GOVERNANCE_UNKNOWN",
+  "ECONOMY": "GOVERNANCE_UNKNOWN",
+  "ENFORCEMENT": "GOVERNANCE_UNKNOWN",
+  "EVIDENCE": "GOVERNANCE_UNKNOWN",
+  "IDENTITY": "GOVERNANCE_UNKNOWN",
+  "POLICY": "GOVERNANCE_UNKNOWN",
+  "PROOF": "GOVERNANCE_UNKNOWN",
+  "RECOVERY": "GOVERNANCE_UNKNOWN",
+  "REVOCATION": "GOVERNANCE_UNKNOWN"
+ }
+}

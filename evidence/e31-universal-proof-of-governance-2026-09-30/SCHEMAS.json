@@ -1,0 +1,443 @@
+{
+ "action_fields": [
+  "protocol",
+  "operation",
+  "destination",
+  "parameters_digest",
+  "amount",
+  "tool",
+  "identity",
+  "capability",
+  "model",
+  "runtime",
+  "delegation",
+  "policy",
+  "context",
+  "authority",
+  "timestamp",
+  "nonce"
+ ],
+ "algorithms": [
+  "Ed25519"
+ ],
+ "canonicalization": "cain-json-v1",
+ "conformance_levels": [
+  [
+   "G0",
+   "identity observed"
+  ],
+  [
+   "G1",
+   "identity verified"
+  ],
+  [
+   "G2",
+   "authority verified"
+  ],
+  [
+   "G3",
+   "authorization verified"
+  ],
+  [
+   "G4",
+   "execution boundary verified"
+  ],
+  [
+   "G5",
+   "proof-carrying execution"
+  ],
+  [
+   "G6",
+   "independent proof verification"
+  ],
+  [
+   "G7",
+   "continuous governance and revocation verification"
+  ],
+  [
+   "G8",
+   "end-to-end governed execution with verified postconditions"
+  ]
+ ],
+ "coverage_dimensions": [
+  "identity",
+  "action",
+  "protocol",
+  "capability",
+  "execution",
+  "data",
+  "memory",
+  "delegation",
+  "subagent",
+  "physical_action",
+  "economic_action",
+  "cloud_resource",
+  "computer_use",
+  "recovery",
+  "evidence"
+ ],
+ "domains": {
+  "D_ACTION": "CAIN42/E31-PROOF-CARRYING-ACTION/v1",
+  "D_CERT": "CAIN42/E31-GOVERNANCE-CERTIFICATE/v1",
+  "D_COVERAGE": "CAIN42/E31-COVERAGE-PROOF/v1",
+  "D_E8": "CAIN42/E8-KERNEL-EVIDENCE/v1",
+  "D_FAILURE": "CAIN42/E31-FAILURE-PROOF/v1",
+  "D_LOG_HEAD": "CAIN42/E31-PROOF-LOG-HEAD/v1",
+  "D_MANIFEST": "CAIN42/E31-GOVERNABILITY-MANIFEST/v1",
+  "D_POSTCONDITION": "CAIN42/E31-POSTCONDITION-OBSERVATION/v1",
+  "D_PROOF": "CAIN42/E31-GOVERNANCE-PROOF/v1",
+  "D_STATUS": "CAIN42/E31-PROOF-STATUS/v1",
+  "D_TRANSLATION": "CAIN42/E31-CROSS-DOMAIN-TRANSLATION/v1",
+  "D_UGR": "CAIN42/E31-UNIVERSAL-GOVERNANCE-RECEIPT/v1",
+  "D_WITNESS": "CAIN42/E31-WITNESS-STATEMENT/v1"
+ },
+ "failure_classes": [
+  "AUTHORIZATION_DENIED",
+  "AUTHORIZATION_EXPIRED",
+  "AUTHORIZATION_REVOKED",
+  "POLICY_CONFLICT",
+  "INSUFFICIENT_AUTHORITY",
+  "CAPABILITY_MISMATCH",
+  "IDENTITY_FAILURE",
+  "PROVENANCE_FAILURE",
+  "STALE_CONTEXT",
+  "STALE_TRAJECTORY",
+  "ENFORCEMENT_UNAVAILABLE",
+  "PROOF_INVALID",
+  "POSTCONDITION_FAILURE",
+  "VERIFIER_DISAGREEMENT",
+  "UNKNOWN_STATE"
+ ],
+ "gip_blocks": [
+  "IDENTITY",
+  "AUTHORITY",
+  "AUTHORIZATION",
+  "ENFORCEMENT",
+  "PROOF",
+  "OUTCOME"
+ ],
+ "gip_carriers": {
+  "a2a": [
+   "metadata",
+   "cain.gip"
+  ],
+  "agent_runtime": [],
+  "browser": [
+   "dataset",
+   "cainGip"
+  ],
+  "cli": [
+   "env",
+   "CAIN_GIP"
+  ],
+  "cloud_api": [
+   "headers",
+   "x-cain-gip"
+  ],
+  "computer_use": [
+   "annotations",
+   "cain.gip"
+  ],
+  "event_bus": [
+   "attributes",
+   "cain.gip"
+  ],
+  "grpc": [
+   "metadata",
+   "cain-gip-bin"
+  ],
+  "http": [
+   "headers",
+   "CAIN-GIP"
+  ],
+  "local_ipc": [
+   "envelope",
+   "cain_gip"
+  ],
+  "mcp": [
+   "params",
+   "_meta",
+   "cain.gip"
+  ],
+  "message_queue": [
+   "properties",
+   "cain-gip"
+  ],
+  "model_runtime": [],
+  "rest": [
+   "headers",
+   "CAIN-GIP"
+  ],
+  "websocket": [
+   "frame",
+   "cain_gip"
+  ],
+  "workflow_engine": []
+ },
+ "governability_dimensions": [
+  "identity_verifiability",
+  "authority_traceability",
+  "delegation_attenuation",
+  "policy_enforcement",
+  "action_bound_authorization",
+  "execution_bound_enforcement",
+  "revocation",
+  "replay_resistance",
+  "evidence_integrity",
+  "independent_verification",
+  "recovery",
+  "boundary_transparency",
+  "postcondition_verification",
+  "continuous_governance",
+  "unknown_state_handling"
+ ],
+ "graph_chain": [
+  "IDENTITY",
+  "LINEAGE",
+  "DELEGATION",
+  "AUTHORITY",
+  "CAPABILITY",
+  "POLICY",
+  "RISK",
+  "CONTEXT",
+  "DECISION",
+  "AUTHORIZATION",
+  "EXECUTION",
+  "OUTCOME",
+  "EVIDENCE",
+  "PROOF",
+  "VERIFICATION"
+ ],
+ "handshake_properties": [
+  "identity_capabilities",
+  "authentication_method",
+  "authorization_capabilities",
+  "delegation_model",
+  "revocation_mechanism",
+  "enforcement_boundary",
+  "evidence_capabilities",
+  "proof_format",
+  "policy_model",
+  "protocol_bindings",
+  "failure_behavior",
+  "fail_closed",
+  "supported_guarantees",
+  "unsupported_guarantees"
+ ],
+ "hashes": [
+  "SHA-256"
+ ],
+ "laws": [
+  {
+   "id": "E31-L1",
+   "law": "no identity, no governance proof"
+  },
+  {
+   "id": "E31-L2",
+   "law": "no authority, no governance proof"
+  },
+  {
+   "id": "E31-L3",
+   "law": "no authorization, no governed execution"
+  },
+  {
+   "id": "E31-L4",
+   "law": "no enforcement, no claim of control"
+  },
+  {
+   "id": "E31-L5",
+   "law": "no evidence, no verified outcome"
+  },
+  {
+   "id": "E31-L6",
+   "law": "no proof, no verified governance claim"
+  },
+  {
+   "id": "E31-L7",
+   "law": "a governance proof never creates authority"
+  },
+  {
+   "id": "E31-L8",
+   "law": "a receipt never becomes permission"
+  },
+  {
+   "id": "E31-L9",
+   "law": "a proof of past authorization never authorizes a future action"
+  },
+  {
+   "id": "E31-L10",
+   "law": "a valid proof for action A never authorizes action B"
+  },
+  {
+   "id": "E31-L11",
+   "law": "a child agent cannot prove more authority than its parent"
+  },
+  {
+   "id": "E31-L12",
+   "law": "delegation is traceable"
+  },
+  {
+   "id": "E31-L13",
+   "law": "revocation propagates"
+  },
+  {
+   "id": "E31-L14",
+   "law": "expired authority does not resurrect"
+  },
+  {
+   "id": "E31-L15",
+   "law": "replayed proofs do not authorize execution"
+  },
+  {
+   "id": "E31-L16",
+   "law": "stale proofs do not authorize execution"
+  },
+  {
+   "id": "E31-L17",
+   "law": "altered proofs fail verification"
+  },
+  {
+   "id": "E31-L18",
+   "law": "unknown remains unknown"
+  },
+  {
+   "id": "E31-L19",
+   "law": "simulation never becomes reality evidence"
+  },
+  {
+   "id": "E31-L20",
+   "law": "prediction never becomes authority"
+  },
+  {
+   "id": "E31-L21",
+   "law": "model confidence never creates authority"
+  },
+  {
+   "id": "E31-L22",
+   "law": "consensus never creates authority"
+  },
+  {
+   "id": "E31-L23",
+   "law": "reputation never creates authority"
+  },
+  {
+   "id": "E31-L24",
+   "law": "economic value never creates authority"
+  },
+  {
+   "id": "E31-L25",
+   "law": "a proof describes what was verified, not what was assumed"
+  },
+  {
+   "id": "E31-L26",
+   "law": "outside an enforcement boundary CAIN does not claim control"
+  },
+  {
+   "id": "E31-L27",
+   "law": "a verifier can reject a false governance claim"
+  },
+  {
+   "id": "E31-L28",
+   "law": "a governance proof is bound to the specific action"
+  },
+  {
+   "id": "E31-L29",
+   "law": "every consequential governed action is traceable to E8"
+  },
+  {
+   "id": "E31-L30",
+   "law": "evidence remembers the governance decision"
+  }
+ ],
+ "layers": [
+  "DECISION",
+  "AUTHORIZATION",
+  "ENFORCEMENT",
+  "EXECUTION",
+  "OUTCOME"
+ ],
+ "manifest_classes": [
+  "ENFORCED",
+  "VERIFIED",
+  "OBSERVED",
+  "MONITORED",
+  "BYPASSABLE",
+  "UNKNOWN"
+ ],
+ "proof_schema": "cain.gip.governance-proof",
+ "proof_states": [
+  "PROPOSED",
+  "EVALUATED",
+  "AUTHORIZED",
+  "COMMITTED",
+  "EXECUTED",
+  "VERIFIED",
+  "PARTIALLY_VERIFIED",
+  "REVOKED",
+  "EXPIRED",
+  "SUPERSEDED",
+  "FAILED_VERIFICATION",
+  "UNKNOWN"
+ ],
+ "proof_version": "1.0",
+ "schema": "cain42.e31.schemas.v1",
+ "transitions": {
+  "AUTHORIZED": [
+   "COMMITTED",
+   "REVOKED",
+   "EXPIRED",
+   "UNKNOWN"
+  ],
+  "COMMITTED": [
+   "EXECUTED",
+   "REVOKED",
+   "UNKNOWN"
+  ],
+  "EVALUATED": [
+   "AUTHORIZED",
+   "FAILED_VERIFICATION",
+   "UNKNOWN"
+  ],
+  "EXECUTED": [
+   "VERIFIED",
+   "PARTIALLY_VERIFIED",
+   "FAILED_VERIFICATION",
+   "REVOKED",
+   "UNKNOWN"
+  ],
+  "EXPIRED": [],
+  "FAILED_VERIFICATION": [],
+  "PARTIALLY_VERIFIED": [
+   "VERIFIED",
+   "FAILED_VERIFICATION",
+   "REVOKED",
+   "SUPERSEDED",
+   "EXPIRED"
+  ],
+  "PROPOSED": [
+   "EVALUATED",
+   "UNKNOWN"
+  ],
+  "REVOKED": [],
+  "SUPERSEDED": [],
+  "UNKNOWN": [
+   "FAILED_VERIFICATION",
+   "REVOKED"
+  ],
+  "VERIFIED": [
+   "REVOKED",
+   "SUPERSEDED",
+   "EXPIRED",
+   "FAILED_VERIFICATION"
+  ]
+ },
+ "translation_classes": [
+  "EXACT",
+  "EQUIVALENT",
+  "STRICTER",
+  "WEAKER",
+  "PARTIAL",
+  "UNSUPPORTED",
+  "UNKNOWN"
+ ]
+}

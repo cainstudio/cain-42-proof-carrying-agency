@@ -1,0 +1,11 @@
+{
+ "errors": 0,
+ "exit_code": 0,
+ "failed": 0,
+ "files": [
+  "tests/test_cain42_e34_proof_carrying_agency.py"
+ ],
+ "passed": 13,
+ "schema": "cain42.e34.test-results.v1",
+ "summary": "13 passed in 60.16s (0:01:00)"
+}

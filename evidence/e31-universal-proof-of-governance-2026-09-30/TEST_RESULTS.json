@@ -1,0 +1,11 @@
+{
+ "errors": 0,
+ "exit_code": 0,
+ "failed": 0,
+ "files": [
+  "tests/test_cain42_e31_proof_of_governance.py"
+ ],
+ "passed": 15,
+ "schema": "cain42.e31.test-results.v1",
+ "summary": "15 passed in 66.67s (0:01:06)"
+}

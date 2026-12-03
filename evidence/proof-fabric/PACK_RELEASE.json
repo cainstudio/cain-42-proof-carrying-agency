@@ -1,0 +1,15 @@
+{
+  "schema": "cain42.proof.pack_release.v1",
+  "file": "CAIN42_EVIDENCE_PACK.zip",
+  "sha256": "ea7193f2052f8b5715d8aedf4073ca62bced9e5e38ea5d6941c9d96c16f88ea4",
+  "bytes": 11848011,
+  "pack_manifest_digest_sha256": "ef580d6a21b6ea4958ddcf8b6738515a078b0d71d1307e4821e551bc65932ffb",
+  "generated": "2026-09-30T02:40:59Z",
+  "signature": {
+    "algorithm": "Ed25519",
+    "domain": "CAIN42/PUBLIC-PROOF-FABRIC/v1",
+    "digest_sha256": "a30a3bd009418336e10bfbaa97de41105b4e237b67f42a6856be0bfcb46c960a",
+    "public_key_b64": "t1I4vBpOasgbBSWYTN2g7xL1En7qZ6lhgbt6n2OpeG8=",
+    "signature_b64": "YzjZKGskE0CTfwZ7alQz4qAYyV1dkDN4Y0jjoOwxQtyAPaXpkz1Rv2/hTJl6oIJa8Wb+vcDNeNuDj+mByvDHBA=="
+  }
+}

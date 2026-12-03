@@ -1,0 +1,15 @@
+{
+ "limitations": [
+  "An in-process TESTED library; not hosted; not wired into the gateway, MCPGate or the clusters.",
+  "Witnesses and the dispute engine run in the same process as CAIN: diverse code and separate keys, not separate organizations. No third party has verified any proof.",
+  "CAIN-GIP carriers are in-process reference adapters; no protocol has a network wire implementation. Agent runtimes, model runtimes and workflow engines have no carrier (NOT IMPLEMENTED).",
+  "Trust anchors are published in the same bundle as the proofs: a verifier checks internal consistency against them, not that they belong to a real operator.",
+  "Postconditions are observations by a registered observer key; they say nothing about physical truth.",
+  "World-state version and trajectory are recorded as UNKNOWN: E31 does not bind a world model.",
+  "No trusted time source: validity windows use the issuer's clock; partition behaviour is not addressed.",
+  "Hardware attestation UNKNOWN; zero-knowledge proofs NOT IMPLEMENTED; no external review.",
+  "Scale rows are synthetic and in-process; the 100,000-proof row uses real crypto over synthetic content and the 1,000,000 row is hashing only.",
+  "cain-json-v1 canonicalization is not RFC 8785 JCS."
+ ],
+ "schema": "cain42.e31.limitations.v1"
+}

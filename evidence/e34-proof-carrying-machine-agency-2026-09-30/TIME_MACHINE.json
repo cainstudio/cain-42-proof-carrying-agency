@@ -1,0 +1,19 @@
+{
+ "KNOWN_AT_TIME_T": {
+  "at": 1001925,
+  "authority": "45f03cea79303063311b41c3a0100a2f09704347fa2a4c8492f49a879a3456be",
+  "authorization": "gat_de8594b3a4abc8acdf74ea97",
+  "boundary": "E8 ActionCommitBoundary via E25 sealed executor",
+  "capability": "write",
+  "evidence": "f04598bbbca5721d1da78a507a72d5c1d4f491321873b527a837766758cfbc6c",
+  "policy": "10f1396306a1da5f1d3055dd101e18aa10170ba7c8b88c30550084cc23affd8c",
+  "revocation": "VERIFIED",
+  "risk": "7095472212dd6f4c03a7b63d48e349399498af2daad63caf9bdfcc41f9011fbc"
+ },
+ "KNOWN_NOW": {
+  "policy": "current"
+ },
+ "authority_granted": "NONE",
+ "present_policy_applied_to_past": false,
+ "proof": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c"
+}

@@ -1,0 +1,416 @@
+{
+ "action_proof_fields": [
+  "agent_identity",
+  "execution_identity",
+  "runtime_identity",
+  "environment_identity",
+  "capability_set",
+  "authority_grant",
+  "delegation_chain",
+  "policy_version",
+  "policy_digest",
+  "risk_state",
+  "context_digest",
+  "intent_digest",
+  "decision_digest",
+  "evidence_digest",
+  "trajectory_digest",
+  "authorization_token",
+  "e8_commit",
+  "execution_boundary",
+  "execution_receipt",
+  "outcome",
+  "post_execution_evidence",
+  "revocation_state",
+  "timestamp",
+  "governance_epoch",
+  "proof_version",
+  "verification_status"
+ ],
+ "canonical": "sorted keys, no whitespace, ASCII, no floats; digest = sha256(canonical({domain, body})); Ed25519 over the hex digest",
+ "completeness": [
+  "COMPLETE",
+  "PARTIAL",
+  "INCOMPLETE",
+  "INVALID",
+  "STALE",
+  "REVOKED",
+  "CONFLICTED",
+  "UNVERIFIED",
+  "SIMULATED",
+  "OBSERVED_ONLY",
+  "ENFORCED",
+  "UNKNOWN"
+ ],
+ "coverage": [
+  "ENFORCED",
+  "VERIFIED",
+  "ATTESTED",
+  "OBSERVED",
+  "MONITORED",
+  "PARTIAL",
+  "BYPASSABLE",
+  "UNCONTROLLED",
+  "UNKNOWN"
+ ],
+ "domains": {
+  "ACTION-PROOF": "CAIN42/E38-ACTION-PROOF/v1",
+  "BRIDGE": "CAIN42/E38-BRIDGE/v1",
+  "CLAIM-GRAPH": "CAIN42/E38-CLAIM-GRAPH/v1",
+  "COMPOSITE": "CAIN42/E38-COMPOSITE/v1",
+  "CONFORMANCE-CERT": "CAIN42/E38-CONFORMANCE-CERT/v1",
+  "COVERAGE-CERT": "CAIN42/E38-COVERAGE-CERT/v1",
+  "DISCLOSURE": "CAIN42/E38-DISCLOSURE/v1",
+  "EVIDENCE-CERT": "CAIN42/E38-EVIDENCE-CERT/v1",
+  "EXECUTION-CERT": "CAIN42/E38-EXECUTION-CERT/v1",
+  "FAILURE": "CAIN42/E38-FAILURE/v1",
+  "FEDERATION": "CAIN42/E38-FEDERATION/v1",
+  "GIP": "CAIN42/E38-GIP/v1",
+  "HANDSHAKE": "CAIN42/E38-HANDSHAKE/v1",
+  "LAYER-PROOF": "CAIN42/E38-LAYER-PROOF/v1",
+  "LOG-HEAD": "CAIN42/E38-LOG-HEAD/v1",
+  "MANIFEST": "CAIN42/E38-MANIFEST/v1",
+  "MASTER": "CAIN42/E38-MASTER/v1",
+  "NEGOTIATION": "CAIN42/E38-NEGOTIATION/v1",
+  "RECEIPT": "CAIN42/E38-RECEIPT/v1",
+  "RECOVERY": "CAIN42/E38-RECOVERY/v1",
+  "REVOCATION": "CAIN42/E38-REVOCATION/v1",
+  "TRANSLATION": "CAIN42/E38-TRANSLATION/v1"
+ },
+ "evidence_basis": [
+  "OBSERVED",
+  "VERIFIED",
+  "DERIVED",
+  "UNVERIFIED",
+  "COUNTERFACTUAL",
+  "SIMULATED",
+  "PREDICTED"
+ ],
+ "freshness_causes": [
+  "expired_authority",
+  "policy_change",
+  "identity_rotation",
+  "capability_mutation",
+  "runtime_migration",
+  "environment_drift",
+  "trust_domain_change",
+  "risk_escalation",
+  "trajectory_drift",
+  "evidence_revocation",
+  "delegation_revocation",
+  "governance_epoch_change",
+  "execution_boundary_change",
+  "model_runtime_substitution",
+  "time_window_expiration"
+ ],
+ "laws": [
+  {
+   "id": "I38-001",
+   "law": "a valid proof cannot create authority"
+  },
+  {
+   "id": "I38-002",
+   "law": "a valid identity cannot create authority"
+  },
+  {
+   "id": "I38-003",
+   "law": "a valid capability cannot create authority"
+  },
+  {
+   "id": "I38-004",
+   "law": "a proof cannot authorize an action after authority expiration"
+  },
+  {
+   "id": "I38-005",
+   "law": "a revoked delegation cannot authorize future execution"
+  },
+  {
+   "id": "I38-006",
+   "law": "a stale proof cannot authorize future execution"
+  },
+  {
+   "id": "I38-007",
+   "law": "a partial proof cannot be represented as complete"
+  },
+  {
+   "id": "I38-008",
+   "law": "unknown cannot become verified by composition"
+  },
+  {
+   "id": "I38-009",
+   "law": "observed cannot become enforced by translation"
+  },
+  {
+   "id": "I38-010",
+   "law": "simulation cannot become physical evidence"
+  },
+  {
+   "id": "I38-011",
+   "law": "model confidence cannot become authority"
+  },
+  {
+   "id": "I38-012",
+   "law": "consensus cannot become authorization"
+  },
+  {
+   "id": "I38-013",
+   "law": "reputation cannot become authorization"
+  },
+  {
+   "id": "I38-014",
+   "law": "proof verification cannot bypass E8"
+  },
+  {
+   "id": "I38-015",
+   "law": "proof generation cannot bypass E8"
+  },
+  {
+   "id": "I38-016",
+   "law": "receipt creation cannot retroactively authorize execution"
+  },
+  {
+   "id": "I38-017",
+   "law": "execution success cannot prove authorization existed unless bound to the authorization record"
+  },
+  {
+   "id": "I38-018",
+   "law": "a revoked dependency invalidates dependent proof claims"
+  },
+  {
+   "id": "I38-019",
+   "law": "cross-domain translation cannot silently increase authority"
+  },
+  {
+   "id": "I38-020",
+   "law": "protocol negotiation cannot increase authority"
+  },
+  {
+   "id": "I38-021",
+   "law": "governance portability does not imply authority portability"
+  },
+  {
+   "id": "I38-022",
+   "law": "verification portability does not imply safety certification"
+  },
+  {
+   "id": "I38-023",
+   "law": "a proof from one environment cannot automatically authorize another environment"
+  },
+  {
+   "id": "I38-024",
+   "law": "runtime substitution requires explicit governance evaluation"
+  },
+  {
+   "id": "I38-025",
+   "law": "every consequential governed action remains traceable to E8"
+  },
+  {
+   "id": "I38-026",
+   "law": "a handshake cannot create authority that did not previously exist"
+  },
+  {
+   "id": "I38-027",
+   "law": "federation never silently merges authority"
+  },
+  {
+   "id": "I38-028",
+   "law": "a lossy translation is never silent"
+  },
+  {
+   "id": "I38-029",
+   "law": "unavailable verification is never fabricated"
+  },
+  {
+   "id": "I38-030",
+   "law": "revocation is never claimed instantaneous unless measured"
+  },
+  {
+   "id": "I38-031",
+   "law": "recovery never resurrects revoked or expired authority"
+  },
+  {
+   "id": "I38-032",
+   "law": "a coverage certificate is not a security certification"
+  },
+  {
+   "id": "I38-033",
+   "law": "an execution certificate does not claim the action was safe"
+  },
+  {
+   "id": "I38-034",
+   "law": "software attestation is not hardware attestation"
+  },
+  {
+   "id": "I38-035",
+   "law": "a predicted outcome is not an observed outcome"
+  },
+  {
+   "id": "I38-036",
+   "law": "a digital-twin result is not a real-world result"
+  },
+  {
+   "id": "I38-037",
+   "law": "proofs never carry secrets"
+  },
+  {
+   "id": "I38-038",
+   "law": "a proof status never collapses into one trusted status"
+  },
+  {
+   "id": "I38-039",
+   "law": "a claim missing any evidence link is not fully verified"
+  },
+  {
+   "id": "I38-040",
+   "law": "failures become evidence and are never hidden"
+  },
+  {
+   "id": "I38-041",
+   "law": "no revocation state -> no assumed validity"
+  },
+  {
+   "id": "I38-042",
+   "law": "UNKNOWN -> UNKNOWN"
+  }
+ ],
+ "layer_kinds": [
+  "IDENTITY",
+  "CAPABILITY",
+  "DELEGATION",
+  "POLICY",
+  "RISK",
+  "EVIDENCE",
+  "AUTHORIZATION",
+  "COMMIT",
+  "EXECUTION",
+  "OUTCOME",
+  "ENVIRONMENT",
+  "ENFORCEMENT",
+  "REVOCATION",
+  "CONTINUITY",
+  "MIGRATION",
+  "RECOVERY",
+  "FEDERATION",
+  "CONFORMANCE",
+  "GOVERNABILITY"
+ ],
+ "log_fields": [
+  "proof_id",
+  "proof_type",
+  "version",
+  "timestamp",
+  "status",
+  "verification_result",
+  "claim_class",
+  "artifact_digest",
+  "bundle_digest",
+  "revocation_state"
+ ],
+ "manifest_fields": [
+  "identity",
+  "supported_protocols",
+  "supported_governance",
+  "enforcement_boundaries",
+  "proof_formats",
+  "authorization_models",
+  "delegation_models",
+  "revocation_models",
+  "evidence_models",
+  "runtime_requirements",
+  "security_properties",
+  "limitations",
+  "unknowns",
+  "version"
+ ],
+ "receipt_fields": [
+  "action_digest",
+  "decision_digest",
+  "authorization_digest",
+  "execution_digest",
+  "result_digest",
+  "evidence_refs",
+  "timestamp",
+  "governance_epoch",
+  "signer",
+  "verifier_status"
+ ],
+ "required_layers": [
+  "IDENTITY",
+  "CAPABILITY",
+  "DELEGATION",
+  "POLICY",
+  "RISK",
+  "EVIDENCE",
+  "AUTHORIZATION",
+  "COMMIT",
+  "EXECUTION",
+  "OUTCOME",
+  "ENVIRONMENT",
+  "ENFORCEMENT"
+ ],
+ "revocation_kinds": [
+  "proof",
+  "authority",
+  "identity",
+  "delegation",
+  "capability",
+  "policy",
+  "evidence",
+  "runtime",
+  "environment",
+  "certificate",
+  "trust_domain"
+ ],
+ "statuses": [
+  "GENERATED",
+  "SIGNED",
+  "VERIFIED",
+  "PARTIALLY_VERIFIED",
+  "REPRODUCIBLE",
+  "PUBLICLY_VERIFIED",
+  "STALE",
+  "REVOKED",
+  "INVALID",
+  "INCOMPLETE",
+  "SIMULATED",
+  "OBSERVED_ONLY",
+  "ENFORCED",
+  "UNKNOWN",
+  "SUPERSEDED"
+ ],
+ "translation_fields": [
+  "issuer",
+  "subject",
+  "audience",
+  "scope",
+  "constraints",
+  "delegation",
+  "expiration",
+  "provenance",
+  "policy",
+  "verification_status"
+ ],
+ "trust_dimensions": [
+  "identity_integrity",
+  "authority_integrity",
+  "capability_integrity",
+  "delegation_integrity",
+  "policy_integrity",
+  "evidence_integrity",
+  "execution_integrity",
+  "environment_integrity",
+  "proof_integrity",
+  "enforcement_integrity",
+  "revocation_integrity",
+  "continuity_integrity",
+  "conformance_integrity"
+ ],
+ "verdicts": [
+  "VALID",
+  "INVALID",
+  "INCOMPLETE",
+  "STALE",
+  "REVOKED",
+  "UNKNOWN"
+ ]
+}

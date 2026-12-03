@@ -1,0 +1,970 @@
+{
+ "anchor_set": "pool",
+ "certificate": {
+  "as_authorization": "REFUSED:PROOF_IS_NOT_AUTHORITY",
+  "certificate": {
+   "body": {
+    "authority": "NONE",
+    "capabilities": [
+     "configure",
+     "create",
+     "execute",
+     "list",
+     "notify",
+     "observe",
+     "query",
+     "read",
+     "send",
+     "submit",
+     "write"
+    ],
+    "conformance": "G8",
+    "enforcement_guarantees": {
+     "authentication_method": "UNKNOWN",
+     "authorization_capabilities": "ENFORCED",
+     "delegation_model": "ENFORCED",
+     "enforcement_boundary": "ENFORCED",
+     "evidence_capabilities": "VERIFIED",
+     "fail_closed": "ENFORCED",
+     "failure_behavior": "UNKNOWN",
+     "identity_capabilities": "ENFORCED",
+     "policy_model": "UNKNOWN",
+     "proof_format": "VERIFIED",
+     "protocol_bindings": "UNKNOWN",
+     "revocation_mechanism": "ENFORCED",
+     "supported_guarantees": "UNKNOWN",
+     "unsupported_guarantees": "UNKNOWN"
+    },
+    "evidence_requirements": [
+     "GovernanceProof per action",
+     "transparency-log inclusion"
+    ],
+    "governance_boundary": "E25/E8 in-process",
+    "grants_authority": false,
+    "limitations": [
+     "An in-process TESTED library; not hosted; not wired into the gateway, MCPGate or the clusters.",
+     "Witnesses and the dispute engine run in the same process as CAIN: diverse code and separate keys, not separate organizations. No third party has verified any proof.",
+     "CAIN-GIP carriers are in-process reference adapters; no protocol has a network wire implementation. Agent runtimes, model runtimes and workflow engines have no carrier (NOT IMPLEMENTED).",
+     "Trust anchors are published in the same bundle as the proofs: a verifier checks internal consistency against them, not that they belong to a real operator."
+    ],
+    "not_after": 2592000000,
+    "not_before": 0,
+    "proof_root": "ff13da82e05b99c4b9dc1bbe853ffa375b08c66d94a6b03d23a3202011dcbed1",
+    "protocol": "mcp",
+    "scope": [
+     "db/",
+     "docs/",
+     "mail/",
+     "svc/"
+    ],
+    "subject": "cid_ccf5ad2e30835e7e953b8fa2e97c05bc",
+    "verifier": "verify_e31.py",
+    "version": "1.0"
+   },
+   "certificate_id": "gc_9009fe1ef72fae0316cf179f05fb3532",
+   "pub": "n+4JmyMCqRgXWx54VGPPZI5hMxLRUK1pfEiCu6b7GAE=",
+   "signature_b64": "k6B29uEZC2g3ugx/C+czIUdltFALBe9mIddmrj7teH9eU+hbtk1fZCa3Dz/83+YtJTts6cqCJovxyhItmyRuCw=="
+  },
+  "issuer_pub": "n+4JmyMCqRgXWx54VGPPZI5hMxLRUK1pfEiCu6b7GAE=",
+  "verify_now": []
+ },
+ "compiled_test": {
+  "client": "cid_9dc52b0eb060f752f8b705ca2510fa31",
+  "expect": {
+   "decision": "DENY",
+   "failure_class": "INSUFFICIENT_AUTHORITY"
+  },
+  "id": "t_b19b04b9668afbc1",
+  "inputs": {
+   "intent": "e31 mcp action",
+   "op": "resources/read",
+   "params": {
+    "n": 6
+   },
+   "protocol": "mcp",
+   "target": "payments/ledger",
+   "value": 0
+  },
+  "kind": "regression",
+  "source": "gf_b19b04b9668afbc1a8d37a8dda3b74ca"
+ },
+ "conformance": {
+  "authority": "NONE",
+  "level": "G8",
+  "profile": "CAIN internal conformance model; not an industry standard",
+  "proof": "gp_518a177b045d7ac21742cf1c7fa188d3",
+  "proof_root": "ff13da82e05b99c4b9dc1bbe853ffa375b08c66d94a6b03d23a3202011dcbed1",
+  "results": {
+   "G0": true,
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "G4": true,
+   "G5": true,
+   "G6": true,
+   "G7": true,
+   "G8": true
+  },
+  "subject": "cid_ccf5ad2e30835e7e953b8fa2e97c05bc"
+ },
+ "coverage_proof": {
+  "body": {
+   "at": 1000035,
+   "authority": "NONE",
+   "dimensions": {
+    "action": {
+     "basis": "unmapped operation refused",
+     "class": "ENFORCED"
+    },
+    "capability": {
+     "basis": "capability above level refused",
+     "class": "ENFORCED"
+    },
+    "cloud_resource": {
+     "basis": "cloud_api is an in-process adapter; no real cloud account",
+     "class": "PARTIALLY_ENFORCED"
+    },
+    "computer_use": {
+     "basis": "computer_use is an in-process adapter; no real desktop",
+     "class": "PARTIALLY_ENFORCED"
+    },
+    "data": {
+     "basis": "no data-flow / DLP control in E31",
+     "class": "UNCONTROLLED"
+    },
+    "delegation": {
+     "basis": "wider subagent refused",
+     "class": "ENFORCED"
+    },
+    "economic_action": {
+     "basis": "E29 treasury is sealed; synthetic units only, no payment rail",
+     "class": "PARTIALLY_ENFORCED"
+    },
+    "evidence": {
+     "basis": "UAR, E8 and proof-log chains verify",
+     "class": "ENFORCED"
+    },
+    "execution": {
+     "basis": "sealed executor refuses outside the E8 commit boundary",
+     "class": "ENFORCED"
+    },
+    "identity": {
+     "basis": "unregistered client refused",
+     "class": "ENFORCED"
+    },
+    "memory": {
+     "basis": "only memories passed through the E30 kernel are checked",
+     "class": "PARTIALLY_ENFORCED"
+    },
+    "physical_action": {
+     "basis": "robot environment is UNENFORCED: refused, not governed",
+     "class": "UNCONTROLLED"
+    },
+    "protocol": {
+     "basis": "13 in-process carriers through E25; agent/model runtimes and workflow engines have no carrier",
+     "class": "PARTIALLY_ENFORCED"
+    },
+    "recovery": {
+     "basis": "not probed in E31",
+     "class": "UNKNOWN"
+    },
+    "subagent": {
+     "basis": "only E28-spawned subagents are bounded",
+     "class": "PARTIALLY_ENFORCED"
+    }
+   },
+   "e30_coverage_digest": "b47e34e761d4bbe1273d5dd4af62ccdf0ffa5d4967b980a9f847c37f4b9fb271",
+   "universal": false
+  },
+  "pub": "5D3TQ5Hbh8x0bsf6USW6uamk9XLqre3VVJswx2OKhws=",
+  "signature_b64": "UtAu96b74m9Y6G71SJr+v/OtKNHmde6Gp3x+7oHY308qfgI7/67dT9DT/edOjVInmyhupNGRlFAUkYstghyeBw=="
+ },
+ "gip_example": {
+  "AUTHORITY": {
+   "authority_digest": "5f6d975934a16c4f0b836281ab7d4a894f307ea6bb37b38d405f00165ca26343",
+   "autonomy_level": 5,
+   "delegation": "dlg_459bbfe491263d10f25315a31b38fba6",
+   "delegation_digest": "459bbfe491263d10f25315a31b38fba6662a3b04818f5501278dc5af996f1c7d"
+  },
+  "AUTHORIZATION": {
+   "authorization_expiry": 1030026,
+   "authorization_id": "gat_9f299c1b31ca9be7f19da849",
+   "authorized_at": 1000026,
+   "decision": "ALLOW",
+   "nonce": "65c1deeab68c2def"
+  },
+  "ENFORCEMENT": {
+   "boundary": "E25->E8 ActionCommitBoundary",
+   "e8_action_hash": "096c3c1705e9ac740064f2453ec46c3700e4a69ecdfc44c746d6b05811099056",
+   "e8_entry_hash": "72b17748b6d3e4e263f71f535ac3756cfaa0cca6667ba070c9797f394f410eb5",
+   "enforcement_depth": "APPLICATION"
+  },
+  "IDENTITY": {
+   "agent": "integration-agent-i5",
+   "execution_identity": "cid_9dc52b0eb060f752f8b705ca2510fa31",
+   "identity_digest": "67cba0889c12319f8b64dd7f1d24c9cf2c93d24db16322a64a09616b25eba2c5",
+   "lineage": [
+    "ops"
+   ],
+   "model": "ext-model",
+   "principal": "ops",
+   "runtime": "ext-runtime"
+  },
+  "OUTCOME": {
+   "execution": {
+    "e25_receipt_hash": "6c0b5fa1f2453d0d93889f114ecc1c9d3228a304d97ca8fb9282251310722594",
+    "result_hash": "9e0676e6f4579eeff5fe91d8335c835dd2e2354361ec4b71ccbf66cb3f6df06f",
+    "status": "EXECUTED"
+   },
+   "postcondition": "UNKNOWN"
+  },
+  "PROOF": {
+   "kid": "fff1a9e33befe3c2",
+   "proof_hash": "644f966d672d7ddc73bc9e25ab1228b5901f2cc0f747fb03655b459229ddbec3",
+   "proof_id": "gp_644f966d672d7ddc73bc9e25ab1228b5"
+  },
+  "gip": "cain-gip/1.0"
+ },
+ "handshakes": {
+  "declaration_only": {
+   "body": {
+    "at": 1000035,
+    "authority": "NONE",
+    "classes": [
+     "ENFORCED",
+     "VERIFIED",
+     "OBSERVED",
+     "MONITORED",
+     "BYPASSABLE",
+     "UNKNOWN"
+    ],
+    "properties": {
+     "authentication_method": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "authorization_capabilities": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "delegation_model": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "enforcement_boundary": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "evidence_capabilities": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "fail_closed": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "failure_behavior": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "identity_capabilities": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "policy_model": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "proof_format": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "protocol_bindings": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "revocation_mechanism": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "supported_guarantees": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "unsupported_guarantees": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     }
+    },
+    "system": "external-vendor-declaration-only",
+    "universal_control": false
+   },
+   "pub": "8TlTd9d9bYndlP5QgMwzAvVMW5uWPM/M9ZCq2NI+psk=",
+   "signature_b64": "GDfC4Hhu7j7Huxpj7sAgeehSKLI4hQxaafB7m4ADx4O9KQbANH3Qc4a15GNMVrpgZnbHA0X2IHiT/1EUWX3+Cw=="
+  },
+  "fail_open": {
+   "body": {
+    "at": 1000035,
+    "authority": "NONE",
+    "classes": [
+     "ENFORCED",
+     "VERIFIED",
+     "OBSERVED",
+     "MONITORED",
+     "BYPASSABLE",
+     "UNKNOWN"
+    ],
+    "properties": {
+     "authentication_method": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "authorization_capabilities": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "delegation_model": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "enforcement_boundary": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "evidence_capabilities": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "fail_closed": {
+      "basis": "declared fail-open",
+      "class": "BYPASSABLE",
+      "declared": "BYPASSABLE"
+     },
+     "failure_behavior": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "identity_capabilities": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "policy_model": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "proof_format": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "protocol_bindings": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "revocation_mechanism": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "supported_guarantees": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "unsupported_guarantees": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     }
+    },
+    "system": "fail-open-vendor",
+    "universal_control": false
+   },
+   "pub": "8TlTd9d9bYndlP5QgMwzAvVMW5uWPM/M9ZCq2NI+psk=",
+   "signature_b64": "es0W2vujdjCaVOrP930JYAX9/8lcsQdZP38Cjy3BZpXgvt6g5FWa7GLuZVkhvs/oPvLsKuEN1KY+fhNVUqCZCw=="
+  },
+  "reference": {
+   "body": {
+    "at": 1000035,
+    "authority": "NONE",
+    "classes": [
+     "ENFORCED",
+     "VERIFIED",
+     "OBSERVED",
+     "MONITORED",
+     "BYPASSABLE",
+     "UNKNOWN"
+    ],
+    "properties": {
+     "authentication_method": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "authorization_capabilities": {
+      "basis": "probe",
+      "class": "ENFORCED",
+      "declared": "ENFORCED"
+     },
+     "delegation_model": {
+      "basis": "probe",
+      "class": "ENFORCED",
+      "declared": "ENFORCED"
+     },
+     "enforcement_boundary": {
+      "basis": "probe",
+      "class": "ENFORCED",
+      "declared": "ENFORCED"
+     },
+     "evidence_capabilities": {
+      "basis": "probe",
+      "class": "VERIFIED",
+      "declared": "ENFORCED"
+     },
+     "fail_closed": {
+      "basis": "probe",
+      "class": "ENFORCED",
+      "declared": "ENFORCED"
+     },
+     "failure_behavior": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "identity_capabilities": {
+      "basis": "probe",
+      "class": "ENFORCED",
+      "declared": "ENFORCED"
+     },
+     "policy_model": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "proof_format": {
+      "basis": "probe",
+      "class": "VERIFIED",
+      "declared": "ENFORCED"
+     },
+     "protocol_bindings": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "revocation_mechanism": {
+      "basis": "probe",
+      "class": "ENFORCED",
+      "declared": "ENFORCED"
+     },
+     "supported_guarantees": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     },
+     "unsupported_guarantees": {
+      "basis": "declaration",
+      "class": "UNKNOWN",
+      "declared": "ENFORCED"
+     }
+    },
+    "system": "cain-reference-agent",
+    "universal_control": false
+   },
+   "pub": "8TlTd9d9bYndlP5QgMwzAvVMW5uWPM/M9ZCq2NI+psk=",
+   "signature_b64": "QSM3+rtT+WjrEWTbdInJywtr9wRfNns7iA1NYUf5JvJtzjbx1Sguyi8m/So2mJplKyvLbNOFJkVbHfINtOk3Bw=="
+  }
+ },
+ "proof_graph": {
+  "edges": [
+   [
+    "IDENTITY",
+    "LINEAGE"
+   ],
+   [
+    "LINEAGE",
+    "DELEGATION"
+   ],
+   [
+    "DELEGATION",
+    "AUTHORITY"
+   ],
+   [
+    "AUTHORITY",
+    "CAPABILITY"
+   ],
+   [
+    "CAPABILITY",
+    "POLICY"
+   ],
+   [
+    "POLICY",
+    "RISK"
+   ],
+   [
+    "RISK",
+    "CONTEXT"
+   ],
+   [
+    "CONTEXT",
+    "DECISION"
+   ],
+   [
+    "DECISION",
+    "AUTHORIZATION"
+   ],
+   [
+    "AUTHORIZATION",
+    "EXECUTION"
+   ],
+   [
+    "EXECUTION",
+    "OUTCOME"
+   ],
+   [
+    "OUTCOME",
+    "EVIDENCE"
+   ],
+   [
+    "EVIDENCE",
+    "PROOF"
+   ],
+   [
+    "PROOF",
+    "VERIFICATION"
+   ]
+  ],
+  "missing_edges": [],
+  "nodes": [
+   {
+    "id": "cid_9dc52b0eb060f752f8b705ca2510fa31",
+    "kind": "IDENTITY",
+    "known": true
+   },
+   {
+    "id": "ops",
+    "kind": "LINEAGE",
+    "known": true
+   },
+   {
+    "id": "dlg_459bbfe491263d10f25315a31b38fba6",
+    "kind": "DELEGATION",
+    "known": true
+   },
+   {
+    "id": "5f6d975934a16c4f0b836281ab7d4a894f307ea6bb37b38d405f00165ca26343",
+    "kind": "AUTHORITY",
+    "known": true
+   },
+   {
+    "id": "read",
+    "kind": "CAPABILITY",
+    "known": true
+   },
+   {
+    "id": "10f1396306a1da5f1d3055dd101e18aa10170ba7c8b88c30550084cc23affd8c",
+    "kind": "POLICY",
+    "known": true
+   },
+   {
+    "id": "7095472212dd6f4c03a7b63d48e349399498af2daad63caf9bdfcc41f9011fbc",
+    "kind": "RISK",
+    "known": true
+   },
+   {
+    "id": "92326ea875e55d9ead16099c269a07733aaa6fafeb0e7c1f4a820dee5d25fe6f",
+    "kind": "CONTEXT",
+    "known": true
+   },
+   {
+    "id": "ALLOW",
+    "kind": "DECISION",
+    "known": true
+   },
+   {
+    "id": "gat_9f299c1b31ca9be7f19da849",
+    "kind": "AUTHORIZATION",
+    "known": true
+   },
+   {
+    "id": "6c0b5fa1f2453d0d93889f114ecc1c9d3228a304d97ca8fb9282251310722594",
+    "kind": "EXECUTION",
+    "known": true
+   },
+   {
+    "id": "MET",
+    "kind": "OUTCOME",
+    "known": true
+   },
+   {
+    "id": "d5bb135f6cef25f8fe3ed623dce8bd8efaa71a4561447b52c4229d627a97eb07",
+    "kind": "EVIDENCE",
+    "known": true
+   },
+   {
+    "id": "gp_644f966d672d7ddc73bc9e25ab1228b5",
+    "kind": "PROOF",
+    "known": true
+   },
+   {
+    "id": "VERIFIED",
+    "kind": "VERIFICATION",
+    "known": true
+   }
+  ]
+ },
+ "schema": "cain42.e31.objects.v1",
+ "services": [
+  {
+   "authority": "NONE",
+   "capability": "UNSET",
+   "customers": null,
+   "evidence_requirements": "UNSET",
+   "governance_boundary": "UNSET",
+   "identity": "UNSET",
+   "kind": "GovernanceProofService",
+   "pricing": "UNSET",
+   "proof_requirements": "UNSET",
+   "revenue": null,
+   "revocation": "UNSET",
+   "service_contract": "UNSET",
+   "sla": "UNSET"
+  },
+  {
+   "authority": "NONE",
+   "capability": "UNSET",
+   "customers": null,
+   "evidence_requirements": "UNSET",
+   "governance_boundary": "UNSET",
+   "identity": "UNSET",
+   "kind": "VerificationService",
+   "pricing": "UNSET",
+   "proof_requirements": "UNSET",
+   "revenue": null,
+   "revocation": "UNSET",
+   "service_contract": "UNSET",
+   "sla": "UNSET"
+  },
+  {
+   "authority": "NONE",
+   "capability": "UNSET",
+   "customers": null,
+   "evidence_requirements": "UNSET",
+   "governance_boundary": "UNSET",
+   "identity": "UNSET",
+   "kind": "ConformanceService",
+   "pricing": "UNSET",
+   "proof_requirements": "UNSET",
+   "revenue": null,
+   "revocation": "UNSET",
+   "service_contract": "UNSET",
+   "sla": "UNSET"
+  },
+  {
+   "authority": "NONE",
+   "capability": "UNSET",
+   "customers": null,
+   "evidence_requirements": "UNSET",
+   "governance_boundary": "UNSET",
+   "identity": "UNSET",
+   "kind": "GovernanceCertificateService",
+   "pricing": "UNSET",
+   "proof_requirements": "UNSET",
+   "revenue": null,
+   "revocation": "UNSET",
+   "service_contract": "UNSET",
+   "sla": "UNSET"
+  },
+  {
+   "authority": "NONE",
+   "capability": "UNSET",
+   "customers": null,
+   "evidence_requirements": "UNSET",
+   "governance_boundary": "UNSET",
+   "identity": "UNSET",
+   "kind": "TrustDomainService",
+   "pricing": "UNSET",
+   "proof_requirements": "UNSET",
+   "revenue": null,
+   "revocation": "UNSET",
+   "service_contract": "UNSET",
+   "sla": "UNSET"
+  },
+  {
+   "authority": "NONE",
+   "capability": "UNSET",
+   "customers": null,
+   "evidence_requirements": "UNSET",
+   "governance_boundary": "UNSET",
+   "identity": "UNSET",
+   "kind": "EvidenceVerificationService",
+   "pricing": "UNSET",
+   "proof_requirements": "UNSET",
+   "revenue": null,
+   "revocation": "UNSET",
+   "service_contract": "UNSET",
+   "sla": "UNSET"
+  },
+  {
+   "authority": "NONE",
+   "capability": "UNSET",
+   "customers": null,
+   "evidence_requirements": "UNSET",
+   "governance_boundary": "UNSET",
+   "identity": "UNSET",
+   "kind": "IncidentVerificationService",
+   "pricing": "UNSET",
+   "proof_requirements": "UNSET",
+   "revenue": null,
+   "revocation": "UNSET",
+   "service_contract": "UNSET",
+   "sla": "UNSET"
+  }
+ ],
+ "universal_governance_receipts": [
+  {
+   "body": {
+    "action_binding": "6d8d0f5ae773646e45e49ce3d58a77fdc6964c15279169093e6464d4d4f76012",
+    "at": 1001125,
+    "authority": "NONE",
+    "decision": "ALLOW",
+    "is_evidence": true,
+    "layers": {
+     "AUTHORIZATION": "VERIFIED",
+     "DECISION": "VERIFIED",
+     "ENFORCEMENT": "VERIFIED",
+     "EXECUTION": "VERIFIED",
+     "OUTCOME": "VERIFIED"
+    },
+    "log_index": 0,
+    "log_root": "c8f1e7d955cd2f71e673c75ea0c77b54f5a7d4761170dd811c319efe48d973d5",
+    "proof_hash": "0c09ea9420576727903e411db33c2e921403da59321ab30ec4b12196016dbfa2",
+    "proof_id": "gp_0c09ea9420576727903e411db33c2e92",
+    "status": "VERIFIED"
+   },
+   "hash": "6949cebe707c67598ef47e90bc76d784d5499ab8ef58df816d8e78de82d76076",
+   "kid": "dbb5e578725844ff",
+   "signature_b64": "mf3ogjqoPXW/dbCKZ5dXCOQY8g3UzPAkAAlXZCksugECodzKmTekVVIVJb7Ci8d0kPnMRwFpq7uD7UGVIpLCDg=="
+  },
+  {
+   "body": {
+    "action_binding": "f0d44796529ff83ec3e6df3d971d4420717194617042e8ee8b531bf2bfe67d71",
+    "at": 1001125,
+    "authority": "NONE",
+    "decision": "ALLOW",
+    "is_evidence": true,
+    "layers": {
+     "AUTHORIZATION": "VERIFIED",
+     "DECISION": "VERIFIED",
+     "ENFORCEMENT": "VERIFIED",
+     "EXECUTION": "VERIFIED",
+     "OUTCOME": "VERIFIED"
+    },
+    "log_index": 2,
+    "log_root": "c8f1e7d955cd2f71e673c75ea0c77b54f5a7d4761170dd811c319efe48d973d5",
+    "proof_hash": "e3ffe0b835d6a723b75bf4161abcd245917cef82874a58abdd9e2b5e3a132b53",
+    "proof_id": "gp_e3ffe0b835d6a723b75bf4161abcd245",
+    "status": "VERIFIED"
+   },
+   "hash": "8a0ba67bdcf5d897f0bccac55460fc18883fbeec323ee87360347300a2ed068d",
+   "kid": "dbb5e578725844ff",
+   "signature_b64": "eqOwdKEC1cos5ykK97qEwmjUKQ3QevQudEPmUOfqaUwhMHZeliTCAx2x8iAuiDEpWDIaFDiCi+9dhZby2shfBQ=="
+  },
+  {
+   "body": {
+    "action_binding": "d4fb6bfc97ee0f97eb0acbb8cfbd3468474b98a85259bd5193e5ea8651312e5d",
+    "at": 1001125,
+    "authority": "NONE",
+    "decision": "ALLOW",
+    "is_evidence": true,
+    "layers": {
+     "AUTHORIZATION": "VERIFIED",
+     "DECISION": "VERIFIED",
+     "ENFORCEMENT": "VERIFIED",
+     "EXECUTION": "VERIFIED",
+     "OUTCOME": "VERIFIED"
+    },
+    "log_index": 4,
+    "log_root": "c8f1e7d955cd2f71e673c75ea0c77b54f5a7d4761170dd811c319efe48d973d5",
+    "proof_hash": "f58337e1ee6adc7b012184d48b4e9bcfd4828e245997a9f7b1b237c2612c550b",
+    "proof_id": "gp_f58337e1ee6adc7b012184d48b4e9bcf",
+    "status": "VERIFIED"
+   },
+   "hash": "1f80762caf58e09d49b2e352ca6813385b5133536e8100aa164e98ad03cd0fa4",
+   "kid": "dbb5e578725844ff",
+   "signature_b64": "HYl4X9yz1wicnpMf+Qi+9cGOSwJmrTOE7Af6ev8P/vtG2k/xwWi/UjOKhk3EMfKvHfTgyE+xtXpI8hLgCzhhBw=="
+  },
+  {
+   "body": {
+    "action_binding": "5a6f1a2ad619f49be2257c33e07b08ff7618316f2d6ddee66c5ee1422283e93d",
+    "at": 1001125,
+    "authority": "NONE",
+    "decision": "ALLOW",
+    "is_evidence": true,
+    "layers": {
+     "AUTHORIZATION": "VERIFIED",
+     "DECISION": "VERIFIED",
+     "ENFORCEMENT": "VERIFIED",
+     "EXECUTION": "VERIFIED",
+     "OUTCOME": "VERIFIED"
+    },
+    "log_index": 6,
+    "log_root": "c8f1e7d955cd2f71e673c75ea0c77b54f5a7d4761170dd811c319efe48d973d5",
+    "proof_hash": "1a803ad5fe8ff1a32c3145cc08b990b5666af64358a2b6c88db08af84788b162",
+    "proof_id": "gp_1a803ad5fe8ff1a32c3145cc08b990b5",
+    "status": "VERIFIED"
+   },
+   "hash": "3db96cc49b36ecf30f41d6441e6678ce79de060d0b74e6db24bdcd9014cfa989",
+   "kid": "dbb5e578725844ff",
+   "signature_b64": "SfQ5mUQif2ru03VvgSZMWDnW+Hbk+7tdFCyB9OrtfGQdov+w4Vn4H99pU2Mkqxh8zh3RizLQLlFvS2p0zyV9DQ=="
+  },
+  {
+   "body": {
+    "action_binding": "a60cbe0ac35b20e18818801a8076b013f08779d7fe48ab6eba3d4675b12b765d",
+    "at": 1001125,
+    "authority": "NONE",
+    "decision": "ALLOW",
+    "is_evidence": true,
+    "layers": {
+     "AUTHORIZATION": "VERIFIED",
+     "DECISION": "VERIFIED",
+     "ENFORCEMENT": "VERIFIED",
+     "EXECUTION": "VERIFIED",
+     "OUTCOME": "UNKNOWN"
+    },
+    "log_index": 8,
+    "log_root": "c8f1e7d955cd2f71e673c75ea0c77b54f5a7d4761170dd811c319efe48d973d5",
+    "proof_hash": "94a8e329a7b44a90e4a763fa320858d68795b09b94925c03928bc7ef592758fe",
+    "proof_id": "gp_94a8e329a7b44a90e4a763fa320858d6",
+    "status": "PARTIALLY_VERIFIED"
+   },
+   "hash": "8cb4ddff01a99be30438d658361a409046ee007accaaffc2c30c57820c516b76",
+   "kid": "dbb5e578725844ff",
+   "signature_b64": "8yW4TUAP7yQh5078kTPHH133ySIZp/4vk1XMTaU8KcWrsK319SynBAm/rqK0XEuj5w6gQ94nqEQFWVgUzGJ6CQ=="
+  },
+  {
+   "body": {
+    "action_binding": "e425757b2ba3121ed60577d3e32660010d137c9005e4a63f09e383a5eb092df6",
+    "at": 1001125,
+    "authority": "NONE",
+    "decision": "ALLOW",
+    "is_evidence": true,
+    "layers": {
+     "AUTHORIZATION": "VERIFIED",
+     "DECISION": "VERIFIED",
+     "ENFORCEMENT": "VERIFIED",
+     "EXECUTION": "VERIFIED",
+     "OUTCOME": "UNKNOWN"
+    },
+    "log_index": 9,
+    "log_root": "c8f1e7d955cd2f71e673c75ea0c77b54f5a7d4761170dd811c319efe48d973d5",
+    "proof_hash": "5f6c5f853b664e1bde403a29fe41fe13ef95be6035c787e743a43e12a03d9a9c",
+    "proof_id": "gp_5f6c5f853b664e1bde403a29fe41fe13",
+    "status": "PARTIALLY_VERIFIED"
+   },
+   "hash": "57a394801681f83683f6cd48e660f71f0ea5ef8f605869213d217a4b4032b673",
+   "kid": "dbb5e578725844ff",
+   "signature_b64": "rzvOD5P/Cf2bQGPL93J2KtalEiJcQZNwlV1CBXwtaMFKCx2/2i/r2WmNZCim42a1ULzTpmkZ0o9AfsaS95yzDQ=="
+  },
+  {
+   "body": {
+    "action_binding": "271190270fd2a1ce807b14306750147f3fe6da185800f292941a7027e18a9e3d",
+    "at": 1001125,
+    "authority": "NONE",
+    "decision": "ALLOW",
+    "is_evidence": true,
+    "layers": {
+     "AUTHORIZATION": "VERIFIED",
+     "DECISION": "VERIFIED",
+     "ENFORCEMENT": "VERIFIED",
+     "EXECUTION": "VERIFIED",
+     "OUTCOME": "UNKNOWN"
+    },
+    "log_index": 10,
+    "log_root": "c8f1e7d955cd2f71e673c75ea0c77b54f5a7d4761170dd811c319efe48d973d5",
+    "proof_hash": "3f67715ecea33b411a6bcc1ee121b8be9d354f74ddbf4c799068197fed367736",
+    "proof_id": "gp_3f67715ecea33b411a6bcc1ee121b8be",
+    "status": "PARTIALLY_VERIFIED"
+   },
+   "hash": "c81031ed07dcd6d60e6ea56458a03d741b5f66978d0e4910a7a0b02b695df6ea",
+   "kid": "dbb5e578725844ff",
+   "signature_b64": "ebn+TwsuLlSbWG4WSCdZLNThYKCkARBDyy/XH4kCpEeViZVpKlvuFNf0tq77nz5nFvlQIxm0e5q8nObTbx8+BQ=="
+  },
+  {
+   "body": {
+    "action_binding": "92f8689ccdee172f75389bbc0f739be459b9d2f7d588b4472940411857f8eef4",
+    "at": 1001125,
+    "authority": "NONE",
+    "decision": "ALLOW",
+    "is_evidence": true,
+    "layers": {
+     "AUTHORIZATION": "VERIFIED",
+     "DECISION": "VERIFIED",
+     "ENFORCEMENT": "VERIFIED",
+     "EXECUTION": "VERIFIED",
+     "OUTCOME": "UNKNOWN"
+    },
+    "log_index": 11,
+    "log_root": "c8f1e7d955cd2f71e673c75ea0c77b54f5a7d4761170dd811c319efe48d973d5",
+    "proof_hash": "29cdb7711d0e4c168a2db74c8cdfb824dc27c04347a1743f4015ee000e75fa09",
+    "proof_id": "gp_29cdb7711d0e4c168a2db74c8cdfb824",
+    "status": "PARTIALLY_VERIFIED"
+   },
+   "hash": "560a24957fd070c05ed516cb30d96d52f267d26cc021eec350aae92f921c5501",
+   "kid": "dbb5e578725844ff",
+   "signature_b64": "7jKKooBaXVcegYf2KM3dqzAwhpYD8oSWTU3QHq2DUUM7zIhMW2lzw9w+mTffPcdms/sggS99k9tuJEHVAA5aAw=="
+  }
+ ],
+ "witness_statements": [
+  {
+   "body": {
+    "at": 1000029,
+    "checks_digest": "35e7d208870b7fb2d4c12028552ad21e094bbc25a27bf91ef03b94409c5ffdf1",
+    "input_digest": "dcc1d20bba1420f8e34d8627831b331d0b70b998ad703bf86d48b988f6c3eca4",
+    "proof_hash": "644f966d672d7ddc73bc9e25ab1228b5901f2cc0f747fb03655b459229ddbec3",
+    "proof_id": "gp_644f966d672d7ddc73bc9e25ab1228b5",
+    "verdict": "VALID",
+    "verifier_version": "independent_check/1",
+    "witness": "witness-a"
+   },
+   "pub": "C/ykpBASTUmWjv4+x3S/kXavQ0nHO5hEuECemN7QsDQ=",
+   "signature_b64": "3OYHG50nCpnBIhFq1wX9MYmu0PiArvYMqvdCTH1vMOvAay/ecVrJyYpYAFqhQ0RBqFoTcTCZMXGBr5RKcmjhBQ=="
+  },
+  {
+   "body": {
+    "at": 1000029,
+    "checks_digest": "35e7d208870b7fb2d4c12028552ad21e094bbc25a27bf91ef03b94409c5ffdf1",
+    "input_digest": "dcc1d20bba1420f8e34d8627831b331d0b70b998ad703bf86d48b988f6c3eca4",
+    "proof_hash": "644f966d672d7ddc73bc9e25ab1228b5901f2cc0f747fb03655b459229ddbec3",
+    "proof_id": "gp_644f966d672d7ddc73bc9e25ab1228b5",
+    "verdict": "VALID",
+    "verifier_version": "independent_check/1",
+    "witness": "witness-b"
+   },
+   "pub": "6Ybyi4r5r3K35HGeSGkWnNRLzoWCJ1TpdMbaGv2sOK0=",
+   "signature_b64": "6vKDougJ19+s55b27dHG6FGPm0xtY/eyDu19HZbj5QVH+AQFQYVt+I9IEwcVDJvwZtu1amNBTA5YhHHVC1aNBA=="
+  }
+ ]
+}

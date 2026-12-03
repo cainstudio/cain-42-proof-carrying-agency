@@ -1,0 +1,1550 @@
+{
+ "chain": [
+  "CLAIM",
+  "IMPLEMENTATION",
+  "VERSION",
+  "SOURCE",
+  "TEST",
+  "RESULT",
+  "ARTIFACT",
+  "HASH",
+  "SIGNATURE",
+  "VERIFIER",
+  "PUBLIC_STATUS"
+ ],
+ "claims": [
+  {
+   "claim_id": "C42-PBFT-QC",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-FAST-PATH",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-FAST-PATH-LATENCY",
+   "links": {
+    "ARTIFACT": false,
+    "CLAIM": true,
+    "HASH": false,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "ARTIFACT",
+    "HASH",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-DAG-ORDER",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-MCPGATE-ENFORCES",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-AGENTS-CANNOT-SELF-AUTHORIZE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-INVARIANTS",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-1000-TRAJECTORIES",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-ORDERING-FAIRNESS",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-LIVE-CLUSTER-EVO2",
+   "links": {
+    "ARTIFACT": false,
+    "CLAIM": true,
+    "HASH": false,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "ARTIFACT",
+    "HASH",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-PRIVACY-FIREWALL",
+   "links": {
+    "ARTIFACT": false,
+    "CLAIM": true,
+    "HASH": false,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "ARTIFACT",
+    "HASH",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-INDEPENDENT-FAILURE-DOMAINS",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-MULTI-PROVIDER",
+   "links": {
+    "ARTIFACT": false,
+    "CLAIM": true,
+    "HASH": false,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "ARTIFACT",
+    "HASH",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-LIVE-MULTI-REGION",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-PARTITION-BYZANTINE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-DEGRADED-NETWORK",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-DISASTER-RECOVERY",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-ROLLBACK",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-REPRODUCIBLE-RELEASE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-HOSTED-CONSENSUS",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-DECISION-RECORD-SIGNING",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-HARDWARE-ATTESTATION",
+   "links": {
+    "ARTIFACT": false,
+    "CLAIM": true,
+    "HASH": false,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "ARTIFACT",
+    "HASH",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-FORMAL-VERIFICATION",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-SOAK-72H",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-SOAK-72H-MULTIREGION",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C45-ZOD-LIVE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E6-AUTHORITY-LEASES",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E7-AUTHORITY-LAPSE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E8-GOVERNED-EVOLUTION",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-CAG-L5-HOSTED-GOVERNOR",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-CAG-L5-SYSTEM-GOVERNANCE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-L5-TRAJECTORY-GOVERNANCE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-L5-TRAJECTORY-FAIL-OPEN-FOUND",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-L5-IDENTITY-AUTHORITY",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-L5-UNIFIED-V1-SUPERSEDED",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-LEGACY-SELF-ASSERTED",
+   "links": {
+    "ARTIFACT": false,
+    "CLAIM": true,
+    "HASH": false,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "ARTIFACT",
+    "HASH",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-L5-ADAPTIVE-EVOLUTION",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-L5-ADAPTIVE-HOSTED-EVOLUTION",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-TRUST-INTEGRITY-LIVE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E15-SPATIAL-PHYSICAL",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E17-MULTI-AGENT",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E18-4D-SPATIAL",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E19-GOVERNED-AUTONOMY",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E20-AGENTIC-INSTITUTIONS",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E21-OPEN-ENDED-INTELLIGENCE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E23-META-INTELLIGENCE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E24-AGENTIC-INTERNET",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE",
+    "SIGNATURE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E25-MACHINE-AGENCY",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": true,
+    "SOURCE": false,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E26-AGENCY-TRUST",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": true,
+    "SOURCE": false,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E27-CONTROL-PLANE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": true,
+    "SOURCE": false,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "SOURCE"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-E28-EXECUTION-IDENTITY",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": true,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": true,
+    "SOURCE": true,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [],
+   "status": "FULLY_LINKED"
+  },
+  {
+   "claim_id": "C42-E29-MACHINE-TRANSACTIONS",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": true,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": true,
+    "SOURCE": true,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [],
+   "status": "FULLY_LINKED"
+  },
+  {
+   "claim_id": "C42-E33-OPERATING-FABRIC",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": true,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": true,
+    "SOURCE": true,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [],
+   "status": "FULLY_LINKED"
+  },
+  {
+   "claim_id": "C42-E34-PROOF-CARRYING-AGENCY",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": true,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": true,
+    "SOURCE": true,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [],
+   "status": "FULLY_LINKED"
+  },
+  {
+   "claim_id": "C42-E37-AUTONOMOUS-EXECUTION-MESH",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": true,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": true,
+    "SOURCE": true,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [],
+   "status": "FULLY_LINKED"
+  },
+  {
+   "claim_id": "C42-E36-MACHINE-AGENCY-EXCHANGE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": true,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": true,
+    "SOURCE": true,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [],
+   "status": "FULLY_LINKED"
+  },
+  {
+   "claim_id": "C42-E35-GOVERNANCE-INTELLIGENCE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": true,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": true,
+    "SOURCE": true,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [],
+   "status": "FULLY_LINKED"
+  },
+  {
+   "claim_id": "C42-E32-GOVERNED-LEARNING",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": true,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": true,
+    "SOURCE": true,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [],
+   "status": "FULLY_LINKED"
+  },
+  {
+   "claim_id": "C42-E31-PROOF-OF-GOVERNANCE",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": true,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": true,
+    "SOURCE": true,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [],
+   "status": "FULLY_LINKED"
+  },
+  {
+   "claim_id": "C42-E30-MACHINE-AUTONOMY",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": true,
+    "PUBLIC_STATUS": true,
+    "RESULT": true,
+    "SIGNATURE": true,
+    "SOURCE": true,
+    "TEST": true,
+    "VERIFIER": true,
+    "VERSION": true
+   },
+   "missing": [],
+   "status": "FULLY_LINKED"
+  },
+  {
+   "claim_id": "C42-MCPGATE-SCHEMA-RESIDENCY",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-PUBLIC-PROOF-FABRIC",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": true,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-TEST-SUITE-RUN",
+   "links": {
+    "ARTIFACT": true,
+    "CLAIM": true,
+    "HASH": true,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": true,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": true,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  },
+  {
+   "claim_id": "C42-THIRD-PARTY-REVIEW",
+   "links": {
+    "ARTIFACT": false,
+    "CLAIM": true,
+    "HASH": false,
+    "IMPLEMENTATION": false,
+    "PUBLIC_STATUS": true,
+    "RESULT": false,
+    "SIGNATURE": false,
+    "SOURCE": false,
+    "TEST": false,
+    "VERIFIER": false,
+    "VERSION": false
+   },
+   "missing": [
+    "IMPLEMENTATION",
+    "VERSION",
+    "SOURCE",
+    "TEST",
+    "RESULT",
+    "ARTIFACT",
+    "HASH",
+    "SIGNATURE",
+    "VERIFIER"
+   ],
+   "status": "NOT_FULLY_VERIFIED"
+  }
+ ],
+ "fully_linked": 10,
+ "total": 64
+}

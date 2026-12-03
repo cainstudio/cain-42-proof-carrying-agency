@@ -1,0 +1,201 @@
+{
+  "schema": "cain42.proof.performance_index.v1",
+  "generated": "2026-09-28T12:43:56Z",
+  "required_fields": [
+    "hardware",
+    "os",
+    "runtime",
+    "software_version",
+    "configuration",
+    "cluster_size",
+    "workload",
+    "duration",
+    "samples",
+    "p50",
+    "p95",
+    "p99",
+    "max",
+    "throughput",
+    "error_rate"
+  ],
+  "rule": "a benchmark is quotable only with every required field; the index says which are missing",
+  "benchmarks": [
+    {
+      "file": "bench-2026-09-26/BENCH.json",
+      "sha256": "e6bf0259e8ae4bf38242e0ece44ddbaa11aee057e72772bdef1826fa4e85d748",
+      "conditions_present": [
+        "configuration",
+        "error_rate",
+        "max",
+        "p50",
+        "p95",
+        "p99",
+        "samples",
+        "software_version"
+      ],
+      "conditions_missing": [
+        "cluster_size",
+        "duration",
+        "hardware",
+        "os",
+        "runtime",
+        "throughput",
+        "workload"
+      ],
+      "complete": false,
+      "use": "INCOMPLETE CONDITIONS: do not quote its numbers without the missing fields"
+    },
+    {
+      "file": "l5-trajectory-system-2026-09-28/CAIN42_L5_TRAJECTORY_BENCH.json",
+      "sha256": "101a6cc06c5cf33f08f03f1030cbf7f7e68f30e600f6a2c51aed7f93a9087ba6",
+      "conditions_present": [
+        "cluster_size",
+        "configuration",
+        "hardware",
+        "max",
+        "p50",
+        "p95",
+        "p99",
+        "runtime",
+        "samples",
+        "throughput"
+      ],
+      "conditions_missing": [
+        "duration",
+        "error_rate",
+        "os",
+        "software_version",
+        "workload"
+      ],
+      "complete": false,
+      "use": "INCOMPLETE CONDITIONS: do not quote its numbers without the missing fields"
+    },
+    {
+      "file": "e7-bench-2026-09-28/BENCH.json",
+      "sha256": "02b1d5c26d51395b3386247ada36350c68a71344740b3c13a1770127cc86c19c",
+      "conditions_present": [
+        "cluster_size",
+        "configuration",
+        "hardware",
+        "os",
+        "p50",
+        "p95",
+        "p99",
+        "runtime",
+        "samples",
+        "software_version"
+      ],
+      "conditions_missing": [
+        "duration",
+        "error_rate",
+        "max",
+        "throughput",
+        "workload"
+      ],
+      "complete": false,
+      "use": "INCOMPLETE CONDITIONS: do not quote its numbers without the missing fields"
+    },
+    {
+      "file": "CAIN42_BENCHMARK_RESULTS.json",
+      "sha256": "bdb146e71a9cb0225756283404a7c7a97198ebf62fe4de9f3299dc21a37dff07",
+      "conditions_present": [
+        "error_rate",
+        "max",
+        "os",
+        "p50",
+        "p95",
+        "p99",
+        "samples"
+      ],
+      "conditions_missing": [
+        "cluster_size",
+        "configuration",
+        "duration",
+        "hardware",
+        "runtime",
+        "software_version",
+        "throughput",
+        "workload"
+      ],
+      "complete": false,
+      "use": "INCOMPLETE CONDITIONS: do not quote its numbers without the missing fields"
+    },
+    {
+      "file": "CAIN42_EPOCH6_BENCHMARK_RESULTS.json",
+      "sha256": "d8f2cd95fe529a411b1d360e5e85d59cc628ce1e93f972004537544750616b96",
+      "conditions_present": [
+        "os",
+        "p95",
+        "p99"
+      ],
+      "conditions_missing": [
+        "cluster_size",
+        "configuration",
+        "duration",
+        "error_rate",
+        "hardware",
+        "max",
+        "p50",
+        "runtime",
+        "samples",
+        "software_version",
+        "throughput",
+        "workload"
+      ],
+      "complete": false,
+      "use": "INCOMPLETE CONDITIONS: do not quote its numbers without the missing fields"
+    },
+    {
+      "file": "CAIN42_EPOCH9_BENCHMARK_RESULTS.json",
+      "sha256": "b0de351d44eff30aae84cbbdac44530b2e4bffe7d47ecfbb48ba80dfcc9e1cd4",
+      "conditions_present": [
+        "cluster_size",
+        "p50",
+        "p95",
+        "p99",
+        "runtime",
+        "samples"
+      ],
+      "conditions_missing": [
+        "configuration",
+        "duration",
+        "error_rate",
+        "hardware",
+        "max",
+        "os",
+        "software_version",
+        "throughput",
+        "workload"
+      ],
+      "complete": false,
+      "use": "INCOMPLETE CONDITIONS: do not quote its numbers without the missing fields"
+    },
+    {
+      "file": "CAIN42_SHARED_STORE_BENCH.json",
+      "sha256": "1091baf5c57b4da09b9fc1b8ffdd68f8b08c204b4c8134504552cd29c67e14fd",
+      "conditions_present": [
+        "cluster_size",
+        "duration",
+        "p50",
+        "p95",
+        "p99",
+        "throughput"
+      ],
+      "conditions_missing": [
+        "configuration",
+        "error_rate",
+        "hardware",
+        "max",
+        "os",
+        "runtime",
+        "samples",
+        "software_version",
+        "workload"
+      ],
+      "complete": false,
+      "use": "INCOMPLETE CONDITIONS: do not quote its numbers without the missing fields"
+    }
+  ],
+  "complete": 0,
+  "incomplete": 7
+}

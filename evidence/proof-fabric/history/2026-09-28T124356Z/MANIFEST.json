@@ -1,0 +1,36 @@
+{
+  "schema": "cain42.proof.manifest.v1",
+  "bundle": "proof-fabric",
+  "generated": "2026-09-28T12:43:56Z",
+  "git_commit": "d15f9d2a58ec314314cb87940b9cd22ff7f40d90",
+  "claims_registry_digest": "4bb3ecb652caab4f6a7691f725f28513caf53f686203f523ada66a6b4b22ec44",
+  "evidence_root_public_key_b64": "t1I4vBpOasgbBSWYTN2g7xL1En7qZ6lhgbt6n2OpeG8=",
+  "files": {
+    "ARTIFACT_FILES.json": "fef5339ecbed1ac6e194782727fdf504c4ab4247b24d3146784a77754dcb159e",
+    "BUILD_MANIFEST.json": "1c58a6af06cec4bd5f94a038248be02c45df7d14a484c5089313906c6a3c789e",
+    "BYZANTINE_PROOF_INDEX.json": "e3bd2a5c31efc7b2d66ced0de608bd297c382d3648233d4315efdd5498cf5fca",
+    "DEPENDENCY_DRIFT.json": "f8a5005689943cf5d7a1096fc2de9f4b5548844b36ab611d40ab0b28bef5ebd6",
+    "DEPLOYMENT_ATTESTATION.json": "67212538bc699167df37bea5bb63f91cbbc6448b558ddf1d5af057f9ab2666ad",
+    "NEGATIVE_EVIDENCE.json": "1c3d5b3134e13f700067b17c9ec0115d4e2ad5e4384443d9890f63c54d4b5e41",
+    "PERFORMANCE_INDEX.json": "983526608b10083e0009814e17ba458421ddd8a05308602dcbf1a824d651bd42",
+    "PROVENANCE_GRAPH.json": "078845cec27eb5a55950bccc11975c639146a020c97386115830194346df178a",
+    "REPRODUCE.txt": "0dd6ddd16d10c80f892838b7f59082aadfd4e8bf70f3c3d671873477997a17db",
+    "SBOM.cdx.json": "cacdf0314d289753bf1a73f8917f2c28bc17e9166c91c2afef4c7ca9125459cc",
+    "TEST_MANIFEST.json": "53e44b5cfcc4343a5a495c2671ce545c55cba6d8bc0a143d60eb3a39209645da",
+    "TEST_VECTORS.json": "6e74782dbc7250d401e3fc20b22b76fb35373af1c0e0d62d30d86f01cf86f100",
+    "junit/byzantine.xml": "c91e241ce7bf9582df27ade19b19f7cf3dc1a3461df03558ef9abdcc6701c46a",
+    "junit/gateway.xml": "a7fe0b4763d694a1ad3d2a7e5b017eb56af3de898d07b723b3285164ff526eee",
+    "junit/hypervisor.xml": "b0cba5cca3bab6f7ded312eeb87f6940c167847557c256b036c1054242e5b6d2",
+    "junit/l5-governance.xml": "0a5751a23ecf752e1ec2bafee8846c710b45c0d7e535b1bb62469fae054ee993",
+    "junit/mcp-enforcement.xml": "73aeddbf8f3e273619bde2f59f9ae4b30485d7f57a9a990eddd4f3e7efedcdab",
+    "junit/site.xml": "74542a72ec5587559a8c996fe32b771886ddf9f0776c0c3f345f7fdf9758421b",
+    "verify_proof_fabric.py.txt": "c5788943a71a73a049a1eb3616a5ad98092c12b03f8f1bc09b7a1188b56dc816"
+  },
+  "signature": {
+    "algorithm": "Ed25519",
+    "domain": "CAIN42/PUBLIC-PROOF-FABRIC/v1",
+    "digest_sha256": "3ab1c73ad0a5737cf86eb1079b067ccc1e8361a1759d7533e7357d7e55826d49",
+    "public_key_b64": "t1I4vBpOasgbBSWYTN2g7xL1En7qZ6lhgbt6n2OpeG8=",
+    "signature_b64": "y9E22+I0xtGyigXgPREn/+DKePZnSNDMRaUPJRDIkyn1uxZaoKi1JKFTM+zGAhiU8FeHwWXnj8v22kV6F11iCQ=="
+  }
+}

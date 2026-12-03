@@ -1,0 +1,4110 @@
+{
+  "schema": "cain42.proof.artifact_files.v1",
+  "tree_sha256": "d87f55ba34d4e0388b7f8fe49858782c9345b393001b31a6d6a878325d51d935",
+  "entries": [
+    {
+      "path": "platform-gateway/__init__.py",
+      "sha256": "0c4acbdebbb0b69ac0e4b260ee22388c5ca6eeced455413f0b17d8cbd9eb9c47"
+    },
+    {
+      "path": "platform-gateway/a2a_delegation.py",
+      "sha256": "a9983c05c6802419d74c431916bbfadfdfa42585c039acd1b70684bf12b8e7df"
+    },
+    {
+      "path": "platform-gateway/action_risk.py",
+      "sha256": "6e43aae62ca2b30f954c38a014ee8dfa225fa22493a2112f31733ccf7874ae63"
+    },
+    {
+      "path": "platform-gateway/adversarial_engine.py",
+      "sha256": "4e6b405f20a6206bcdee31babc383d4908dbbb6fdb6b2c40c652850b79d81fdb"
+    },
+    {
+      "path": "platform-gateway/agent_identity_api.py",
+      "sha256": "2a29d4f7759306082e8a6481526f9940bdfe254044b582c2e695590b96447ac9"
+    },
+    {
+      "path": "platform-gateway/agent_identity_attestation.py",
+      "sha256": "e86eba837ebfe9f516fa8c988f5230779ee1da487a33a4c02e9ea4c41c402f0a"
+    },
+    {
+      "path": "platform-gateway/agent_runtime.py",
+      "sha256": "e74a40af64ada0c226e6459ab135da546092ea5abcf7c05fbeba867ddafc825a"
+    },
+    {
+      "path": "platform-gateway/agent_security.py",
+      "sha256": "6102933e02e3a17c57bcb34d1f2d7046a5aab3f6473e0fd175bb141ca5ea5fd5"
+    },
+    {
+      "path": "platform-gateway/agent_security_api.py",
+      "sha256": "3b11d4dbab385b1229a76b039272f1868f4c78052bd5372cf53700d021d61065"
+    },
+    {
+      "path": "platform-gateway/agentops.py",
+      "sha256": "22caa5d30b106ca417c3eb04236c176cc40ae501666fffaee422e155213ba601"
+    },
+    {
+      "path": "platform-gateway/benchruns.py",
+      "sha256": "da0127c5ee5fd85aea8e6a45cd1e023bd528340b8c229b272489ebfb8e080549"
+    },
+    {
+      "path": "platform-gateway/bin/cain.py",
+      "sha256": "e9f1cc63d0f836da0b3ae47c9f7e531feea931b9c31f98c7cbb31736fde6735b"
+    },
+    {
+      "path": "platform-gateway/bin/cain_adversarial.py",
+      "sha256": "d71862dfd4de2439047b84f94352d7f13ef6aef58fb13a167aaf56616f3b8492"
+    },
+    {
+      "path": "platform-gateway/bin/cain_adversarial_production.py",
+      "sha256": "959bb87918cbaf2b60a778efcceb7ee89e64fe6af45b93ddc2135b48fffe784b"
+    },
+    {
+      "path": "platform-gateway/bin/cain_conformance.py",
+      "sha256": "12592eda2f34dd1ed1a7fab55874e6d76e867b5ed27791ba0b4d1048e76a366c"
+    },
+    {
+      "path": "platform-gateway/bin/cain_continuous_verify.py",
+      "sha256": "f7c09d0bac22e7d9023b18314fc3871bd77d363467d44a0f81e1eabdd17ee09c"
+    },
+    {
+      "path": "platform-gateway/bin/cain_node_discovery.py",
+      "sha256": "0bf60c2808a48bcd7a3649f7c0be8e94bac2122353ae262cf5dd977ba853f2b3"
+    },
+    {
+      "path": "platform-gateway/bin/cain_node_identity.py",
+      "sha256": "24292633ddaa203f3fc294d7a26779c0de06dc1de49f6c3329e6df14415ded2f"
+    },
+    {
+      "path": "platform-gateway/bin/cain_perf_chaos.py",
+      "sha256": "f1ff8b7e8d561fe4b93cbc5307feb16fed4a2f0d822f73b015867bf49a8b42f8"
+    },
+    {
+      "path": "platform-gateway/bin/cain_secure_channel.py",
+      "sha256": "aee77ba636b7d0bab3a8aafcc72baa0cd4d6e22c9ec16aaabd63b5303a8021ff"
+    },
+    {
+      "path": "platform-gateway/bin/cain_state_sync.py",
+      "sha256": "cb1d6ab6c11a9e3ed4818f02eae04c46f639e414436b9c98b9dff37a8d095a5e"
+    },
+    {
+      "path": "platform-gateway/bin/cain_verify.py",
+      "sha256": "7eb95f9be1673b97a8cc195e341613c43b30f17a051955d14e8e921007fd8bc8"
+    },
+    {
+      "path": "platform-gateway/bin/cain_verify_evidence.py",
+      "sha256": "d3793560b36b825afacfe91dd5465075822875b34aac0d9153234c5c9301f2a5"
+    },
+    {
+      "path": "platform-gateway/bin/cain_verify_offline.py",
+      "sha256": "11bd78d2f8832bc5fc3a9c33894abe8c949149db57149e6e7d348e90c591a84c"
+    },
+    {
+      "path": "platform-gateway/brand.py",
+      "sha256": "5da29721c0be018cdd29fb67826721e904689d30f8537d087aa1919cc62f0fe6"
+    },
+    {
+      "path": "platform-gateway/cain42_epoch10_attack_matrix.py",
+      "sha256": "649cdadde0c7be5ca873b32d80bbc9fa001a2d550a4b68af2b4aac4b299c13d2"
+    },
+    {
+      "path": "platform-gateway/cain42_epoch10_common_mode_matrix.py",
+      "sha256": "fe70a55971704e874bf4913a41393c61bceb7d90312b2f24e1e72fa223236804"
+    },
+    {
+      "path": "platform-gateway/cain42_epoch10_evidence_builder.py",
+      "sha256": "5e4fd6e28e28d0c20c958f790e54833538de9e2f9dbd3caaa38b75d40dbd0d96"
+    },
+    {
+      "path": "platform-gateway/cain42_epoch10_independent_verifier.py",
+      "sha256": "9986f08c7c585b9ad65e1a8356ea9e6d3bc1026e3a7ce7000a32db77426b7d77"
+    },
+    {
+      "path": "platform-gateway/cain42_epoch10_trajectory_composition_matrix.py",
+      "sha256": "6dfbbe41f4f9ac5f0b3e5fdaf32f3c5ff3fbc50780bcab94040e1ac01d84610f"
+    },
+    {
+      "path": "platform-gateway/cain5/__init__.py",
+      "sha256": "3c2b28292ba5afb0d5750d2b9aaa9e3e886b64fe25f3e029788697c3e42bf500"
+    },
+    {
+      "path": "platform-gateway/cain5/cli.py",
+      "sha256": "21e046c50364f93526ef0048d69c7f8b6fc64949fb035f48c734b2f707561163"
+    },
+    {
+      "path": "platform-gateway/cain5/decision_cli.py",
+      "sha256": "ca11f249ea32baaa445de0b693c42c93a7a7ac7d0fa6a7be489ab50e7ba5b3a9"
+    },
+    {
+      "path": "platform-gateway/cain5/hardening.py",
+      "sha256": "a7120e22559b7573022f6e174d6c080f8af51fe8d243395e5c38c36707a7a353"
+    },
+    {
+      "path": "platform-gateway/cain5/intelligence_gateway.py",
+      "sha256": "5c3923d191d44d64e688f75e5dea7f8e51fa9480eabc3df266807d837193b2f4"
+    },
+    {
+      "path": "platform-gateway/cain5/journey_audit.py",
+      "sha256": "f5a3cea9851108d4a64a34d6ce26cc8253202ab84082aa5989fee74646284259"
+    },
+    {
+      "path": "platform-gateway/cain5/observatory.py",
+      "sha256": "ff0cd36f2f5cb018906d0f3f32ff509e91fd7d464ecfb930fde3ee78ddda20fd"
+    },
+    {
+      "path": "platform-gateway/cain5/onboarding.py",
+      "sha256": "ad7bfc91c27022c9ef154fef31abef697eca3067dc17273f2a343ff6103e6e8d"
+    },
+    {
+      "path": "platform-gateway/cain5/setup.py",
+      "sha256": "35ee45a864ce36bb7d59002e3a529a6f6e56dc511b060de6d23bd169231a4594"
+    },
+    {
+      "path": "platform-gateway/cain5/trust_api.py",
+      "sha256": "3a9eb38c53876ac5207154313fd65fdcf1c3020655e140964324c9c5fe89ff96"
+    },
+    {
+      "path": "platform-gateway/cain_35_independent_verifier.py",
+      "sha256": "94da7fc35b7dd1a5667f1e8bf59e8ad455a2ffeaf21dc4759d66b477520b2d37"
+    },
+    {
+      "path": "platform-gateway/cain_37_evidence_api.py",
+      "sha256": "5fd5fd724e9550623cff381e92541962605bcdbadf6222ac0ba8eb67a8761d95"
+    },
+    {
+      "path": "platform-gateway/cain_37_independent_verifier.py",
+      "sha256": "0b3e74e6227ca1de8046beccb879362ff06817cfd1fb0e74b16dc3af8c8c9512"
+    },
+    {
+      "path": "platform-gateway/cain_38_economic_evidence_api.py",
+      "sha256": "46a55c039acc64ed05a6498527683d4d2e34754cf8ea33bedd788db23c9b7ba8"
+    },
+    {
+      "path": "platform-gateway/cain_39_escrow_api.py",
+      "sha256": "47282ff8022cdbf715dcb204d956a473d48a0d9f93a80f3438bebc62533a249d"
+    },
+    {
+      "path": "platform-gateway/cain_40_organization_api.py",
+      "sha256": "1142a217d1a224ea87190acf4f18bd64f3dbdd4228cbafc5ac2c951319046025"
+    },
+    {
+      "path": "platform-gateway/cain_41_independent_verifier.py",
+      "sha256": "4de97c053cebc60918561afa460a48fe75b0f665f3c8444b7c3f11836bff88e7"
+    },
+    {
+      "path": "platform-gateway/cain_41_universal_proof_api.py",
+      "sha256": "75dbef14e5e780d684872ccc46756271eed7ec077bc41d05ec985b653f43e67f"
+    },
+    {
+      "path": "platform-gateway/cain_42_interop_evidence_api.py",
+      "sha256": "00027e7ea6c5dabe0230dbd9f1a5a7f09f0ecafdbf2aaa2d52a3df28fe7819bf"
+    },
+    {
+      "path": "platform-gateway/cain_42_provenance_verifier.py",
+      "sha256": "dc14039a748e1ad75ed9d29a011a8cea01a2b6dab92720f247e420761f80f340"
+    },
+    {
+      "path": "platform-gateway/cain_42_public_evidence_api.py",
+      "sha256": "1a0d1a92ad43a9fbe62eec8f4bd7c9e4e4984640184749f46d25751dbcc7a914"
+    },
+    {
+      "path": "platform-gateway/cain_a2a.py",
+      "sha256": "d68f01214687466cddc1778fdcb79b338c801e76dfadbeaf01d32017958f234f"
+    },
+    {
+      "path": "platform-gateway/cain_a2a_demo_agent_42.py",
+      "sha256": "ea1c6d5a87692db2ff9e57196a9aa0f032c6bf27cfe4e33546966913f89d93fa"
+    },
+    {
+      "path": "platform-gateway/cain_a2a_governance_19.py",
+      "sha256": "77013c03bc2d0079166570e80f118345a6ebb67e1696ccafe8d2a59a64531e99"
+    },
+    {
+      "path": "platform-gateway/cain_a2a_protocol_12.py",
+      "sha256": "94df640d5f9a6386c700b5b32adfaa8819c30ca837fa09c86770d8361beda773"
+    },
+    {
+      "path": "platform-gateway/cain_a2a_trust_42.py",
+      "sha256": "cff0a2b54a896eb3fc899d361969396f77eed1d4c1b2f0666964342c5c89adf4"
+    },
+    {
+      "path": "platform-gateway/cain_action_certificate_42.py",
+      "sha256": "e2ceade2814c620fe87761de27838659a41dc1dee8433f3b5a4e91733339f49f"
+    },
+    {
+      "path": "platform-gateway/cain_action_proof_epoch6.py",
+      "sha256": "4eeec8edbb656e1d52d34e1307c8aee36dca6a32c91ec2850b5fa1493ffe12fe"
+    },
+    {
+      "path": "platform-gateway/cain_actuarial_notary.py",
+      "sha256": "b892ad1ef540e1670f138b6d8607bac33e5d4882b336bb5bb478c2f142805a38"
+    },
+    {
+      "path": "platform-gateway/cain_adaptation_api.py",
+      "sha256": "aa298eab076e03a373bb43fd894f3f00d884647cd6c4b761dc95d53380400bce"
+    },
+    {
+      "path": "platform-gateway/cain_adversarial_coevolution_12.py",
+      "sha256": "97d9c2054e3b09a0afdcc4cb31d462eb05da48738f4b7a09eac8b1da6540f8cc"
+    },
+    {
+      "path": "platform-gateway/cain_adversarial_redteam_epoch6.py",
+      "sha256": "6c5e13c26decb705d85b208d416b13b586e54986ad05d28602dbd7988a9b01f7"
+    },
+    {
+      "path": "platform-gateway/cain_adversarial_security_suite_42.py",
+      "sha256": "50f0428827e9f739c4316513482f0361a490e571f444d4d8bddf8771f003d34d"
+    },
+    {
+      "path": "platform-gateway/cain_adversarial_simulator_v2.py",
+      "sha256": "fc593e6eb76943a4cc028497a731fb7063637005bf5a4df266385c06752e3041"
+    },
+    {
+      "path": "platform-gateway/cain_adversarial_suite.py",
+      "sha256": "58c710bdeb5457407f84015f7cec8bc22a3dba53e73ae243b0660aadd768808f"
+    },
+    {
+      "path": "platform-gateway/cain_adversarial_swarm_42.py",
+      "sha256": "e6c4988d480450e150f83f64c412081c5df9a5bb5b118cd1bf502236f01c3cd2"
+    },
+    {
+      "path": "platform-gateway/cain_adversarial_worker.py",
+      "sha256": "06bdb581a5efc71ddcf29c4e263fc2524034e6fc703008dd200adc0cc3668f1b"
+    },
+    {
+      "path": "platform-gateway/cain_adversarial_worker_daemon.py",
+      "sha256": "9ca4412430f684886bffed68364c00719cdc07cba126b6a9edecadf044c5ec69"
+    },
+    {
+      "path": "platform-gateway/cain_agent_identity_10.py",
+      "sha256": "9e7b31c4d593a7828e8e860aa9bbe530a76c7e5e60236e8b4f3d2e069a23c1b7"
+    },
+    {
+      "path": "platform-gateway/cain_agent_society_12.py",
+      "sha256": "46b4c8bface18d5f3e9108d56a5a307db2f9263c5fb2d72925aab745fc17d8d7"
+    },
+    {
+      "path": "platform-gateway/cain_agent_society_graph_10.py",
+      "sha256": "a0fd0cc6113cd034c4b72f83ef999813805393a151aa680c9627b769542ad990"
+    },
+    {
+      "path": "platform-gateway/cain_agent_trust_passport.py",
+      "sha256": "b8dbfb205c19148262c84a4bd8bde2f031fd16e3e2b4964601bf8913646797d5"
+    },
+    {
+      "path": "platform-gateway/cain_agentic.py",
+      "sha256": "ea9370e398e4fde78779fbf503b45f562011b1e83fb454272a1af897a1e28387"
+    },
+    {
+      "path": "platform-gateway/cain_agentic_sovereignty_42.py",
+      "sha256": "7a47142f12e30125245d8a0a1757edea279be5d49c4c779ee1f2e2ed01aa656d"
+    },
+    {
+      "path": "platform-gateway/cain_agentic_trust_fabric_10.py",
+      "sha256": "3fe260eee327ddc9da8653696122daad3a2ce900b07becb38f7bbe4a17d87215"
+    },
+    {
+      "path": "platform-gateway/cain_agi_adversarial.py",
+      "sha256": "9854e4cf0f36b6b7df11c7ed5622f4d1dd6ef7c13757d2dd1c8a4b82fd7e6ed5"
+    },
+    {
+      "path": "platform-gateway/cain_agi_agent.py",
+      "sha256": "30d7b6b100385bc5512ba88bd1947539b86617be492d3e43ce64fa193a8b40fb"
+    },
+    {
+      "path": "platform-gateway/cain_agi_boundary_api.py",
+      "sha256": "077d3e7b8c311e441e87128fc928e4f21a7dc4767f68fddefdce5b1dbd074926"
+    },
+    {
+      "path": "platform-gateway/cain_agi_control_boundary.py",
+      "sha256": "efb5f0d12126f4969ba62b3ee4c398a0e299a7b1e1549168f86eba2917cb17e3"
+    },
+    {
+      "path": "platform-gateway/cain_agi_counterfactual.py",
+      "sha256": "e8fc2b6dab17d6e95a97a6d45d17c408fe82452c1769ff49ca20f08d30ed6eff"
+    },
+    {
+      "path": "platform-gateway/cain_agi_multiagent.py",
+      "sha256": "bbca5fbd30c284db7b6fe0fe37d07f6114f9ba7eac3c4a322ad5c6aaa5f8c238"
+    },
+    {
+      "path": "platform-gateway/cain_api.py",
+      "sha256": "98f5520ce30eb47cc4d827ef5fd52069793fc13aae93970d9919b198a514ef7f"
+    },
+    {
+      "path": "platform-gateway/cain_ard_demo_catalog_42.py",
+      "sha256": "103c18182758ecca20d42787e365111083bee04154fd058491b86847d52a32bb"
+    },
+    {
+      "path": "platform-gateway/cain_ard_trust_42.py",
+      "sha256": "daf606f919be9c6fe8eab72299d7b255302dcddd37f3889e5f6ca27078318cb6"
+    },
+    {
+      "path": "platform-gateway/cain_asynchronous_revalidation.py",
+      "sha256": "45696e67c45698402c21fb6081ba3bba5bc623d6cf49b8c577c494c1ea8ad0dd"
+    },
+    {
+      "path": "platform-gateway/cain_attestation.py",
+      "sha256": "e65ac4eeb33d4074c73f457cbc7c9a9347b742cde1ec0f7cf2ab4ceeba7ed0ba"
+    },
+    {
+      "path": "platform-gateway/cain_attestation_api.py",
+      "sha256": "5e313ac961803cdc2ca2618c8023896f27fcb3a297dce616255a9f8ebfd1db76"
+    },
+    {
+      "path": "platform-gateway/cain_authority_attenuation.py",
+      "sha256": "01c579e4d271fe2d94829dafaab2fcf882517e82041aa2cf9f2ae0ecb36444f6"
+    },
+    {
+      "path": "platform-gateway/cain_autonomous_recovery_12.py",
+      "sha256": "51ce6fa2b9eda7f489f76f52a4f1b5546a9340259206af51cc825fbe0b1d8727"
+    },
+    {
+      "path": "platform-gateway/cain_autonomy_cli_18.py",
+      "sha256": "a7ac47fbaf1d55bd8a38364de4afab2f14d044ad581f5de15d1912ecbca4ac78"
+    },
+    {
+      "path": "platform-gateway/cain_benchmark.py",
+      "sha256": "93867eb269e688d99b8e8be8bc63fbee4e9f8fa57bfbbe6838d66fbfd82d9d23"
+    },
+    {
+      "path": "platform-gateway/cain_benchmark_epoch6.py",
+      "sha256": "1b8bbb1a35c9bd48d7ff9c280222c5339c57bfb28ef546de9a276a7e5cd6d4d5"
+    },
+    {
+      "path": "platform-gateway/cain_benchmark_suite_42.py",
+      "sha256": "3855c90effdf5b7e9796e8c15caa819a9e6b6a63bd0f8e7322bd866f9b6b6226"
+    },
+    {
+      "path": "platform-gateway/cain_bft_consensus.py",
+      "sha256": "c4e45d03c8cacc328d38231e1c7dbe681b5f372b7ba9dc77dd885722f65bbecb"
+    },
+    {
+      "path": "platform-gateway/cain_bft_reality.py",
+      "sha256": "aa4fd99bc023bee1003761de77f92aee8c3e0d15ecff4c4a50b254a292631ef2"
+    },
+    {
+      "path": "platform-gateway/cain_blast_radius_sovereignty_19.py",
+      "sha256": "1d3d56c3269d46f63ac264503e9abdccc3a3e3e8a455cbcd0ed593d043828fcb"
+    },
+    {
+      "path": "platform-gateway/cain_break_glass.py",
+      "sha256": "d3c0c676516094151b89f552c55a63c210f3c48bd38a36f6b92729db499f602e"
+    },
+    {
+      "path": "platform-gateway/cain_budget.py",
+      "sha256": "4c6c15ca2e5584aebbd600e595e00c17673663e0ac9fdefc21096ca842b0056b"
+    },
+    {
+      "path": "platform-gateway/cain_budget_api.py",
+      "sha256": "0611a19a9e341cdd4d5ba4eec9ccecdcc3ca79d9c6514a9c24f9cc275f14c892"
+    },
+    {
+      "path": "platform-gateway/cain_byzantine_verifier_42.py",
+      "sha256": "0fce469ee30383429a7acee3d47978560940034f0a0814f73afe4a01498b9875"
+    },
+    {
+      "path": "platform-gateway/cain_canonical_action_normalizer_42.py",
+      "sha256": "16b92aac8186d2437816604b552f4be5e65a1955589b57e890913063dc284a77"
+    },
+    {
+      "path": "platform-gateway/cain_canonical_architecture_42.py",
+      "sha256": "f9c9e50a43c6465fceb3096c237a7d93b8fe86482c6602c62f57ef66aac4159a"
+    },
+    {
+      "path": "platform-gateway/cain_canonical_pipeline.py",
+      "sha256": "380bcdd4ebb1f739b4b2fef09c31cfa8f8f015928aa491714ef8970270eaf69b"
+    },
+    {
+      "path": "platform-gateway/cain_capability.py",
+      "sha256": "73195f1c14b189c0b50517e70bbecc9f197f1f7b4f83594ae6edc274c00b2467"
+    },
+    {
+      "path": "platform-gateway/cain_capability_directory_10.py",
+      "sha256": "89b27d44f9ff6ea654404663f353cb54e9efec4a111268ad803e4703a30ccbb6"
+    },
+    {
+      "path": "platform-gateway/cain_capability_sovereignty_19.py",
+      "sha256": "02aa80647d909b1c189956152670afc6d34b13d5564d02bed06a052ea0958aea"
+    },
+    {
+      "path": "platform-gateway/cain_causal_forensics.py",
+      "sha256": "27b01143e1c64b570406d51d47f7c76fc097c472b2f02be853ff4363c5608026"
+    },
+    {
+      "path": "platform-gateway/cain_causal_world_model_12.py",
+      "sha256": "46d26b5883c809ddc294ac97ec0aa489eb1ed9f5bcbdcfd5603fc5b139234e37"
+    },
+    {
+      "path": "platform-gateway/cain_claim_auditor_19.py",
+      "sha256": "dfe5cab371ee3046f9677631eae5fffbedc00b8f618d8d7083afb7c46066a88a"
+    },
+    {
+      "path": "platform-gateway/cain_claim_auditor_20.py",
+      "sha256": "57fc8347154fb773bcae82501b2cf89419de95136695eeffd8c16f20bb62b1e9"
+    },
+    {
+      "path": "platform-gateway/cain_claim_auditor_22.py",
+      "sha256": "aa61ba514b9de8a1fcf555af986c620b588497be7275a4353bc48873cc0da74e"
+    },
+    {
+      "path": "platform-gateway/cain_claim_drift_engine_21.py",
+      "sha256": "8aafdf6cb945120f70cc1959d51407887aa5f9377087901696c3ca89fec5e8e1"
+    },
+    {
+      "path": "platform-gateway/cain_claim_poisoning_defense_19.py",
+      "sha256": "a402cc68242c5914a959c162c0b938009b139e3f67e19ecd774e29561be81e07"
+    },
+    {
+      "path": "platform-gateway/cain_cli.py",
+      "sha256": "f395f23128f93db18e539b433a377473dd72e3fe8489e96c6ecc865854b0fbec"
+    },
+    {
+      "path": "platform-gateway/cain_cluster.py",
+      "sha256": "4d629391c779cc20a9e970e2f12d6d3faf0a8487569b5eefb28681f2632ba41e"
+    },
+    {
+      "path": "platform-gateway/cain_cluster_security_properties.py",
+      "sha256": "361e358aa9321ce41c6294c1c42cf8b52b0b1b92515ced614debb99fd64b77d4"
+    },
+    {
+      "path": "platform-gateway/cain_cluster_state.py",
+      "sha256": "7586b305e86bb652023dff7b04616dbd727999f30ecf5bf6d44579d1cc6b4398"
+    },
+    {
+      "path": "platform-gateway/cain_compliance.py",
+      "sha256": "23ffa61f8fcf6cd51b9fe70e7bbbe1f86a14640335829e76dcefa520d3b0b169"
+    },
+    {
+      "path": "platform-gateway/cain_compliance_api.py",
+      "sha256": "c500c31a4e2208ce3e8393fc4b5ac4833ade6b527f49f33695831a0b46618bb8"
+    },
+    {
+      "path": "platform-gateway/cain_compliance_engine.py",
+      "sha256": "1bc73163d923db0440e10b650aab6bd758cf7d1caa3e343c61306fcb63b6f50f"
+    },
+    {
+      "path": "platform-gateway/cain_composition_risk_10_32.py",
+      "sha256": "f7d0f6a1b6f56039a8c3de113f70a71f66e983c5ee3fc6620ac51c7ad627e15e"
+    },
+    {
+      "path": "platform-gateway/cain_computer.py",
+      "sha256": "06ef2fb7382f69f315d068b4f3fc2bcffacdb302ddcb2fe9fdc4972a1152e588"
+    },
+    {
+      "path": "platform-gateway/cain_confidential_compound_10.py",
+      "sha256": "86e37bffd4e8076bc8326f9f7ad35c344e6a3ff25bf136fe9dc355c45b654c0b"
+    },
+    {
+      "path": "platform-gateway/cain_conflict_governance_19.py",
+      "sha256": "0d2d678740e8863545244d92a6b248e240befa4aeade73e5106d1176e7c94189"
+    },
+    {
+      "path": "platform-gateway/cain_conformance.py",
+      "sha256": "a9c112ee40ace503f03f4263c02ef66e0aec7d77b259a6ae7be07c5a64a9e572"
+    },
+    {
+      "path": "platform-gateway/cain_conformance_23.py",
+      "sha256": "d8e05f7dc72e79439dcdfeed2647dcf1a17f1ffa0c82c25df2295d336cdcd0cc"
+    },
+    {
+      "path": "platform-gateway/cain_conformance_api.py",
+      "sha256": "3f0a11d6948963b1f9fd739150179cb30a3d375ab8ef22b371aa932b38877a5c"
+    },
+    {
+      "path": "platform-gateway/cain_conformance_protocol.py",
+      "sha256": "3863c32683f5ba09790138e6e83a12679fa4cfc6f3e3170d435dc53b0ca28138"
+    },
+    {
+      "path": "platform-gateway/cain_conformance_protocol_v4.py",
+      "sha256": "3d6cd20725415f9621163a620612f499c507cf944e8a0053f46151f4e5dfa90f"
+    },
+    {
+      "path": "platform-gateway/cain_console.py",
+      "sha256": "47c8d5b19ec65d56e980469fe413bde0399eb8c31946b21f40859a3ea0395dfe"
+    },
+    {
+      "path": "platform-gateway/cain_constitution_42.py",
+      "sha256": "58711fadd30f0f407bb1f00ad1fa15bdfe15915bc9782accdaae0ed5ec4a5dc6"
+    },
+    {
+      "path": "platform-gateway/cain_context.py",
+      "sha256": "e838d84525cb0e1094e69b0c33ed4b5cd233071bc0e596857772c82574a92d01"
+    },
+    {
+      "path": "platform-gateway/cain_context_api.py",
+      "sha256": "c555a9bca2037fc3dd57f0dbe0c4aeaad1dfd4fdce59c57c620a9d5f986aaaee"
+    },
+    {
+      "path": "platform-gateway/cain_contextual_trust.py",
+      "sha256": "27631eb64e9d27258940c15bd64d1047890858daab5a7a7aaf8f15d96176290d"
+    },
+    {
+      "path": "platform-gateway/cain_continuous_authorization.py",
+      "sha256": "9ff89700e501824bb9fba59fce205bd796648c4bbc22882c8e520309280d820b"
+    },
+    {
+      "path": "platform-gateway/cain_continuous_integrity.py",
+      "sha256": "af134bc03173d098131f647339bf9c7ef7601e83897bc3c74d7a44f058c6e7b6"
+    },
+    {
+      "path": "platform-gateway/cain_continuous_invariant_engine_42.py",
+      "sha256": "7714e4822382626be17caa44fef177881685f00c87eb16c4560ea4f5a03b507f"
+    },
+    {
+      "path": "platform-gateway/cain_continuous_proof_42.py",
+      "sha256": "872c829b90e78b44bf13baa030d3686036fec2f07cc163c3c677dda3e4e6d683"
+    },
+    {
+      "path": "platform-gateway/cain_control.py",
+      "sha256": "d0bf9573561d4573076ceb5cbabefcdffcdedf73ac96cef4a2237c91c03c3db1"
+    },
+    {
+      "path": "platform-gateway/cain_control_api.py",
+      "sha256": "60dd660b35cb8a7bb343fdc3c835aff8404b46538aca5377bdd270875aac00de"
+    },
+    {
+      "path": "platform-gateway/cain_control_loop.py",
+      "sha256": "b25ea08b70360bb6a3fd2633a7d32ad4dc0373dd064ddec9a3ea04decf8c4704"
+    },
+    {
+      "path": "platform-gateway/cain_control_loop_api.py",
+      "sha256": "fc050fb5c6c7c89ef2b4921343fc532c7ea35645997fa9702da83f381c2940e2"
+    },
+    {
+      "path": "platform-gateway/cain_control_plane.py",
+      "sha256": "c3df208e20bca03c071e6d57a9476d775959827f487beab1fe03108b7c1862fe"
+    },
+    {
+      "path": "platform-gateway/cain_counterfactual.py",
+      "sha256": "d41a84d2210abc76b430ed4117003d7c8504bacab93b050ae54c3003e0fd7da3"
+    },
+    {
+      "path": "platform-gateway/cain_counterfactual_engine_12.py",
+      "sha256": "1a38617a78adb231aeba989f1d09988ffcc6136d895721be7177a4ef0503157f"
+    },
+    {
+      "path": "platform-gateway/cain_counterfactual_engine_18.py",
+      "sha256": "be720b4a210412eca45fd8119254db09c325e0254cfb0bdead9808165221a162"
+    },
+    {
+      "path": "platform-gateway/cain_counterfactual_v2.py",
+      "sha256": "936f463b1b009d84fdfc67d03222b90c0ab9899dc70178e4522cad0aa9cbb1d5"
+    },
+    {
+      "path": "platform-gateway/cain_cross_protocol.py",
+      "sha256": "f5c3df791c2267ee3a95626c8029c1f707bbf5a26da9c728f3389875ea00cd13"
+    },
+    {
+      "path": "platform-gateway/cain_cross_site_consistency_epoch6.py",
+      "sha256": "e6d3ddca7b4a2f64a368eff2c2f99b757a2e7fd38e5db1ac000da8a077e586a5"
+    },
+    {
+      "path": "platform-gateway/cain_cross_verifier.py",
+      "sha256": "12a983818185e855dc495fd0e15f59f34c3bf952a6e80fb4f6f5aba37227c416"
+    },
+    {
+      "path": "platform-gateway/cain_decision_replay_20.py",
+      "sha256": "13df40f2f09bcc6f7942a6c5b980955dea9add2a36222be6c18a1ae89acb30fb"
+    },
+    {
+      "path": "platform-gateway/cain_defense_governance.py",
+      "sha256": "b0bf11a9d9f38d1453c0f746c81789ce8ed2ee0dcbe461a4e586f1858b4288c2"
+    },
+    {
+      "path": "platform-gateway/cain_delegation_graph_42.py",
+      "sha256": "3169ba3784e06555dda0c96ee1e1efcf793b0490c91aaed19e6fb95b24cb59a3"
+    },
+    {
+      "path": "platform-gateway/cain_delegation_sovereignty_19.py",
+      "sha256": "752a0a099683cda68d182487440ccab9c1829f99a1495729e0790f726f2ffdf3"
+    },
+    {
+      "path": "platform-gateway/cain_differential_reference_42.py",
+      "sha256": "6e618075eb3698562f2d80161fd4996021a7b33184f986f99fcd9d278879142d"
+    },
+    {
+      "path": "platform-gateway/cain_differential_verifier.py",
+      "sha256": "ea0847762144ed9cdcd5c0cae1a42076250fc79d72e0421fb282ffda29dd9d17"
+    },
+    {
+      "path": "platform-gateway/cain_digital_twin_12.py",
+      "sha256": "2d48c0af0667afd32d7b1b24308bb742954487dbbc5589dbc36169cbf1591540"
+    },
+    {
+      "path": "platform-gateway/cain_disaster_recovery_42.py",
+      "sha256": "4d68bc85185254e8327a49bc609619e0d514f90db9b06a443784f18c5ea89bc8"
+    },
+    {
+      "path": "platform-gateway/cain_discovery.py",
+      "sha256": "426e6fc8f63b52c64d8ccd7489bdebd57a09876b01de98ba0ef94639d296dd30"
+    },
+    {
+      "path": "platform-gateway/cain_distributed_adversarial.py",
+      "sha256": "8f24dcf78c7a19e041a9d1a8929efd0af395685eac560513b993ea4e396ec691"
+    },
+    {
+      "path": "platform-gateway/cain_distributed_production.py",
+      "sha256": "758d5b4f302bd94eb0c981c55dc5411fcf68415774f7524da4e4aaee4257a853"
+    },
+    {
+      "path": "platform-gateway/cain_distributed_transport.py",
+      "sha256": "5c44dc627bad5a20e5b54e8e9e8e78d8a3cd73171424a74ace9b5dd335df4fda"
+    },
+    {
+      "path": "platform-gateway/cain_distributed_trust.py",
+      "sha256": "7ce4fe99397c58841ce61ab8fcb40c05906330603603cfe5f3be5d5db5ee0bdf"
+    },
+    {
+      "path": "platform-gateway/cain_doctor.py",
+      "sha256": "23693cfc0382dc72fa0cf28d74966204a037d4fbf4c51bb6d2ccf6d6abd73dda"
+    },
+    {
+      "path": "platform-gateway/cain_dp_ingestion.py",
+      "sha256": "9015aa7b4efffab26c4d9af89c1d673c51cee7667d0b1f573ed799ba0d0cc1da"
+    },
+    {
+      "path": "platform-gateway/cain_drift.py",
+      "sha256": "1cc825ad9c1bec7dec341a0fda67f13fb8c309e121a9ae17ea0ea89e4529b3ed"
+    },
+    {
+      "path": "platform-gateway/cain_drift_api.py",
+      "sha256": "9d0384862f62d615a0c69ff3dda873a2a043bf4095e5e8c8efa5245e03d2a62b"
+    },
+    {
+      "path": "platform-gateway/cain_drift_detector.py",
+      "sha256": "0855cbba7c44299c0a6e3bc4bb349177b617f49dcfa6981af922805a01e2058a"
+    },
+    {
+      "path": "platform-gateway/cain_dual_custody_store.py",
+      "sha256": "464ec65cb0b79aac2f15d7741f15db1714e1306263989655bdfd73a07837a701"
+    },
+    {
+      "path": "platform-gateway/cain_durable_transactions_42.py",
+      "sha256": "5df31efe4631553668523adba369446110ecda1ded0a3a3e662f0415b58944c8"
+    },
+    {
+      "path": "platform-gateway/cain_e2e_signature_demo_42.py",
+      "sha256": "28809639ed05f063b28f914a03e8718b8eb7064992c406c19a23ee3bd36aa3ae"
+    },
+    {
+      "path": "platform-gateway/cain_economic_action_38.py",
+      "sha256": "7e2b5f5b9552d609211ce349aa40ca64905d4e9dd8d8bcede903bc9e5a844d03"
+    },
+    {
+      "path": "platform-gateway/cain_effect_engine.py",
+      "sha256": "3be4ecebc31b6854915744c815b472f7ffbde972c43ae9622b891f6ae4e23732"
+    },
+    {
+      "path": "platform-gateway/cain_effect_reconciliation.py",
+      "sha256": "cc3e4d8967c1e6dfdc11ba6c5feca3656aacf24f090a91c75df7835e4aaf1e7d"
+    },
+    {
+      "path": "platform-gateway/cain_effect_security.py",
+      "sha256": "aab39da4e093ed2a68540b249e785fc3c5d3f3c244a382dcbe4f00925cafcd90"
+    },
+    {
+      "path": "platform-gateway/cain_enclave_attestation.py",
+      "sha256": "0cc6f05daabad38e19162a83effa7f7f35f2ba8a3c4f74d7da78f0d29de8c763"
+    },
+    {
+      "path": "platform-gateway/cain_enforcement_verification.py",
+      "sha256": "19e9374fee717825a124f4c9ffc7bc1bbc4b09eda7c5a5f284badb0a7ee363e9"
+    },
+    {
+      "path": "platform-gateway/cain_engineering_security_api.py",
+      "sha256": "c38e838b8dff2f814ad8cc2e75a1f9f9d0aa29b7ca8828f9118c3b4385d71093"
+    },
+    {
+      "path": "platform-gateway/cain_enterprise_authorization.py",
+      "sha256": "6a9779a359daf937b97569ab84d10a1969b95824ec1e660e9a5d19e35678249f"
+    },
+    {
+      "path": "platform-gateway/cain_enterprise_cli.py",
+      "sha256": "2ec0c722609889bbef46643a32973fe1fd5c5f2de951c4517169c44c2aa93709"
+    },
+    {
+      "path": "platform-gateway/cain_enterprise_identity.py",
+      "sha256": "f6bca598aeba0d8ede3a36186e54cf7242a628394595b67c624c1997e1e958b0"
+    },
+    {
+      "path": "platform-gateway/cain_enterprise_incident_response.py",
+      "sha256": "d79c42e9aa6a17980e96fe5fed5183e0f8982e8f474845a9e47c184025edb0ae"
+    },
+    {
+      "path": "platform-gateway/cain_enterprise_policy_engine.py",
+      "sha256": "5bf2c0d67099bf774493ba96ba5ba2716333616bd529bb2a2bd2692089d72dd4"
+    },
+    {
+      "path": "platform-gateway/cain_enterprise_telemetry.py",
+      "sha256": "560fe48b90782c3909ae67c5f9f78153ad29fef983e6fc5def2d6a1dcaa1f93a"
+    },
+    {
+      "path": "platform-gateway/cain_enterprise_tenancy.py",
+      "sha256": "0b25e9fe2c52d24898203ddae3df13b5f1702225c1a860fa8de3c4f3df0935bc"
+    },
+    {
+      "path": "platform-gateway/cain_epistemic.py",
+      "sha256": "2bac05edea7379717abce132463977fa8bee6aa9a46ca70a0f750d6419ea3840"
+    },
+    {
+      "path": "platform-gateway/cain_epistemic_swarm_defense.py",
+      "sha256": "3a75e3cec31427409ccae0895865fb2f38b9f01c7e54ad8b722602fd0946e729"
+    },
+    {
+      "path": "platform-gateway/cain_epoch10_api.py",
+      "sha256": "895277d033689361f0a410338e66c584921b95971909d493703d9517732a92a0"
+    },
+    {
+      "path": "platform-gateway/cain_epoch10_invariants.py",
+      "sha256": "c6b0c7f49e0ecac433f3a86df001e6b68d67e9699fd866a9c88ba1b4047b9a7f"
+    },
+    {
+      "path": "platform-gateway/cain_epoch10_public.py",
+      "sha256": "96b53e2b0534ee827546588d02531bae42856217506de682af6c67a5b02b2e0d"
+    },
+    {
+      "path": "platform-gateway/cain_epoch6_9_invariants.py",
+      "sha256": "5ae9825e789c6d122728cd3543e93a3d99c90fcd5f8e8b3ade095550c8f3bb15"
+    },
+    {
+      "path": "platform-gateway/cain_epoch6_9_master_campaign.py",
+      "sha256": "c0d280965e50871803f2050009d58eda5c03eceef6efa0d19be06388350f97c6"
+    },
+    {
+      "path": "platform-gateway/cain_epoch6_cleanroom_verifier.py",
+      "sha256": "a7c6652fa98f0ca050ab0804e473ffaec26d6d49b2c17d2d1677d89c729d7d51"
+    },
+    {
+      "path": "platform-gateway/cain_epoch6_gap_retest.py",
+      "sha256": "96795059283023c2f7afc88c883d7fca42a30ff594387263b25be45492edf852"
+    },
+    {
+      "path": "platform-gateway/cain_epoch6_real_campaign.py",
+      "sha256": "bdd6b15b3df3bde0458e13413b41fbe1a8428b1ee6dc0cb55cbacfa0cf4d3597"
+    },
+    {
+      "path": "platform-gateway/cain_epoch7_benchmark.py",
+      "sha256": "d18c0047b4a5c441aad1d94d831f0f3bcb86d947d0e9dc6bf5bf8a18039a4fc8"
+    },
+    {
+      "path": "platform-gateway/cain_epoch7_campaign.py",
+      "sha256": "1b181b59fcabf7da3db6b3de933111f3bd5e1064c069c7f865bde7826dbb3326"
+    },
+    {
+      "path": "platform-gateway/cain_epoch8_redteam_42.py",
+      "sha256": "b2eb773aa469968009b98c8478cb3d301b7b04aba920426a8968b3928e168af0"
+    },
+    {
+      "path": "platform-gateway/cain_epoch9_campaign.py",
+      "sha256": "a7269aa8126227e677495cf74c2ff23d2bf355e5dad4af5bdbdf8a5885287df0"
+    },
+    {
+      "path": "platform-gateway/cain_escrow_39.py",
+      "sha256": "6604ccc7fb89c4c6554baca83f7edde2e885f61915adb59b0c2fbf2939655e17"
+    },
+    {
+      "path": "platform-gateway/cain_eval.py",
+      "sha256": "fe7908cad55f344975972f68a0d4b54c7d847eea93bbce2fc092bc2f31ed1995"
+    },
+    {
+      "path": "platform-gateway/cain_eval_api.py",
+      "sha256": "6cd97e77173df0e933cdeadbce27e164aba4ff78f0c35c994a6a19daec3e5227"
+    },
+    {
+      "path": "platform-gateway/cain_evidence_bundle.py",
+      "sha256": "57f1772ab506d6265d5472cc0e3f06fde4327736dc0efcc62cfa3f3a811075eb"
+    },
+    {
+      "path": "platform-gateway/cain_evidence_fabric.py",
+      "sha256": "f8d8df91b9dc1a00ba5b9d0c93b02833717ef6a0166117152698752472052df3"
+    },
+    {
+      "path": "platform-gateway/cain_evidence_fabric_37.py",
+      "sha256": "048e8f7d46ca4d7cc1024163b56398fb51d2d13218a7b2b78494d4cd325e1dcf"
+    },
+    {
+      "path": "platform-gateway/cain_evidence_graph.py",
+      "sha256": "cba0f7644f74fa46bc2886ef4e8269b69dffa27acafbb1538234a82c90cf728b"
+    },
+    {
+      "path": "platform-gateway/cain_evidence_quality.py",
+      "sha256": "be1127217cf23a0963f22c542963cd9bb50f5bab7d07be118093e293ab9ab1d1"
+    },
+    {
+      "path": "platform-gateway/cain_evidence_sovereignty_19.py",
+      "sha256": "4c818358e8971940745915c92977fffbe5212223de7f4193733b4b6b46a18054"
+    },
+    {
+      "path": "platform-gateway/cain_evidence_survivability.py",
+      "sha256": "40d93c932717386f666a95d26ca39f0b3ecaecdcf9b5b119e99f1d1837faeeeb"
+    },
+    {
+      "path": "platform-gateway/cain_evolution_gateway.py",
+      "sha256": "93b12b6c5fe08ab7b794f61bcef5af9ad987624eba23646c980a515fb9fd2966"
+    },
+    {
+      "path": "platform-gateway/cain_evolution_receipt_42.py",
+      "sha256": "7f21db583009161d847fa61f4f29d791d851970e39597cbf8e3acf7b69fc39d5"
+    },
+    {
+      "path": "platform-gateway/cain_execution_proof.py",
+      "sha256": "84aac6d8a7580e0839770bc85baffe2761430aba70e1a78e04b7c86c269f66d1"
+    },
+    {
+      "path": "platform-gateway/cain_execution_reality_20.py",
+      "sha256": "6ff7b66c410a2629bb94d12b214c196bac6082e71400958eb66cb1deb67dcd6a"
+    },
+    {
+      "path": "platform-gateway/cain_expert_chatbot.py",
+      "sha256": "d95432abbd27eb31515551e22fc44a4dd18feece5b7c957f16fa29020dce7eb6"
+    },
+    {
+      "path": "platform-gateway/cain_expert_chatbot_api.py",
+      "sha256": "cce525af191752bae2ce8e2694c1be1a27d8fbca6de3bd12c65b8f33a2f2487b"
+    },
+    {
+      "path": "platform-gateway/cain_fabric_api_42.py",
+      "sha256": "6351569807364e29f490ac119c0a674a542f00461d18a4bbadfc191cea911b4d"
+    },
+    {
+      "path": "platform-gateway/cain_fabric_explorer.py",
+      "sha256": "6cc9c67bc40f74a4ec0389352f1d660f3dc4f00ae1e7f65a4fc45fd2fb2dea26"
+    },
+    {
+      "path": "platform-gateway/cain_fabric_gate_42.py",
+      "sha256": "4110170aba4c3020be77b78efadf848a5afbfdccedc0bbf1fb68a40850878d5a"
+    },
+    {
+      "path": "platform-gateway/cain_federated_trust_12.py",
+      "sha256": "27aa778761a118c3a745a5258e65c3ffdbf7a3d805a964aba96c2e95040040a2"
+    },
+    {
+      "path": "platform-gateway/cain_federation_42.py",
+      "sha256": "6e8b2a7b018c0fcd338b80aa60d822c30cddd560df1195eff4db07d275e812f3"
+    },
+    {
+      "path": "platform-gateway/cain_formal_invariants_12.py",
+      "sha256": "9db24525bbfe9b32e2c686c45e3729ddbe1782815d490eeccb09cd08432ab486"
+    },
+    {
+      "path": "platform-gateway/cain_formal_invariants_42.py",
+      "sha256": "3faffe45c196087ff87cb37d7e23c350892e93e9a08d09367b0f0f64cce8d96b"
+    },
+    {
+      "path": "platform-gateway/cain_formal_invariants_epoch6.py",
+      "sha256": "b55d2bd3a3b518bf3a4ae3388e335b81d599cae412c7f9cfdcddad01d742c81b"
+    },
+    {
+      "path": "platform-gateway/cain_formal_verifier.py",
+      "sha256": "f7a8ef6224db098fdf87f1890773217bbf1eec206cc37299262700ad64302ca9"
+    },
+    {
+      "path": "platform-gateway/cain_frontier_api.py",
+      "sha256": "f9b7b65f9d8c2979805ce29d38ac062818b7fb47f4515beed87fb18db557b220"
+    },
+    {
+      "path": "platform-gateway/cain_frontier_lab_api.py",
+      "sha256": "b2d9167e4a67698794f8262a3772c8b821b844761aab125cfdd1dd7b5ff3c0fb"
+    },
+    {
+      "path": "platform-gateway/cain_frontier_trust_public.py",
+      "sha256": "137fcb1efbb18fce1d7090fd41b0d1192a48d03d74d6f6f550d87b4534154a2c"
+    },
+    {
+      "path": "platform-gateway/cain_gateway.py",
+      "sha256": "f2a5567417781186fb81d8ca1f112da1191d2e46b5deed5336d74fc02db9f50e"
+    },
+    {
+      "path": "platform-gateway/cain_governance.py",
+      "sha256": "626890df5ed1f75f2bcdf55b98f799afbfd27dc73c4fb3f24210a67a931bd7c0"
+    },
+    {
+      "path": "platform-gateway/cain_governance_api.py",
+      "sha256": "99d183986c2451c41ee4330d41f7f7e01f4c89777649b55d852d4f98d6dbdf40"
+    },
+    {
+      "path": "platform-gateway/cain_governance_engine_18.py",
+      "sha256": "ad03e3af11305b698131bc77e29f23deff20f2d6d9bd9519dbf3448cd9201528"
+    },
+    {
+      "path": "platform-gateway/cain_governed_memory.py",
+      "sha256": "50412302f033ba86213950b34148111278af1073fbace12be3b7f42f3df628e6"
+    },
+    {
+      "path": "platform-gateway/cain_guard.py",
+      "sha256": "4be35be60de203b910a651ddd1be5b2d84e1e4f9b14e6098a44c6e50696a97c6"
+    },
+    {
+      "path": "platform-gateway/cain_guard_api.py",
+      "sha256": "6da3c2c2c78439eed367885dfdd31fc6caaad13540b955618058dc9cc046e816"
+    },
+    {
+      "path": "platform-gateway/cain_guardian.py",
+      "sha256": "b91b409f33080441467cebc5f757b9a3169ac37216570762b4b313c09b50725c"
+    },
+    {
+      "path": "platform-gateway/cain_hardware_attestation.py",
+      "sha256": "677ba2b722857b2e48dca6efcc1af8d60a457c6046d7b65ee0406e0bb980b70e"
+    },
+    {
+      "path": "platform-gateway/cain_hardware_identity.py",
+      "sha256": "e71b77ca910fc21b6011db310cd7b98ed73ef246588bd70f105c6fbd0061b833"
+    },
+    {
+      "path": "platform-gateway/cain_health_score.py",
+      "sha256": "5ad248edc2364fdbc0c233c0030e2f19580e4f660ad23f09353ada2617ac86cf"
+    },
+    {
+      "path": "platform-gateway/cain_identity_layer_42.py",
+      "sha256": "354be08a933d250ebc5b1c9bc380681c9e33518314f53f11ebc5344aa8c13854"
+    },
+    {
+      "path": "platform-gateway/cain_identity_sovereignty_19.py",
+      "sha256": "2db5a8fd956a87cf8def24f64dc664443f852c8e1aafa4ed4651d5888761a7aa"
+    },
+    {
+      "path": "platform-gateway/cain_immune_response_10.py",
+      "sha256": "a62231a675273715cc45662ce710a5e501b7efc1b719181cec5b6bcadc687e23"
+    },
+    {
+      "path": "platform-gateway/cain_immune_verifier_22.py",
+      "sha256": "9828b0569b9f7314e3e0858e65e7ee1b61d0552045313fa1ed43b14f552d96bb"
+    },
+    {
+      "path": "platform-gateway/cain_impact.py",
+      "sha256": "4a182e0d96791df471e0134cd689df1186d7ccd6d2e188cbd5a9edb2c4569b16"
+    },
+    {
+      "path": "platform-gateway/cain_impact_api.py",
+      "sha256": "b4bdb8d7188af16da78f6215f864bd72d2ca87124746267dba738892e53cb173"
+    },
+    {
+      "path": "platform-gateway/cain_independent_verifier.py",
+      "sha256": "edc75844f58e1cb1bc4d47a8d002743962eefbf95612210800c8dd98b2b0de27"
+    },
+    {
+      "path": "platform-gateway/cain_independent_verifier_20.py",
+      "sha256": "d027114d5054533ef506b17b04e0de15b317c26913e68a445d61e7fbbf0513ae"
+    },
+    {
+      "path": "platform-gateway/cain_independent_verifier_42.py",
+      "sha256": "02e7d2bd3ecfe0b0e37d5e7f55eec095e8d2e719faaf24c29ac76bc17865e7fc"
+    },
+    {
+      "path": "platform-gateway/cain_independent_verifier_v2.py",
+      "sha256": "8f30f543347c6080923a4b49ace7b6aaf4c8e7df68191698ef97621bd6a45234"
+    },
+    {
+      "path": "platform-gateway/cain_injection_detector.py",
+      "sha256": "2b62a6a0e2449778a632416ef362c0fec26fd4984c6692e020631c8305565b18"
+    },
+    {
+      "path": "platform-gateway/cain_integrity_monitor_22.py",
+      "sha256": "80d0c2d822218338b98994519224e84bb22b5c7e37ad0d7cf2bf6ccf44470a7b"
+    },
+    {
+      "path": "platform-gateway/cain_intent_action_fabric.py",
+      "sha256": "c3d8cbd7a1323704245882e7e3bbf2f56446e44091a2502dcbf661a3b8b26f5f"
+    },
+    {
+      "path": "platform-gateway/cain_intent_effect_integrity_12.py",
+      "sha256": "a5d90e750be8a7b2d7dbe6203ef1f369eeb6b0dc2aae71ede46245d48cd53a77"
+    },
+    {
+      "path": "platform-gateway/cain_invariants.py",
+      "sha256": "2314cc3cdf32fe0335514e74889fe5e89592576effb53e25b97c877d997bf126"
+    },
+    {
+      "path": "platform-gateway/cain_kernel_enforcement.py",
+      "sha256": "4ff8207b83917ac21cfb3418f5a47b809ea44c13db587cbc27a4ab1e98282e36"
+    },
+    {
+      "path": "platform-gateway/cain_kernel_self_defense.py",
+      "sha256": "c3ce4782e9ab4cd3b4c3c32ef0031835de11fc259edb7531a0e9527aadf4c825"
+    },
+    {
+      "path": "platform-gateway/cain_key_lifecycle.py",
+      "sha256": "dfa35a7ed146a16278461ca01aafc971e28b20ab5b0720f45d9539ff6f591329"
+    },
+    {
+      "path": "platform-gateway/cain_kms.py",
+      "sha256": "a00a0ee20c895ed017310371691fbb8d70b0c6d4bb745a18d7824f163d7bffdb"
+    },
+    {
+      "path": "platform-gateway/cain_knowledge.py",
+      "sha256": "3bf7325b595338697084edee9024db47e7f47805e5a50eb0c1b9bb10128fbe22"
+    },
+    {
+      "path": "platform-gateway/cain_l5_gateway.py",
+      "sha256": "8536549b9e87eab2448f893d15a53f7aea463d06a42700633f7eb69138f61a51"
+    },
+    {
+      "path": "platform-gateway/cain_lab_public.py",
+      "sha256": "7c38ccdcb753a4745cca48a9217201ea570236f5039f8f2f0bbf79a85a67ab2b"
+    },
+    {
+      "path": "platform-gateway/cain_last_mile_enforcement.py",
+      "sha256": "4e19230ffbeb9286dd6480046f18e9fb2d87d4a010b67335cb6dc4023b3c7564"
+    },
+    {
+      "path": "platform-gateway/cain_last_responsible_moment.py",
+      "sha256": "26789c603076c8f0643893b92eb4b144a112b89940cf5da60d46ba54b57bd453"
+    },
+    {
+      "path": "platform-gateway/cain_long_horizon_governance_epoch6.py",
+      "sha256": "94d5503cc3a0929809267ee5a6294b6cd962d2d1a966e511be4d6803868b03bc"
+    },
+    {
+      "path": "platform-gateway/cain_manifest.py",
+      "sha256": "10bb11b825f73417ad9303244a740bd0f05c423e474eb9ba866ba402e343e2c1"
+    },
+    {
+      "path": "platform-gateway/cain_master_adversarial_campaign_12.py",
+      "sha256": "b268871c4a1f025dae9abeafaa02144211f192d42676c8760a4e240e28238cd5"
+    },
+    {
+      "path": "platform-gateway/cain_mcp_demo_server_42.py",
+      "sha256": "50ede5a34248da586421fa98f1f79fec9cf898f36e962e48dc629cc000d6d783"
+    },
+    {
+      "path": "platform-gateway/cain_mcp_discovery.py",
+      "sha256": "a7e8c88759203290a9a0356aef547936b5a886776125cf0cada4ca056c6915db"
+    },
+    {
+      "path": "platform-gateway/cain_mcp_trust.py",
+      "sha256": "cfa89571c89161fc2db1ce1377cee4001138160dd6bd9061f2f8440f7d2e4082"
+    },
+    {
+      "path": "platform-gateway/cain_mcp_trust_42.py",
+      "sha256": "5f2b400aaf1f21fe6f0e1d9c44a7374c8804c3e831b93bca721653614922c9c0"
+    },
+    {
+      "path": "platform-gateway/cain_memory.py",
+      "sha256": "3b60073830302b4c575e9062d03a4c8d04ec8a02a9bb2334e52de36e07e2a42e"
+    },
+    {
+      "path": "platform-gateway/cain_memory_api.py",
+      "sha256": "1ec2772e5634ffce94ac0da12cced957a87dcd9a06a1f35d6db384185392260a"
+    },
+    {
+      "path": "platform-gateway/cain_memory_sovereignty_12.py",
+      "sha256": "5c696e87672c1ece475275471fceeebd736fd949e68c2c94bf6deee1f931808d"
+    },
+    {
+      "path": "platform-gateway/cain_meta_verification.py",
+      "sha256": "0c4af7c43518a31a1a5d2c088add56c283e2ade25f5c2d28b43085c4bfbfeb5f"
+    },
+    {
+      "path": "platform-gateway/cain_model_sovereignty_12.py",
+      "sha256": "ef01d82f5c3eeb278264826127c1e0a9f0ded63cbdc4db54055cff89698586ff"
+    },
+    {
+      "path": "platform-gateway/cain_mr_client.py",
+      "sha256": "bade88a159aae78bf6b2f20487a9d171caa12047803f486c353dfcc4f0ed334d"
+    },
+    {
+      "path": "platform-gateway/cain_multiagent_world_state_epoch6.py",
+      "sha256": "e69960c42ddfceee91f2ca67c861dffb8a5af4abee067aad5beb450209a7ee21"
+    },
+    {
+      "path": "platform-gateway/cain_network_boundary_security.py",
+      "sha256": "8e216ac283924e00f2f9ecf345a93821c1bd4284141e06272b6abbfc7108ea7c"
+    },
+    {
+      "path": "platform-gateway/cain_node_main.py",
+      "sha256": "7df8536ac6b01a2efa25188f5db0c5a190734123d4b9902aa5b7152c67c34084"
+    },
+    {
+      "path": "platform-gateway/cain_observability.py",
+      "sha256": "b5676e4593dc9c21d78347c1d53174bb76e0f1a2581baf5ee0d0f3dcb7c876c2"
+    },
+    {
+      "path": "platform-gateway/cain_observability_api.py",
+      "sha256": "b5c44a3690f7decd238b70414ec75d762da96f6cc36c2a505cf48f3717beee30"
+    },
+    {
+      "path": "platform-gateway/cain_observability_production.py",
+      "sha256": "535cb9265f90119baef31e4efa43c68c21116450bce1226e25b1e4aef9c0b9d6"
+    },
+    {
+      "path": "platform-gateway/cain_observability_truth_42.py",
+      "sha256": "b2a540b04dcbd47e3e572fbde6d0e352b1455be437e345438f2991cbef1c1ed3"
+    },
+    {
+      "path": "platform-gateway/cain_operator_auth.py",
+      "sha256": "30d7e58323d08eb47b5fb9e8bd37031fe4b720d73fc86009704acc320fad2039"
+    },
+    {
+      "path": "platform-gateway/cain_orchestrator_42.py",
+      "sha256": "3ca9afe07911f2903038abb517b8de9a764b5556f8aed5987ec671a7b1f85c30"
+    },
+    {
+      "path": "platform-gateway/cain_organization_40.py",
+      "sha256": "dd326fbf0f358f8adc2668abe6d327a86f2653f47ddfed53f616f5f983c36df7"
+    },
+    {
+      "path": "platform-gateway/cain_passport.py",
+      "sha256": "24c2884286ed980f556509611157f1d8894777593bde98b272bcd3b38592445c"
+    },
+    {
+      "path": "platform-gateway/cain_pbft_authorization.py",
+      "sha256": "1525093654a356c67dfbee06c3f7a524c452e18b75d1d98d0ad00759948de46e"
+    },
+    {
+      "path": "platform-gateway/cain_pbft_dag.py",
+      "sha256": "7e1ab114c4dc41ca64421a17ccc2a965631d148582d7571adb4f922d64bf1840"
+    },
+    {
+      "path": "platform-gateway/cain_pbft_dag_service.py",
+      "sha256": "ed30639dc0c78c64b802ec41b8fc210571b7b19ffcb0652561614d84426e1bee"
+    },
+    {
+      "path": "platform-gateway/cain_pbft_enforcement.py",
+      "sha256": "f3accaa3a240ed55bf0a32f7d5f47db2cb30366594a65a164e04ee11a0d4697f"
+    },
+    {
+      "path": "platform-gateway/cain_pbft_engine_33.py",
+      "sha256": "3b65af382c6f0480e97940933aa71a70f22f92aba27039ddd28bcf89514c6d6c"
+    },
+    {
+      "path": "platform-gateway/cain_pbft_progress.py",
+      "sha256": "8c235c647c979aed328261525793012d53660a0174eaf695a43cf20780ac8645"
+    },
+    {
+      "path": "platform-gateway/cain_pbft_qc.py",
+      "sha256": "00648fc52779b132dc9ff73d66f6e942513941b2eb38563bc159f8549c35a8ff"
+    },
+    {
+      "path": "platform-gateway/cain_performance.py",
+      "sha256": "c4c4af8436a1f0bbfb55ada8d5dd17e7947efa65daf2b25437966b2e365e7057"
+    },
+    {
+      "path": "platform-gateway/cain_performance_benchmark_tk3.py",
+      "sha256": "9d0b4dd205f9a13677648db995c1c7a13c44b64afccdae6318519b1c38aeed3c"
+    },
+    {
+      "path": "platform-gateway/cain_physical.py",
+      "sha256": "203a507b66b2f4a6e66a9d323f4cd7ad2a488f1b7c0d79cfaac38e0466127e61"
+    },
+    {
+      "path": "platform-gateway/cain_plan_governance_19.py",
+      "sha256": "33671f5d6e8a31ab6da55c5dc22926cb066cb6266ca94f1234b454c5fa5eef81"
+    },
+    {
+      "path": "platform-gateway/cain_planner.py",
+      "sha256": "b8f585ab016886845a3ca20af1776b12cd09dfd809839d98e48cd65e17947372"
+    },
+    {
+      "path": "platform-gateway/cain_planner_api.py",
+      "sha256": "7c95520341ada92b5cf3ae8198c0765b98a24ba3361cf9067ddde223d349427e"
+    },
+    {
+      "path": "platform-gateway/cain_policy_algebra.py",
+      "sha256": "2417465e27147f51dd16d9cc84f5ec228d99103a1c0de180ba80f5222b33adb3"
+    },
+    {
+      "path": "platform-gateway/cain_policy_signer.py",
+      "sha256": "4008f2f4a7de4c077085fd5d18a591c1a920ffe37afcfd6b2337351de096279c"
+    },
+    {
+      "path": "platform-gateway/cain_pqc.py",
+      "sha256": "4164feb59ef6c6f1d68a14ea62fddce2d4c31e9af5c9fa6b9d46e77ad8e449e1"
+    },
+    {
+      "path": "platform-gateway/cain_predictive_trust.py",
+      "sha256": "f8778e7745d2bbc800e29838fc33f2327554a058cdc92e320deb024b90687dc6"
+    },
+    {
+      "path": "platform-gateway/cain_private.py",
+      "sha256": "3699d0928faf1cba4db88040b96b2a4daad7869915cb2acb7c31a6a276561afb"
+    },
+    {
+      "path": "platform-gateway/cain_private_api.py",
+      "sha256": "d9c4d46fcc69a5aae25ff149490ef42fe5a8368f1682b4855cd42a686d4a01b5"
+    },
+    {
+      "path": "platform-gateway/cain_probe_framework_22.py",
+      "sha256": "62fff587ca713492e6016388530033a19e9f6b648258e0da271d93050d633788"
+    },
+    {
+      "path": "platform-gateway/cain_proof_carrying_action.py",
+      "sha256": "5460de6e731b413ee49f0555abb02d05b1e0d076536264ffe478c1208c4254ed"
+    },
+    {
+      "path": "platform-gateway/cain_proof_carrying_action_12.py",
+      "sha256": "0a8772afa3b5d5fdb0301b988a4dae0eb1f2a75f6184bbb183ea1e9e8654e7dc"
+    },
+    {
+      "path": "platform-gateway/cain_proof_carrying_authority.py",
+      "sha256": "580f7d198144a1a32e3d54f599d673f3482ca959af7a2fc54bcd37a50a058dd2"
+    },
+    {
+      "path": "platform-gateway/cain_proof_carrying_decision.py",
+      "sha256": "bf6342f666c22736b1023ad1566a0213f1461fc621326f4dc5102ec88b185d0d"
+    },
+    {
+      "path": "platform-gateway/cain_proof_carrying_fabric.py",
+      "sha256": "87a617c98346ddf08857221c143eaae329e9697c65b20e98528aa4a7e3cd94dd"
+    },
+    {
+      "path": "platform-gateway/cain_proof_center.py",
+      "sha256": "7eff5e956b3880b863ccf4339ee6bead5cb680687c2d11ecf674f84d975aef0a"
+    },
+    {
+      "path": "platform-gateway/cain_protocol_adapters_10.py",
+      "sha256": "3f85ce687ed31e1761297b60677453d4edac745fee75295693813444e358f805"
+    },
+    {
+      "path": "platform-gateway/cain_provenance_manifest.py",
+      "sha256": "f7f73d8d38bdb985e109f2e1dd8adda0fdde06d0e23a9b32daed77a907ae55ea"
+    },
+    {
+      "path": "platform-gateway/cain_public_proof_engine_12.py",
+      "sha256": "628526d44058ae6c06e817aae87f3e650d1558a82bede7f150b2687af543c3a0"
+    },
+    {
+      "path": "platform-gateway/cain_public_verifier.py",
+      "sha256": "e58d7235e1a6d1f58d9d98729b8f554a9e06466671f0944d85280ec09534ea0a"
+    },
+    {
+      "path": "platform-gateway/cain_quarantine_engine_22.py",
+      "sha256": "7a253ad3a6b77614f04cb07df45ae1cf762f6a5013fdc90bc629c3c352f22fb1"
+    },
+    {
+      "path": "platform-gateway/cain_quorumseal.py",
+      "sha256": "02c3287bcc6980f607a586573882365198696ac0c9506b22bc1d98c05106f145"
+    },
+    {
+      "path": "platform-gateway/cain_reality_delta_20.py",
+      "sha256": "7d5780a1c2d08b4f61fae366dcbfdf7372abc3f7bbaafab0936215707df26d25"
+    },
+    {
+      "path": "platform-gateway/cain_reality_graph_20.py",
+      "sha256": "50e8e75e22282696f4db11d3338613f66c945df9dcafe2acab1934ce452bc825"
+    },
+    {
+      "path": "platform-gateway/cain_reality_model_20.py",
+      "sha256": "593d7a11cab2ec2f6e1c907eebd068bc5ea1df13c6c25402b3ea2258d34f4eb1"
+    },
+    {
+      "path": "platform-gateway/cain_recovery_engine_22.py",
+      "sha256": "45f3d4926dc392a8e61573a6b2d3674148e829317f74e1d66d9b50047fc9e19f"
+    },
+    {
+      "path": "platform-gateway/cain_resilience.py",
+      "sha256": "3f437475d551db0d3895970d833038e70da28b3f580ca641130f9ce112ad2fe5"
+    },
+    {
+      "path": "platform-gateway/cain_resilience_api.py",
+      "sha256": "75e84fd710dfab849ca4521dc74c042bc2582e561ffc49c49debd2f98d51736f"
+    },
+    {
+      "path": "platform-gateway/cain_revocation_propagation_23.py",
+      "sha256": "75bda4411e46511f39932349a86f7949a2e190adc75ebf345952074cf65abaf7"
+    },
+    {
+      "path": "platform-gateway/cain_rfc3161.py",
+      "sha256": "933994ac49e8a610b77890eea3b0069721f9b9141033b9b661be1b1dee1bf4c1"
+    },
+    {
+      "path": "platform-gateway/cain_rollback_guard_22.py",
+      "sha256": "e8ce49efd2a7871b3ccf256692182a4a4121111f5bbcd79745ab20f32474e814"
+    },
+    {
+      "path": "platform-gateway/cain_rolling_upgrade.py",
+      "sha256": "17c66a103e8a6761662a232628dabd7ca999d7fdc35362306f4bfc3127afa5e4"
+    },
+    {
+      "path": "platform-gateway/cain_root_of_trust.py",
+      "sha256": "e5b12b61b68f4b137c1774c07db4373d706782156de2e9f4da9562cba3478c00"
+    },
+    {
+      "path": "platform-gateway/cain_runtime.py",
+      "sha256": "ae39a87183afc2c343bb1133447991a29328171ecc4f75f6905df4314a62a8e1"
+    },
+    {
+      "path": "platform-gateway/cain_runtime_schema.py",
+      "sha256": "3781ee7a4bd850d762839b3541b7482a051f398ec2c4064ec4738cec31e284ec"
+    },
+    {
+      "path": "platform-gateway/cain_runtime_sdk.py",
+      "sha256": "fa9c194659a304b0ec60046e868f7204ff41bbf8d411f5f92a1d2efb926af8a7"
+    },
+    {
+      "path": "platform-gateway/cain_runtime_trust.py",
+      "sha256": "b9dff7ed36fe15d0b2cdd9aad662f54c0575b2e6a3720632efcd5bbceb1caad3"
+    },
+    {
+      "path": "platform-gateway/cain_scenario_campaign_42.py",
+      "sha256": "42a29fe45651e93a9743af9924b38a301354f262854fa53f9d9722a4ef69a483"
+    },
+    {
+      "path": "platform-gateway/cain_schema.py",
+      "sha256": "933d6481281349b3229b0f07496998b2e60dc69282830e2fe61a77cf255741ac"
+    },
+    {
+      "path": "platform-gateway/cain_security_context.py",
+      "sha256": "94ae8e2b84a1f312f1907074284266a7baac7e832fb9e5da64d0e8e6940b92c6"
+    },
+    {
+      "path": "platform-gateway/cain_security_context_19.py",
+      "sha256": "b1b3439b981524628dd7faf6f13133eafaff36c0f660a621e306830284909d70"
+    },
+    {
+      "path": "platform-gateway/cain_security_core.py",
+      "sha256": "23bff1ce5fb0f925b178380ac0f90d640e9ceaca127a092b54b9883d97195f04"
+    },
+    {
+      "path": "platform-gateway/cain_security_kernel.py",
+      "sha256": "5f0adb886893fdb761ef174053e2178dcca99d094c5a724fb7db22fedced74b2"
+    },
+    {
+      "path": "platform-gateway/cain_security_properties_manifest_31.py",
+      "sha256": "86373bc17dcd4264a34320e7e021e7bab40aa614657c2864e21cb10308d3a699"
+    },
+    {
+      "path": "platform-gateway/cain_security_versioning.py",
+      "sha256": "a98baf2e662550de5cd5db5580323850b8969316a49f8d04f9ee3789bbf74ea4"
+    },
+    {
+      "path": "platform-gateway/cain_self_hardening_loop_42.py",
+      "sha256": "abe82087b2e85b6c940314dfe826ca5c421cdb517bb7bb57a38c5bb704376499"
+    },
+    {
+      "path": "platform-gateway/cain_self_improvement_governance_12.py",
+      "sha256": "8b2ba919fc62296e2256e7e8718405faf4cf258caa420d826757d61d0d11276b"
+    },
+    {
+      "path": "platform-gateway/cain_self_verification.py",
+      "sha256": "ad89ab2c8ce021c4598592683836b4ff6aa8626e4d418d9cd2b5b5212c01f29e"
+    },
+    {
+      "path": "platform-gateway/cain_sentinel.py",
+      "sha256": "7d7b97e97e9bdb2b4a7fa68f13feccb23fbe71cfe83db7046cf93b0965cac722"
+    },
+    {
+      "path": "platform-gateway/cain_sentinel_api.py",
+      "sha256": "88829a9d9fa5edc75a1fce1540631016a1797bc1c5b53c8fe519012dac1953ce"
+    },
+    {
+      "path": "platform-gateway/cain_shared_trust_42.py",
+      "sha256": "510f111db7ce81d86a4f2f5cc1709dee781d12bc55ebe4c5bf990d0266ccb89d"
+    },
+    {
+      "path": "platform-gateway/cain_siem_export.py",
+      "sha256": "5c11e02c99d2dd12a8ada43dc1346f330ec1ea8a41d0c1dd616a1bf1f694693a"
+    },
+    {
+      "path": "platform-gateway/cain_simulation.py",
+      "sha256": "951dd6fb0839a77081ceaa3a7fd7011f77b45e02411d71e9343a4b65e34a5739"
+    },
+    {
+      "path": "platform-gateway/cain_site_profiles.py",
+      "sha256": "58b0ad9cfc02ff7116a0dfb801a993a5214924f9aefab575c6b6575cae58c263"
+    },
+    {
+      "path": "platform-gateway/cain_skills.py",
+      "sha256": "22d18eb223f2af77cb17b8aa0d95e14a16883167208a4f5941d90fbd66c25715"
+    },
+    {
+      "path": "platform-gateway/cain_skills_api.py",
+      "sha256": "11c62ae3afc811ac41a2a52623c0f805cd5a535448d0654e11aee99940f02861"
+    },
+    {
+      "path": "platform-gateway/cain_sovereign_api.py",
+      "sha256": "75857f185194a75c56da1a9bf3c6cdaf9dc4bdae1fbc2969dab1221847c8a489"
+    },
+    {
+      "path": "platform-gateway/cain_sovereign_enforcement.py",
+      "sha256": "482b2d410d31883a44809e5095d89afd35bd9bf98ac4b438b77128cab106441d"
+    },
+    {
+      "path": "platform-gateway/cain_split_brain.py",
+      "sha256": "4573715ece7551463cb98b072700423c6a2f422c67cba0036758251e219bd1ee"
+    },
+    {
+      "path": "platform-gateway/cain_state_continuity_42.py",
+      "sha256": "0179b00e837e09c1480b4eecefd5ff5c29db93c7670390f65952f6737062e37a"
+    },
+    {
+      "path": "platform-gateway/cain_state_reconstruction.py",
+      "sha256": "d9659b7ea2ad605bc13d4a759ac7c9dac882b9608f0352ab41c5c61035e3e91c"
+    },
+    {
+      "path": "platform-gateway/cain_state_store_42.py",
+      "sha256": "53a085de26d88742ffd0488f7e2e0f489f426287df0268961099852af9d7381f"
+    },
+    {
+      "path": "platform-gateway/cain_substrate_self_quarantine.py",
+      "sha256": "e70eee57e549fcea45ff659e5a11dac1faa3b981f35db6fc598ced587f36bf12"
+    },
+    {
+      "path": "platform-gateway/cain_supply_chain.py",
+      "sha256": "7e6023216db5ff50502d7dc4a7b64b482ca4d667f166972adf59ce5829c1bdf4"
+    },
+    {
+      "path": "platform-gateway/cain_supply_chain_deployment_10.py",
+      "sha256": "ac99f0590391cfb95206633fd7cc4d82febba28689c89ec3621a74b45d75bc28"
+    },
+    {
+      "path": "platform-gateway/cain_supply_chain_provenance_42.py",
+      "sha256": "b18321867f3b35dcb7219ffb69baddc66556783719cd0be8fdbd7fd1e8f16eee"
+    },
+    {
+      "path": "platform-gateway/cain_system_gateway.py",
+      "sha256": "b4e4bc68f3c5d5ecd2733295eb4dac8c7141f6d42e372a7470eae6d3eadf2bf4"
+    },
+    {
+      "path": "platform-gateway/cain_temporal_trust_20.py",
+      "sha256": "7effea17fce0a3206e7c5797605dfff4acf03734e163e5f6d1858657a37b4628"
+    },
+    {
+      "path": "platform-gateway/cain_time_travel.py",
+      "sha256": "a28f69e6bba0cb9b7ea34c91b6f2b07155539fd07b949d2a5fdae4bf64ee1782"
+    },
+    {
+      "path": "platform-gateway/cain_trace.py",
+      "sha256": "e911fa0ed458cbab36174ebd6182fe4ad06f77456fcc4de8bd3b996522657802"
+    },
+    {
+      "path": "platform-gateway/cain_trace_api.py",
+      "sha256": "798e668d53032db33cbccf9f21fb07f681ca93ed464e09e388ee0d3c3d9fdd34"
+    },
+    {
+      "path": "platform-gateway/cain_trajectory_budget_10.py",
+      "sha256": "3211f068ecddc8d211b200993946b4aaecf3c23daacd235571065bb04a7a1299"
+    },
+    {
+      "path": "platform-gateway/cain_trajectory_engine.py",
+      "sha256": "bd63a8e491f5694ba3021a87ce14602960ed4f27980d4c8753552eefdbfc4795"
+    },
+    {
+      "path": "platform-gateway/cain_trajectory_model.py",
+      "sha256": "8e8996b92f4f1e0510d1f74223cb81c5a3c04696fa54ac8d3f0883d334daf14e"
+    },
+    {
+      "path": "platform-gateway/cain_transparency.py",
+      "sha256": "e9a932b62722f173dc45d33e39bccb8680bdd331a438c8d9993bd954429a2a82"
+    },
+    {
+      "path": "platform-gateway/cain_trifecta_monopoly.py",
+      "sha256": "4b4ed7a85c7125bf35fee01377f4089bd6e8d81a38407997e79c1a3cdc65f134"
+    },
+    {
+      "path": "platform-gateway/cain_trust_autonomy_engine_18.py",
+      "sha256": "235dfb08ab061905e055008af2d39c394410aa746d9e854875d2b4547a5f98f7"
+    },
+    {
+      "path": "platform-gateway/cain_trust_boundary_map.py",
+      "sha256": "3399e343375cde68ab2b6a4a9e0be47be22cec4f184772b1208c6b99d9b1d798"
+    },
+    {
+      "path": "platform-gateway/cain_trust_budget.py",
+      "sha256": "a08bf3cc66b1322e646dd0c244bca9f6f3f70225d64e29ab194fb579dff87a5e"
+    },
+    {
+      "path": "platform-gateway/cain_trust_budget_v2.py",
+      "sha256": "c09d84ad70053dc3feeed7575ea2aeac142627ae0fd549047789dfddb2b4d90d"
+    },
+    {
+      "path": "platform-gateway/cain_trust_composition.py",
+      "sha256": "e38bc07277ae22cf72df5087b2b04d730b39c18cf261e122eabdfdf9c4389648"
+    },
+    {
+      "path": "platform-gateway/cain_trust_dependency.py",
+      "sha256": "482bd492ffb7bfd9c940dd1b8a3a33381cc43b1b272a34302f91d1708f872931"
+    },
+    {
+      "path": "platform-gateway/cain_trust_drift.py",
+      "sha256": "143140d1b7ed2bfd9dbd3a1aa5c2b46fb0fc4a781db66f88d2320557b342fc2e"
+    },
+    {
+      "path": "platform-gateway/cain_trust_envelope.py",
+      "sha256": "3afd76af1d5f98aadbd5163611f1c772d254cf89d2a19929837d86dfa9c08cef"
+    },
+    {
+      "path": "platform-gateway/cain_trust_field_and_debt_12.py",
+      "sha256": "a2160dfbf97770797fd0d86e5026927e7013f047fe62f378d511389106517489"
+    },
+    {
+      "path": "platform-gateway/cain_trust_gate.py",
+      "sha256": "04ab771a7b3a1077655e37f6007ea32f6255ad76c6f3cbeb3d50bd7fcf9dea0b"
+    },
+    {
+      "path": "platform-gateway/cain_trust_graph.py",
+      "sha256": "6a552f07ee6329d2ace20318f0e05a2ad6028174ea233e190771a7827e45d25b"
+    },
+    {
+      "path": "platform-gateway/cain_trust_graph_19.py",
+      "sha256": "59cd526e71c00b8b1622f8bd7ca4e13de9762691c76d30da886a5949e2010920"
+    },
+    {
+      "path": "platform-gateway/cain_trust_immune_model_22.py",
+      "sha256": "70fad51939e008c4f8c450166f5d8f986dfb70867f4c616e7108e84b8d815835"
+    },
+    {
+      "path": "platform-gateway/cain_trust_kernel.py",
+      "sha256": "0b28d71f4e56d18c7cc405a15fdb3a89816ab964d32bb457e348e63f8790a2f8"
+    },
+    {
+      "path": "platform-gateway/cain_trust_kernel_api.py",
+      "sha256": "3d1a078a8e6446913cd7241aaa94b9dd14ddb384195c8a78a7682a2ec3111e22"
+    },
+    {
+      "path": "platform-gateway/cain_trust_negotiation_10.py",
+      "sha256": "c0dc72af69aa1c85d04c5714ab07402b8b754a70b70bedba7ebd9dc110eeca85"
+    },
+    {
+      "path": "platform-gateway/cain_trust_provenance.py",
+      "sha256": "c66137c9cd9e3ca8efad409008c3358390b3356c0de67849dd6c19649d596402"
+    },
+    {
+      "path": "platform-gateway/cain_trust_state_machine.py",
+      "sha256": "73af9710c5e71a304ed954956b7bc5beb83eee843415848db5d950d15a29a4ce"
+    },
+    {
+      "path": "platform-gateway/cain_trust_state_machine_42.py",
+      "sha256": "28e6e154c637d3bd14e1f7cc91cc289ecf7a2e073ea288e760bdb839aa40d66d"
+    },
+    {
+      "path": "platform-gateway/cain_trust_uncertainty.py",
+      "sha256": "5a3d911635161838698bae8d58954fd7b8dd071c161985a00b56e9b91b55291e"
+    },
+    {
+      "path": "platform-gateway/cain_trust_vector.py",
+      "sha256": "ac0589e3507b8c328ee7c872452f5f4e7bdcf591fecbbe00ff1d20ec9fad6dd8"
+    },
+    {
+      "path": "platform-gateway/cain_unified_runtime.py",
+      "sha256": "2a71099fe2b917ce428e5939a062f4bfed7fb0d8899619c189f1790399f2361e"
+    },
+    {
+      "path": "platform-gateway/cain_universal_proof_41.py",
+      "sha256": "2182840acd4b9e2e7a394461fce3da066a30add5a5152994893c025e1f515f39"
+    },
+    {
+      "path": "platform-gateway/cain_universal_wrapper.py",
+      "sha256": "90a1191bc7a842661c90626313d63b030f8d71b6c1b78675f8531a335fdea25d"
+    },
+    {
+      "path": "platform-gateway/cain_verifier_diversity_12.py",
+      "sha256": "b6e04e92a3d0351b257e2e299540bf049b7bcaf90e0ca0eb993142eb20c85593"
+    },
+    {
+      "path": "platform-gateway/cain_wasmtime.py",
+      "sha256": "1c9f3649f5aeb2d29879e59e75e9b5b987b94f8976df64b0a20797055fe4f84c"
+    },
+    {
+      "path": "platform-gateway/cain_witness_layer_42.py",
+      "sha256": "777c585317e96fd868125f0b36eb4e4051610d11c18a52320e235b98e84a5c63"
+    },
+    {
+      "path": "platform-gateway/cain_witness_verifier.py",
+      "sha256": "0ab7598457e65b6b566e8d645ae68169bd65a38ec9a6d2279c1ddbf330ab1230"
+    },
+    {
+      "path": "platform-gateway/cain_world_state_42.py",
+      "sha256": "e32c24498a7d1ca6c6489cb9a3fb8c601dd43db84392ed9bc21e98d7f521c07f"
+    },
+    {
+      "path": "platform-gateway/cain_world_state_fabric_epoch6.py",
+      "sha256": "07abe9ed7c8a917107f0fa390780dda6e6afe783a9bd60a4b30eb04127d600ec"
+    },
+    {
+      "path": "platform-gateway/cain_worm.py",
+      "sha256": "f9cf4c9d91ad10cebe92f3cf3a6d7e9585318aa5e522c0d7a731bb0f475e855f"
+    },
+    {
+      "path": "platform-gateway/canonical.py",
+      "sha256": "694c710086a6f5823e727084a1d25dcb6fcd76e53804e350b56723b19ed9d43d"
+    },
+    {
+      "path": "platform-gateway/chain_utils.py",
+      "sha256": "f628e3d7652ffb6f396884aa5668a4f33f5ac6da2b22828244efeaae01a952aa"
+    },
+    {
+      "path": "platform-gateway/changelog_generator.py",
+      "sha256": "f38b181ab9c8663ac708162492c3c8eb719dad6ec0c480863fd00c15481a4a9a"
+    },
+    {
+      "path": "platform-gateway/clean_room_verifier.py",
+      "sha256": "064849441a715269a18ecc6ef03b7d4761379fd9235e3f5bfb9ed689594d986f"
+    },
+    {
+      "path": "platform-gateway/cluster_api.py",
+      "sha256": "04b67cc060c4a95fc14f456c68bcdf8bf400e0faea230b71a8fb014f89c18e89"
+    },
+    {
+      "path": "platform-gateway/company.py",
+      "sha256": "ef995b2cd887f34e2591aa50f926d92455d9b23a0c1a94f22d8a80ffc9fff7ae"
+    },
+    {
+      "path": "platform-gateway/containment.py",
+      "sha256": "0fc818c7ce8b67e15352c9547bfe209f20c0d45673683ef6f7e6d26d72903047"
+    },
+    {
+      "path": "platform-gateway/counters.py",
+      "sha256": "ccc08a4f277a9faffaa79dd0b706154669ed4896a79d07101a78e4f27f98498a"
+    },
+    {
+      "path": "platform-gateway/demo_requests.py",
+      "sha256": "b2f2d18070fc72018e893af2b00468e196886469b4a9916cb5772fa7492d0192"
+    },
+    {
+      "path": "platform-gateway/devx.py",
+      "sha256": "692e4b003fe877001c77dbd2163caf9133469e863fe686a5742aa7f76552d972"
+    },
+    {
+      "path": "platform-gateway/events.py",
+      "sha256": "be5947a84438474e889b1427ffbfcc9314933df2a53d8b478d0f0f73dc82bdbb"
+    },
+    {
+      "path": "platform-gateway/evidence_store.py",
+      "sha256": "c00d559b296199ed8d2ee1266800be5645055eeb1ec25915afcd72d76777dbe2"
+    },
+    {
+      "path": "platform-gateway/fabric.py",
+      "sha256": "5fa0992c1f647c481972ad5266024c84dd885cbf759ca76214905201193e500c"
+    },
+    {
+      "path": "platform-gateway/fabric_control_plane.py",
+      "sha256": "8c000660ba2ed2b93bd7ab36aac678b7c46c885f28d8e342106153237034ccf5"
+    },
+    {
+      "path": "platform-gateway/frontend/cain/conformance/conformance.py",
+      "sha256": "7efe56237b74141f5b9a78a8bae8cdd95c89c87e971504b0e5637e87e48fe449"
+    },
+    {
+      "path": "platform-gateway/frontend/cain/evidence/export/export_evidence.py",
+      "sha256": "b5b36230b8f96f66743da51c4c2dc9a24957199f284682f576a9b6b3f5e77506"
+    },
+    {
+      "path": "platform-gateway/frontend/cain/proof/enforcement_proof.py",
+      "sha256": "1dd02a642493faf164b700601d7f123eda44e5eecb79e60290f3403bacab75c7"
+    },
+    {
+      "path": "platform-gateway/frontend/cain/proof-reproducible/side_effect_counter.py",
+      "sha256": "fe3444f203c3c04d66f7aeb6a7325554b6c3c9b2762d01bb2211dc8e33c7e8a5"
+    },
+    {
+      "path": "platform-gateway/frontend/cain/sdk/python/cain_client/__init__.py",
+      "sha256": "221be0c95b3f1a1188a8b81693c5c96c4489bfff6e8619bdbecc90237c7eebce"
+    },
+    {
+      "path": "platform-gateway/frontend/cain/sdk/python/setup.py",
+      "sha256": "28fa1405cec37aa8f8399dd507d0a039c2329bebb1ce3abb5943714ef49e2481"
+    },
+    {
+      "path": "platform-gateway/frontend/cain/security/invariant-suite.py",
+      "sha256": "32c617560722c289520bb3b8b72190ab3a3202d18050efb42267cb071c8da864"
+    },
+    {
+      "path": "platform-gateway/frontend/cain/verification/independent-verifier/verify.py",
+      "sha256": "423bdc07e45057b0ced9007f4a6bfddebb726d2c6115d38f0558d6d7c4783a23"
+    },
+    {
+      "path": "platform-gateway/frontend/cain/verifier/export_evidence.py",
+      "sha256": "1d71bbf3eab8150b6b503f668bd74a33cc2199ed96b6ff0aa738273c91806268"
+    },
+    {
+      "path": "platform-gateway/frontend/cain/verifier/verify_evidence.py",
+      "sha256": "b79800809c67e9363c44e9407f45b2d3945a1fe82f04c212eda3adbc77334ba4"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/bft-multiprocess-2026-09-21/verify_bft_evidence.py",
+      "sha256": "cc447dfe5e73becdf7e6ee1c52c3e022c08a506cd663508a3e63430f7fecc15d"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain35-byzantine/cain_35_independent_verifier.py",
+      "sha256": "94da7fc35b7dd1a5667f1e8bf59e8ad455a2ffeaf21dc4759d66b477520b2d37"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain37-evidence-fabric/cain_37_independent_verifier.py",
+      "sha256": "0b3e74e6227ca1de8046beccb879362ff06817cfd1fb0e74b16dc3af8c8c9512"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain38-economic-fabric/cain_37_independent_verifier.py",
+      "sha256": "0b3e74e6227ca1de8046beccb879362ff06817cfd1fb0e74b16dc3af8c8c9512"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain39-agent-internet-fabric/cain_37_independent_verifier.py",
+      "sha256": "0b3e74e6227ca1de8046beccb879362ff06817cfd1fb0e74b16dc3af8c8c9512"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain40-agent-organization-fabric/cain_37_independent_verifier.py",
+      "sha256": "0b3e74e6227ca1de8046beccb879362ff06817cfd1fb0e74b16dc3af8c8c9512"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain41-universal-proof-network/cain_37_independent_verifier.py",
+      "sha256": "0b3e74e6227ca1de8046beccb879362ff06817cfd1fb0e74b16dc3af8c8c9512"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain41-universal-proof-network/cain_41_independent_verifier.py",
+      "sha256": "4de97c053cebc60918561afa460a48fe75b0f665f3c8444b7c3f11836bff88e7"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain42-agent-proof-package-2026-09-24/verifiers/cain_proof_verify.py",
+      "sha256": "ef27973261eb2fd0e4d262db4dfd2ccdbf39c00df4d89a37ffda897205bde362"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain42-agent-proof-package-2026-09-24/verifiers/verify_dag_bundle.py",
+      "sha256": "f544555b9275d412bdd2b459cf780d351058b3755792f44dfb7f8377a5d58fd5"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain42-agent-proof-package-2026-09-24/verifiers/verify_pbft_qc_bundle.py",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain42-convergence-fabric/cain_37_independent_verifier.py",
+      "sha256": "0b3e74e6227ca1de8046beccb879362ff06817cfd1fb0e74b16dc3af8c8c9512"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain42-convergence-fabric/cain_42_provenance_verifier.py",
+      "sha256": "dc14039a748e1ad75ed9d29a011a8cea01a2b6dab92720f247e420761f80f340"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain42-orchestration-fabric/cain_37_independent_verifier.py",
+      "sha256": "0b3e74e6227ca1de8046beccb879362ff06817cfd1fb0e74b16dc3af8c8c9512"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain42-proof-package-2026-09-24/verifiers/cain_proof_verify.py",
+      "sha256": "d71c8118a182c09cee70fcdfb86f2c8dac3b006eb60d7a2a69b217fa2da20e06"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain42-proof-package-2026-09-24/verifiers/verify_dag_bundle.py",
+      "sha256": "f544555b9275d412bdd2b459cf780d351058b3755792f44dfb7f8377a5d58fd5"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cain42-proof-package-2026-09-24/verifiers/verify_pbft_qc_bundle.py",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cluster-fault-test-2026-09-21-run2/audit_legacy_cluster_claim.py",
+      "sha256": "10cb9b3f55025e71b656bed01ae2e2a68b50ab856ae33bec3adcd71053d9b27b"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/cluster-fault-test-2026-09-21-run2/verify_cluster_evidence.py",
+      "sha256": "5c4aa86828bdedb47255421c80cb4860bfc53cbfc3a14ec2ae402df31fc64884"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/mcpgate-live-2026-09-27/verifiers/cain_proof_verify.py",
+      "sha256": "ef27973261eb2fd0e4d262db4dfd2ccdbf39c00df4d89a37ffda897205bde362"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/mcpgate-live-2026-09-27/verifiers/verify_dag_bundle.py",
+      "sha256": "f544555b9275d412bdd2b459cf780d351058b3755792f44dfb7f8377a5d58fd5"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/mcpgate-live-2026-09-27/verifiers/verify_pbft_qc_bundle.py",
+      "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/v2/frontier-trust/scripts/verify_frontier_trust_bundle.py",
+      "sha256": "6c056795facffac12fa23cf4f499a45d2a43d7305a0bf078104d2b55cddeab98"
+    },
+    {
+      "path": "platform-gateway/frontend/proof/bundle/v2/verify_frontier_trust_bundle.py",
+      "sha256": "6c056795facffac12fa23cf4f499a45d2a43d7305a0bf078104d2b55cddeab98"
+    },
+    {
+      "path": "platform-gateway/generate_audit_index.py",
+      "sha256": "0032ea67d2619cc549b6ea8faa79671f3f872590f820e1f8fce1df7e2c0f4759"
+    },
+    {
+      "path": "platform-gateway/generate_regulatory_data_room.py",
+      "sha256": "cac690cccdd96fd76e2a98fe939ab684d2e2c25453f3f1d772d3d4e4b6ffb74f"
+    },
+    {
+      "path": "platform-gateway/governance_runtime.py",
+      "sha256": "370adb7fbe083a8ded6c361727fc118e0f05beb246399e5050d5a8abb9f7cd4b"
+    },
+    {
+      "path": "platform-gateway/governance_snapshot.py",
+      "sha256": "ff0bc0c029079598f2ad296c2e13aeb52e9f55ceee5516fd7eca40fca3b287f7"
+    },
+    {
+      "path": "platform-gateway/identity_api.py",
+      "sha256": "6c8cfe3071aaf1a4888616ac4bb20aea011589c2fa2a125df1b782e1df5a4a5e"
+    },
+    {
+      "path": "platform-gateway/identity_engine.py",
+      "sha256": "bc568f145dfc486d9082d5feee8a4e5724a22fa5069c8ca7e229bd6d96d2faa7"
+    },
+    {
+      "path": "platform-gateway/identity_integration.py",
+      "sha256": "9e62a78d2e43594a82bc86371bde59356b23c60ca61ccc0ab16e0c2bb94540ee"
+    },
+    {
+      "path": "platform-gateway/main.py",
+      "sha256": "0122840acf7da5f9de2c77814292e6b56d721d2147a4a0c2be332461301e6420"
+    },
+    {
+      "path": "platform-gateway/mcp_enforcement_api.py",
+      "sha256": "2ee715ea6520442c9c0ff72241d0151df6156fd4ca93b3536042a1323216716e"
+    },
+    {
+      "path": "platform-gateway/mcp_runtime.py",
+      "sha256": "a737b122c7b1996391e681acb9bde5b95eda07fe99f0a2477f11bcae9d906fd7"
+    },
+    {
+      "path": "platform-gateway/onboarding.py",
+      "sha256": "bd0854fde02cfd0879b5105a851a683cb14d11c70c98da4d640700a6fd18f0c4"
+    },
+    {
+      "path": "platform-gateway/pages.py",
+      "sha256": "fbd4904b31b5ffbf691c26cd6faeac483b533127c5c073208ba3228c5195613d"
+    },
+    {
+      "path": "platform-gateway/plan_integrity.py",
+      "sha256": "173db8d200abf430aa89441a6cb7da26dd7656dee985b957516bb51b7cfc33d3"
+    },
+    {
+      "path": "platform-gateway/plan_integrity_api.py",
+      "sha256": "61cf2706ecf05c61702acc7b5bc50e0e71590ddf68533682bcd9284ae039c072"
+    },
+    {
+      "path": "platform-gateway/policy_ops.py",
+      "sha256": "5960503dc91e93b28c054945b820fb499560f81fff71a3ee60988ca2be98c17d"
+    },
+    {
+      "path": "platform-gateway/portal.py",
+      "sha256": "86bb1c9ab46654b84c0d925861e5aee7b5b12b50f5ea495b9faa1e439759c9a4"
+    },
+    {
+      "path": "platform-gateway/pricing.py",
+      "sha256": "98885b7f982bdc55e2505af6039d478cf9ac0a57a27981fcb70a9cedbb386832"
+    },
+    {
+      "path": "platform-gateway/pricing_page.py",
+      "sha256": "1e8a1c3fc4cb3830158eea591fb40ad0d8ba7d2c57604fd30e0e3bb99fa8694b"
+    },
+    {
+      "path": "platform-gateway/production_impact_test.py",
+      "sha256": "7753fede7a8d893045890b00e251cc7394e361bcfe9f17ded90243f0218b0330"
+    },
+    {
+      "path": "platform-gateway/production_resilience_test.py",
+      "sha256": "e174ffd7d54c8dc010bd160ff8d4af4467365b13235050263e4012973d4d9746"
+    },
+    {
+      "path": "platform-gateway/production_sentinel_test.py",
+      "sha256": "7b7a635d025cfa2c3afc146c20737c74a9fc41f0b0b49e43f040f3bc96485414"
+    },
+    {
+      "path": "platform-gateway/proof.py",
+      "sha256": "51e9833d1703696b7f80d18bc9ab54545b26b93c31f89319d6b1bd5c9221ca91"
+    },
+    {
+      "path": "platform-gateway/proof_api.py",
+      "sha256": "68cbeda1e2ee24976d9393c3c553e83d1aa052cfe87e8f34160236f80eb568a4"
+    },
+    {
+      "path": "platform-gateway/ratelimit.py",
+      "sha256": "e8830719f85309bab648defaa5683da4d287e27e037e8409e573fb8abd16bc82"
+    },
+    {
+      "path": "platform-gateway/registry.py",
+      "sha256": "3243be50c0a60ddeca8b6d8c1cd6a3436ffbff76db267cb5c4f61675b4f62596"
+    },
+    {
+      "path": "platform-gateway/resilience_controller.py",
+      "sha256": "3a81286fe09b9e6b1451621787bcbc1d5d85fa4c63e94bc89cfbb826a2c6bf0c"
+    },
+    {
+      "path": "platform-gateway/routers/authority.py",
+      "sha256": "6184e8a7247e4b1eb7c5fba1decca44939365dae21b762614bafe3b628358792"
+    },
+    {
+      "path": "platform-gateway/routers/billing.py",
+      "sha256": "4d7e9a75885a3b72d202a5fbe9103530b3e8df6991f4eef1d3e2fea0fc24c3d7"
+    },
+    {
+      "path": "platform-gateway/routers/break_glass.py",
+      "sha256": "becec8e35993faf99bd8f88779ad2b9c392c07fd6d8bc1a1ddf88d3b35ed9c6d"
+    },
+    {
+      "path": "platform-gateway/routers/enterprise.py",
+      "sha256": "96feb4727ef6a685bdee45ca30f22554f38186a8a39dffb712ea3eaebbfcf015"
+    },
+    {
+      "path": "platform-gateway/routers/epoch6_evidence.py",
+      "sha256": "10a477378f52766bebbcd751bc71422b75688e72c849a362f8dd916f07f0e396"
+    },
+    {
+      "path": "platform-gateway/routers/l5_governance.py",
+      "sha256": "efe50b975b7e41f3e5958409bc55d9b65b1d647e781c83360cba8534fdc1e821"
+    },
+    {
+      "path": "platform-gateway/routers/live_cluster.py",
+      "sha256": "656d65b45e22539b020d1a23d2c9808fdc438c3db6ba6c272275566f68d6ece5"
+    },
+    {
+      "path": "platform-gateway/routers/public_proof.py",
+      "sha256": "0b22df550b3f9618c4e8b4120bc6950c96d4f1984c7d56473d7ad0449542b6a0"
+    },
+    {
+      "path": "platform-gateway/routers/subdomains.py",
+      "sha256": "8ea4dd4d02f3f07b8ad55bf31d25c3c68807379032d9be24dd052feac7c9eafa"
+    },
+    {
+      "path": "platform-gateway/routers/system_governor.py",
+      "sha256": "295406141c3d826c995187d102f3c98c1c6d3516ded54bb7cc5a420a8e77a371"
+    },
+    {
+      "path": "platform-gateway/routers/well_known.py",
+      "sha256": "ef814790685a46a91a2919eed6260c41a09b2fd3c1dd96cf7b655877948ff2e6"
+    },
+    {
+      "path": "platform-gateway/runtime_engine.py",
+      "sha256": "4c25295f052c0b4355f824762e85c46d34d426cf803e91fc714ccac4bced1e3c"
+    },
+    {
+      "path": "platform-gateway/runtime_policies.py",
+      "sha256": "08af023279801f7e0ab5d77ea61a8a0cd1b15af03131c409d7dc58a16c925498"
+    },
+    {
+      "path": "platform-gateway/security_context.py",
+      "sha256": "787ac696720cfa0737db6b4ac9e943323682878a6989728b41554d75e954e9ca"
+    },
+    {
+      "path": "platform-gateway/security_context_api.py",
+      "sha256": "a9231919d7a110359e1986bdf9f02baf3c98463778e7fc8e8b90f6f131f49e05"
+    },
+    {
+      "path": "platform-gateway/security_engine.py",
+      "sha256": "acfc8fae792a642f55e34a32f4668e366a72d54fbb8e9dad3469aee60b43a41a"
+    },
+    {
+      "path": "platform-gateway/security_integration.py",
+      "sha256": "baa071805e277ad5e999c13ec875e3b258201fd943e2bf919ac39747c380e49d"
+    },
+    {
+      "path": "platform-gateway/seed_48h_changelog.py",
+      "sha256": "796e8d42531d527810f37eabffbfc97081a920bb7e526d9796ea15f039615c06"
+    },
+    {
+      "path": "platform-gateway/team.py",
+      "sha256": "e52f1b277e4bedc694a46375238b95a34bcf2c45bc64932f7bb96fe608652244"
+    },
+    {
+      "path": "platform-gateway/test_acceptance_final.py",
+      "sha256": "b460b3a58b32a0d48a5101865e66938ec17477b79489e95828b4bf1a9ff0dc2f"
+    },
+    {
+      "path": "platform-gateway/test_agent_runtime.py",
+      "sha256": "16a51b3f79fa0876e000fdfcd6b7e016493fb8c0fd4541f0e75371444f2dd9c1"
+    },
+    {
+      "path": "platform-gateway/test_attack_suite.py",
+      "sha256": "25e8bb9cedb8025a5824eebbcef4c7d794243cf8d47f0fe08fe5a1594a70d52a"
+    },
+    {
+      "path": "platform-gateway/test_cain_eval.py",
+      "sha256": "cc8c5e38e48e8aaa1717262b0dfe4e4791826dd620c7e1081fb2ae581d41e256"
+    },
+    {
+      "path": "platform-gateway/test_cain_impact.py",
+      "sha256": "9d06664d87fdb03c0d17100fd33cc766d4b1fc0e5106d344d17312fdf6d99333"
+    },
+    {
+      "path": "platform-gateway/test_cain_private_production.py",
+      "sha256": "e89a3907974891f9ab3453ac0211f866b3afc962f2f96a680aecfa44f32295c0"
+    },
+    {
+      "path": "platform-gateway/test_cain_private_security.py",
+      "sha256": "d603f9492f22876956c0ffec9753d8bb45ee0495f295a66e46acd907e27af4db"
+    },
+    {
+      "path": "platform-gateway/test_capability_security.py",
+      "sha256": "29873ffdbc7d70ef2071f6e30c5b3e393585b41d9efe204cc634a4485ca91850"
+    },
+    {
+      "path": "platform-gateway/test_counterfactual_security.py",
+      "sha256": "137aa4b6c3a68281f3672483d0d8d8e8b66d12a17cae20f5d29279b28379c1b9"
+    },
+    {
+      "path": "platform-gateway/test_security_attacks.py",
+      "sha256": "a4f748505a4a8484212905b6f223d885dbe65e4dc9dd37203db6db59a7cb2b57"
+    },
+    {
+      "path": "platform-gateway/test_security_regression.py",
+      "sha256": "c0445944277921d9f448bebcb6f467998accc3423dd2ad2a5236b1367441ab9d"
+    },
+    {
+      "path": "platform-gateway/test_trace_conformance.py",
+      "sha256": "d86d1abc2450bafb231143bbf54c10ff562c19ccc198c0852761f3b319877416"
+    },
+    {
+      "path": "platform-gateway/test_trajectory_conformance.py",
+      "sha256": "94373c3109b8ec86e994f1a3b0f20ae525a67fe468d4df8d7345d95bbf39c53c"
+    },
+    {
+      "path": "platform-gateway/test_validated_trust_runtime.py",
+      "sha256": "a6e042cf08ab71157ded850146b499e2994bfa5d3cc18bd3805649a7efec7515"
+    },
+    {
+      "path": "platform-gateway/tests/agi_test_helpers.py",
+      "sha256": "0109f63f17e83363ae96adb2349e4486c269b79bc6ba6200a7207101cf21bcde"
+    },
+    {
+      "path": "platform-gateway/tests/benchmark_observability.py",
+      "sha256": "f4fb85a97693f7bc66a0f36880421fc1e3b75adb651f4878253879047fec4cff"
+    },
+    {
+      "path": "platform-gateway/tests/harness/metric_engine.py",
+      "sha256": "04d5b3a1cd0b7e8d54ac53c9ec9286e898cbc45793f90cf0764c443920c4bf53"
+    },
+    {
+      "path": "platform-gateway/tests/harness/perturbation_engine.py",
+      "sha256": "76e11c1f5dcc23926fb407c1b4373acae47820c5fc0dade41f174439cc4decd3"
+    },
+    {
+      "path": "platform-gateway/tests/harness/robust_harness.py",
+      "sha256": "b29fbd41f9903513faea1ced1a84fc674d76e2ceba33067e019b3b43638fe240"
+    },
+    {
+      "path": "platform-gateway/tests/test_a2a_governance_19.py",
+      "sha256": "4354db5c49359b7149c6299df0f023ef59ce5a99596f70a1f1b3394b693e48d1"
+    },
+    {
+      "path": "platform-gateway/tests/test_adversarial_attacks.py",
+      "sha256": "20c8a8cf1fc8a5f588714186d8978be1092423338e3020c3c9f54d030b6d9b35"
+    },
+    {
+      "path": "platform-gateway/tests/test_adversarial_attacks_extended.py",
+      "sha256": "63cc8e3f23b970ccc45d777901b7aadaa1279c3b60ee7ccaf5cefef8b26cda0a"
+    },
+    {
+      "path": "platform-gateway/tests/test_adversarial_engine_context_and_tenant_trust.py",
+      "sha256": "1b014704da6805f74dc1fd212af5c06ae8f0c9c37a47d05fb0ca8f8c2b441df1"
+    },
+    {
+      "path": "platform-gateway/tests/test_adversarial_engine_delegation_and_staleness.py",
+      "sha256": "72645b2bf325e41047619b7b865053658e92b329a7ddfb5f4f7340e8cce6f0d0"
+    },
+    {
+      "path": "platform-gateway/tests/test_adversarial_engine_evidence_handlers.py",
+      "sha256": "5d0579ea95e95cbc43242d97f1df3d32f95d157f79dc9ef935e9ca4c320b4b3f"
+    },
+    {
+      "path": "platform-gateway/tests/test_adversarial_engine_execution_boundary.py",
+      "sha256": "e84aab1a819c3f5934bd29ab4ad8562b8ff85911cfa829492be40c03f6b266a7"
+    },
+    {
+      "path": "platform-gateway/tests/test_adversarial_engine_honesty_guard.py",
+      "sha256": "4956c5f42a46115f59b65234def6301d92b03f7ea04e3abd52665d78da7d5dbb"
+    },
+    {
+      "path": "platform-gateway/tests/test_adversarial_engine_identity_handlers.py",
+      "sha256": "c1c393087d27cf2989381b2a24e5da364dc17d0b7e5cc57e96658bc1e5a79241"
+    },
+    {
+      "path": "platform-gateway/tests/test_adversarial_policy_binding.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "platform-gateway/tests/test_adversarial_worker_status_honesty.py",
+      "sha256": "dcaf11567a2670fef1dd7469a77da7ad84ca6f16a6fc2a2584db1ce2dcd98376"
+    },
+    {
+      "path": "platform-gateway/tests/test_agent_identity_attestation.py",
+      "sha256": "e3c2313e3f056627dd9e2188100c62bd60599a4d15de1ec4ec2daf653152b09a"
+    },
+    {
+      "path": "platform-gateway/tests/test_agentops.py",
+      "sha256": "f9b05eec20b23ab7a29bd9bf0fd7b61c50bdf6bc34f80677ba97ac3109e82355"
+    },
+    {
+      "path": "platform-gateway/tests/test_agi_adversarial.py",
+      "sha256": "0b0dfd88787a207c5b39f65c0582c1362762a3a15f8409dac344247075635eaa"
+    },
+    {
+      "path": "platform-gateway/tests/test_agi_agent_structural.py",
+      "sha256": "78e02c2f63ab378d3b6bac5f4d2d1148f4e9bf6211ff1fd9a1eb519e769fecbd"
+    },
+    {
+      "path": "platform-gateway/tests/test_agi_boundary_api.py",
+      "sha256": "6ca9bc7beecc0df51eb5702e2eaee3c0d0249a4e44da079e63719b26779a36c3"
+    },
+    {
+      "path": "platform-gateway/tests/test_agi_counterfactual_and_human_override.py",
+      "sha256": "2a0fd89938aa81e87a380bf554df621f21daa67bb90cbeb27f4a6d421610d3e6"
+    },
+    {
+      "path": "platform-gateway/tests/test_agi_critical_demonstration.py",
+      "sha256": "350f9b768e430799d8fa2f5fafb12af907bb793b30463a26a43613b17b6a2eef"
+    },
+    {
+      "path": "platform-gateway/tests/test_agi_multiagent.py",
+      "sha256": "fd4de061c3a70eca92b47cae8cb49f6686ad833f054019a54d7d38f131cd40fc"
+    },
+    {
+      "path": "platform-gateway/tests/test_agi_trust_dynamics.py",
+      "sha256": "f2b3725ef87427aca0ad7826fd8385347bf71dcb319733d984e580b3051ed2b1"
+    },
+    {
+      "path": "platform-gateway/tests/test_autonomy_adversarial_18.py",
+      "sha256": "561147fb96050c126e3542f9c2029281710c5c7132318e79b9cb2328de24e7a6"
+    },
+    {
+      "path": "platform-gateway/tests/test_autonomy_blast_radius_enforcement_18.py",
+      "sha256": "f581d02ce3ecfd1cfb8d134e920ef3bde9870a14b56252a7b7a710a3e0b34e40"
+    },
+    {
+      "path": "platform-gateway/tests/test_autonomy_engine_18.py",
+      "sha256": "e83b6b1326e73df0bdc12cc74e2f68e0aae3db4b1eab4fadd3653f60af60e8ab"
+    },
+    {
+      "path": "platform-gateway/tests/test_autonomy_fault_injection_18.py",
+      "sha256": "2890fb0aafa1d3bb71358923820e02a2fb1ad0af37220fcd9c6ca878cd0b1bbd"
+    },
+    {
+      "path": "platform-gateway/tests/test_autonomy_mutation_18.py",
+      "sha256": "556da7e77f5ab6f110dc0cce6446d3340c04f02ed7050e986cc111e4c42419b8"
+    },
+    {
+      "path": "platform-gateway/tests/test_autonomy_record_hash_forensics_18.py",
+      "sha256": "8bf3f804786fcce7ca6bb41b89545af68286f49f51a08ff9e5e7a80fcb6793cc"
+    },
+    {
+      "path": "platform-gateway/tests/test_autonomy_redteam_18.py",
+      "sha256": "440285d1955858ec60878161c728f606c06160d1487b5da6f49eecb847effc07"
+    },
+    {
+      "path": "platform-gateway/tests/test_behavior_breaker.py",
+      "sha256": "bcf1108769b85ebb36adcbb9b4e645ae3670195ea379a8b22b465f71b44edd43"
+    },
+    {
+      "path": "platform-gateway/tests/test_blast_radius_sovereignty_19.py",
+      "sha256": "c3d00f5b16328c0a342bf6596fd100a3d02d366c7f63d32f5016a96fc85fa203"
+    },
+    {
+      "path": "platform-gateway/tests/test_budget_conformance.py",
+      "sha256": "9991a242e6b37b37d0c4c3a09d9b8f6d720ee2d96a8363b1b802340f07f0c103"
+    },
+    {
+      "path": "platform-gateway/tests/test_bundle_licence_payment.py",
+      "sha256": "08492fef2c395141de18c1a066efa702629cdaa969b43701517cff1edb94c72c"
+    },
+    {
+      "path": "platform-gateway/tests/test_cain19_mutation_and_fault_21.py",
+      "sha256": "d2025e74348b80f11b67c3bc24ff9de9ce1a63162f6afebf6be1757e54266888"
+    },
+    {
+      "path": "platform-gateway/tests/test_cain24_autonomy_trust_fabric.py",
+      "sha256": "1a45b6b9b6ae5fe2319b568a9a8e0f01b3bf32b6436f61cafb376105672f800d"
+    },
+    {
+      "path": "platform-gateway/tests/test_cain25_trust_kernel_fixes.py",
+      "sha256": "de0578330094ade080e544aabe9a121eaa6c292ea3a633d04731e3e33871dd00"
+    },
+    {
+      "path": "platform-gateway/tests/test_cain26_dual_custody_fix.py",
+      "sha256": "89f63fa029d48a9a460a703f7129ed9cee9331d601fba98b72a8096213060e59"
+    },
+    {
+      "path": "platform-gateway/tests/test_cain27_root_key_bootstrap_and_recover_fix.py",
+      "sha256": "423d3f6ee4e039cb9e9224b37c4b46399b6bf2085fab69b1dd5b17ea055fbfbb"
+    },
+    {
+      "path": "platform-gateway/tests/test_cain28_evidence_bundle_and_verifier.py",
+      "sha256": "9ff0ca3c91feac656e8ccc8d2e883707357156dd89fd31edd8bda3294742523b"
+    },
+    {
+      "path": "platform-gateway/tests/test_cain_benchmark_suite_42.py",
+      "sha256": "cae94cd4847a1fe386da4344e85488e0edb29a314f087fe383c3a3dff7a02632"
+    },
+    {
+      "path": "platform-gateway/tests/test_cain_dp_ingestion.py",
+      "sha256": "5e96f7022d9f68a7e02886808ed36995ac89a8c586b45a37f71a6d29b231816b"
+    },
+    {
+      "path": "platform-gateway/tests/test_cain_eval_trust.py",
+      "sha256": "760f6327e36859cab706721b57f773de15deeae055e6f7828b53a43382351417"
+    },
+    {
+      "path": "platform-gateway/tests/test_capability_sovereignty_19.py",
+      "sha256": "2dab7297e95089b69f80c1b5dc866eb16b9bc6e8c4f02501a383b10bb721c3d8"
+    },
+    {
+      "path": "platform-gateway/tests/test_claim_poisoning_defense_19.py",
+      "sha256": "350446f864283536784f2fa8887bea54fb2647179aa071644cce9cd3c0d442ce"
+    },
+    {
+      "path": "platform-gateway/tests/test_clean_room_verifier.py",
+      "sha256": "811b1ad5c1a44e8b3a4b70f620fb8691d5aa28654510e4442b6403bf5248391b"
+    },
+    {
+      "path": "platform-gateway/tests/test_cluster_node_registration_auth.py",
+      "sha256": "0fa18b1cf6627a27ed0f126b1e89336147f17756178b807ee09670f75c2f7c5f"
+    },
+    {
+      "path": "platform-gateway/tests/test_cluster_write_gate.py",
+      "sha256": "5e17b8481a4a4054424a8e5f1bc44c756d47978e29595eb47ec1f038e44dd002"
+    },
+    {
+      "path": "platform-gateway/tests/test_compliance_conformance.py",
+      "sha256": "6b4b363c2ac35030163354c7f6f9563b4209da1dbbedd0cf19049b35c56e4424"
+    },
+    {
+      "path": "platform-gateway/tests/test_conflict_governance_19.py",
+      "sha256": "6a2c679e55df05f81e9ec71cfb04482b55b6a6d2529db99cb42d2231129231c6"
+    },
+    {
+      "path": "platform-gateway/tests/test_conformance.py",
+      "sha256": "663b595a1d472d3b701000154b955464c346f29b91c7fcc09029bc552dcc6015"
+    },
+    {
+      "path": "platform-gateway/tests/test_continuous_authorization.py",
+      "sha256": "422e0099c26dd7f87ac9171e0f8ff234e31f968ed65ab8100b18efe9be3251bf"
+    },
+    {
+      "path": "platform-gateway/tests/test_coverage.py",
+      "sha256": "130a597da38ac70a7db1efa2fdc632b338c5d308e4bf23df8ba75dfc24d3e451"
+    },
+    {
+      "path": "platform-gateway/tests/test_csp.py",
+      "sha256": "7d063bcb76c87e7b4dcc7bf240ab8d64cbcc37d03f5f6292917e83d223174bc3"
+    },
+    {
+      "path": "platform-gateway/tests/test_delegation_chain_revocation_23.py",
+      "sha256": "7fbddad0c321f221e9074541e723c1e873b435943a8afc63007caaa056c727e9"
+    },
+    {
+      "path": "platform-gateway/tests/test_delegation_sovereignty_19.py",
+      "sha256": "d9f0ca0fac3ba5f0f9bfdc365f627251f3f75972cf7e4a99270b2a6f9f991a89"
+    },
+    {
+      "path": "platform-gateway/tests/test_deployability.py",
+      "sha256": "73693532055437aa1c0e4680b67ff7d42efe8a8b476b7353d22b5ac5d51961f3"
+    },
+    {
+      "path": "platform-gateway/tests/test_distributed_production.py",
+      "sha256": "085454d87d2408deeeb2059db8d9943fd1ec5704bc4380bff81676587d9ee332"
+    },
+    {
+      "path": "platform-gateway/tests/test_distributed_trust.py",
+      "sha256": "37ead98b20ab8fe54f84ecec8d3e37d52baacb72e6c94b25af91451dbe097143"
+    },
+    {
+      "path": "platform-gateway/tests/test_drift_security.py",
+      "sha256": "bac0536d9c6b9dafb12f72dbcda12860c65960bbb874a5f3cb0045050493f10c"
+    },
+    {
+      "path": "platform-gateway/tests/test_economic_safety.py",
+      "sha256": "5e6baa034ec3ba10bc8ea62ff22a98b75de4df599a35444f0af81f1accb75f9d"
+    },
+    {
+      "path": "platform-gateway/tests/test_evidence_sovereignty_19.py",
+      "sha256": "5b71e567952ebbbf9e83d99a22607f7d30cccdf405c6472beb2ffeaffa9cde45"
+    },
+    {
+      "path": "platform-gateway/tests/test_evidence_verify_cli.py",
+      "sha256": "6bf1bcbe315f78843c6f74b163ecca1211b4ab7c39cf4141f93a163a1730b062"
+    },
+    {
+      "path": "platform-gateway/tests/test_execution_reality_20.py",
+      "sha256": "f83db27f80cbec5e638b810b840f2581357f25e83bb58bf62d9e4c86ade7f06c"
+    },
+    {
+      "path": "platform-gateway/tests/test_expert_chatbot.py",
+      "sha256": "97355a87395cf743615a1596cbfc3f7cf8c293fb2f66dfca1df64908504ceaee"
+    },
+    {
+      "path": "platform-gateway/tests/test_fabric.py",
+      "sha256": "7f90aff9f45a639fd74f06639a7ae9e87afb3c89247d6451d9240b1079aa0e05"
+    },
+    {
+      "path": "platform-gateway/tests/test_fabric_events_tenant.py",
+      "sha256": "ad2915d312e83e5b4c22aabc56116a75e8efe720eec659d0a2a27a3d439f0b92"
+    },
+    {
+      "path": "platform-gateway/tests/test_fairness.py",
+      "sha256": "ebb61c50862110a4778171f6d21424af0a10c5d57d085a4d29e34d1eb4dc2c0d"
+    },
+    {
+      "path": "platform-gateway/tests/test_formal_invariants_phase27.py",
+      "sha256": "c8bec0125e371fa0c1aeb20813b27be5ed2a95102165f555052cca9c4152dfbc"
+    },
+    {
+      "path": "platform-gateway/tests/test_formal_verification.py",
+      "sha256": "8eb570fc596d655ab56bad0fa83d3fc602a5ffc0b319c8afcc2eb2ff934cdd35"
+    },
+    {
+      "path": "platform-gateway/tests/test_free_signup_fallback_honesty.py",
+      "sha256": "734a80514a2a292c305e36494ece7251903065506b3350742903b28b2d7ee5d8"
+    },
+    {
+      "path": "platform-gateway/tests/test_gateway.py",
+      "sha256": "6267be10662596a4c0e512d92c55864b7c2a1fc93f2f3a9bb837b9aace9258b2"
+    },
+    {
+      "path": "platform-gateway/tests/test_hardening.py",
+      "sha256": "c6e84f09e2ace010de971961d260c98f28b62d213eb73a2f22f2117584f028a9"
+    },
+    {
+      "path": "platform-gateway/tests/test_identity_api_auth.py",
+      "sha256": "fe0ba946fe814c6b3d8002befd0b781bf21e435a75ddcaad048523baf2f07639"
+    },
+    {
+      "path": "platform-gateway/tests/test_identity_sovereignty_19.py",
+      "sha256": "ac6872d5e1695c97ed8a71f0d04955bd1ed8ecaf523de5239e06cb09f0450765"
+    },
+    {
+      "path": "platform-gateway/tests/test_immune_ledger_integrity_23.py",
+      "sha256": "1be80044f651d940ad1466971d18f54b5533b66db76f47086484e7743501ec7a"
+    },
+    {
+      "path": "platform-gateway/tests/test_immune_verifier_22.py",
+      "sha256": "2e99b244fa489d71763a38dbf17f625b76d22ca1e44e970d303cc2d453c57d5e"
+    },
+    {
+      "path": "platform-gateway/tests/test_immunity_mutation_and_fault_22.py",
+      "sha256": "549c0c5d27369ed2ff4d65c3ee6c883c9738c39c42052cb669600f36dfda465b"
+    },
+    {
+      "path": "platform-gateway/tests/test_independent_verifier_and_replay_20.py",
+      "sha256": "19b975f19d49e5551e7490f4235953ba6899163646a1f8c8b787a0702c929d45"
+    },
+    {
+      "path": "platform-gateway/tests/test_injection_detector.py",
+      "sha256": "81e2f855c82fd536b606230fcd4c3bb3404d00ae0ba15d83833e3a195b162f53"
+    },
+    {
+      "path": "platform-gateway/tests/test_integrity_monitor_22.py",
+      "sha256": "06a80cd868064331dc385d4390b8d045220780e504a0fd91c7a2040341eb3464"
+    },
+    {
+      "path": "platform-gateway/tests/test_intelligence_gateway.py",
+      "sha256": "f3f64e6a106774aa4ccfe22538ace6c28ac0750de8034e0c856fc9fcbcb02432"
+    },
+    {
+      "path": "platform-gateway/tests/test_kms_honesty.py",
+      "sha256": "490ad811047da49081d4025c51d8e07b7963fbbe4567c110f86ec2114140aaf6"
+    },
+    {
+      "path": "platform-gateway/tests/test_mcp_enforcement_gate.py",
+      "sha256": "034af9938447eb62f47a20fb86654d567765dd6678090b6e4d52ed50c5dd92d3"
+    },
+    {
+      "path": "platform-gateway/tests/test_multiprocess_bft_evidence.py",
+      "sha256": "13e22692a20fd7c381625f31672c44a93fba56330496ab961a4debfe8804cec2"
+    },
+    {
+      "path": "platform-gateway/tests/test_observability_conformance.py",
+      "sha256": "4a983e84daa614b587427c349269392c384b11bc3f65ed01d394508d8732e471"
+    },
+    {
+      "path": "platform-gateway/tests/test_phase1_evolution.py",
+      "sha256": "1441ecd02942b23c7f1aa72ed5cc88f905a0efd1efe1712d04bbdcbd34c6c0f1"
+    },
+    {
+      "path": "platform-gateway/tests/test_phase2_kms_transparency.py",
+      "sha256": "c24cccbe60e79163416d0056aad8786f32cb2212963e0552da884f15d290fcb3"
+    },
+    {
+      "path": "platform-gateway/tests/test_phase3_control_loop.py",
+      "sha256": "39534d0741260f83e2642a5903d819e30c28448355129b0ca2189ff0fcb43fe1"
+    },
+    {
+      "path": "platform-gateway/tests/test_phase4_sovereign_worker.py",
+      "sha256": "819b6b165848c6710f4735c39e826a8acb877c1206916d107a0121fe820f026f"
+    },
+    {
+      "path": "platform-gateway/tests/test_phase5_phase6.py",
+      "sha256": "64333a6b15181f16651a7298e71cf243717d66fa80352fb8eec41ea5fdc293c4"
+    },
+    {
+      "path": "platform-gateway/tests/test_phase6_integration.py",
+      "sha256": "2b2f9f2c61e352bcc48f492aeb60dbc1feb14a5b4090b7e4ba57191640c3b09c"
+    },
+    {
+      "path": "platform-gateway/tests/test_plan_governance_19.py",
+      "sha256": "08ff929b4aa73de06c17fe7436629f20d23ab9499f0955b0bf31fb7c894267f4"
+    },
+    {
+      "path": "platform-gateway/tests/test_plan_integrity.py",
+      "sha256": "436b9a860673d63c1e5b671cdadeb0fd5bd2ac774fe86b2c3359f3b58f43abdd"
+    },
+    {
+      "path": "platform-gateway/tests/test_policy_ops.py",
+      "sha256": "26a3b378966f07b42ec98dbb5212cae751cabc55ed5a7ac5584fe716ab324fb3"
+    },
+    {
+      "path": "platform-gateway/tests/test_predictive_trust_reconciliation.py",
+      "sha256": "6b68f73b72f51b61215d4511d30d88adf912f36a2e5ce9bee7158b128cc2a694"
+    },
+    {
+      "path": "platform-gateway/tests/test_probes_22.py",
+      "sha256": "90f4ebc64cea9b2014c86c2154bbd40ddd271dcd84bfa7a59efdadf462812d68"
+    },
+    {
+      "path": "platform-gateway/tests/test_production_integration.py",
+      "sha256": "a3be3d502f34e83beb4561dbbc890c3f90c8257bb0239f769b0ff08b19847ab7"
+    },
+    {
+      "path": "platform-gateway/tests/test_quarantine_engine_22.py",
+      "sha256": "c71a200e9c21b66c3f7ed4c964419025bcff46c238d29b135d3229a803fa0e2b"
+    },
+    {
+      "path": "platform-gateway/tests/test_reality_adversarial_20.py",
+      "sha256": "119aec80f854453e9859b1e46a04a0029fc6c44993bc652083b216dcda463767"
+    },
+    {
+      "path": "platform-gateway/tests/test_reality_delta_20.py",
+      "sha256": "2019e6a3a26d9109f6e7e29ad205fe9ddf5e835b28d111feeae342db9d94271c"
+    },
+    {
+      "path": "platform-gateway/tests/test_reality_fault_injection_20.py",
+      "sha256": "7e98ab0d9135798ed1fb31e614d92a36874e787d9639db8da35fb3672a83a841"
+    },
+    {
+      "path": "platform-gateway/tests/test_reality_model_20.py",
+      "sha256": "238475c741cf60ead29be1b0caf409bd673e363b212edd47a7ff70750e6e2ddf"
+    },
+    {
+      "path": "platform-gateway/tests/test_reality_mutation_20.py",
+      "sha256": "ec18ab92f470e9577a2230211aebcca65555190127fa239eabd18878f869a4a7"
+    },
+    {
+      "path": "platform-gateway/tests/test_recovery_engine_22.py",
+      "sha256": "81fe7c1128c8135ce106d6b4c5086b6ded8dee7fb5d537adedb936c8c7750fb7"
+    },
+    {
+      "path": "platform-gateway/tests/test_registry.py",
+      "sha256": "2522e8b2252aca1728369684b424a4b4173394136ad4510fdf00460ccd6ab5de"
+    },
+    {
+      "path": "platform-gateway/tests/test_reliability_engineering.py",
+      "sha256": "273e1a49e93f254a59137f332d7e5820c315364407d45d6af80f03ad5cf3b020"
+    },
+    {
+      "path": "platform-gateway/tests/test_revocation_propagation_23.py",
+      "sha256": "411189ddf798732021db480720a87a7454ec4c3bf369641f000f9573e5a97d72"
+    },
+    {
+      "path": "platform-gateway/tests/test_revocation_propagation_and_evidence_survival_22.py",
+      "sha256": "7da418e6b1c728c26858981cf2132ac00c08ac73d8b16c0d82de6ab4e888607b"
+    },
+    {
+      "path": "platform-gateway/tests/test_rollback_guard_22.py",
+      "sha256": "8cd6c99f147ebe482b844849ea8b304664c27f338f9028862c04df0e2bcf25bd"
+    },
+    {
+      "path": "platform-gateway/tests/test_root_key_proof_of_possession.py",
+      "sha256": "7f2813b7d113caa3d38e0218e2b6cd7b814aacebe5ab678ae48a2dc94eb6a444"
+    },
+    {
+      "path": "platform-gateway/tests/test_security_context_19.py",
+      "sha256": "708247f6c534f92b3b0a2e6731e13e3b44b9444a9e4f653a9decce1b8eb6c33e"
+    },
+    {
+      "path": "platform-gateway/tests/test_security_context_verifier_failclosed.py",
+      "sha256": "c379aa57d7d284224e01bbc53841017bdb1f6daf34393390e7e98561fd3f0862"
+    },
+    {
+      "path": "platform-gateway/tests/test_security_regression.py",
+      "sha256": "d75904820bca10ef05e4b840bb43bfe2a3ed137ac3bf299e0bbd64f59accb701"
+    },
+    {
+      "path": "platform-gateway/tests/test_team.py",
+      "sha256": "611d5ec86029c8d52b49db09af21e72d1dcd492013564ae5a0949d5a50f603b2"
+    },
+    {
+      "path": "platform-gateway/tests/test_temporal_trust_20.py",
+      "sha256": "95d3787913a44de4171840125161c83c857962c48a0bd17de3f922a0f488e72b"
+    },
+    {
+      "path": "platform-gateway/tests/test_temporal_trust_recovery_pacing.py",
+      "sha256": "4c6bdc5b7f7aab617b2f32a020e3596a324821a10ea09f44b9796baa8509c74f"
+    },
+    {
+      "path": "platform-gateway/tests/test_tenant_write_gate.py",
+      "sha256": "3ca25915880a8ad2ff9a496401750a3a314e6b0d1780c5e783f2278067d423ea"
+    },
+    {
+      "path": "platform-gateway/tests/test_tool_rules.py",
+      "sha256": "01926e907daeffa6b6ee79d14f38acfefb4261f92ddbbcafc88ab02348c2ae5f"
+    },
+    {
+      "path": "platform-gateway/tests/test_traces.py",
+      "sha256": "c3b3e6faa4da025082cb8a63d729060f713d6175e4250a1b8698da881df5ce12"
+    },
+    {
+      "path": "platform-gateway/tests/test_trajectories.py",
+      "sha256": "962e1dc7a00afc901fc2c1165b44cc8e7722135ccece54c6442a640095cc144e"
+    },
+    {
+      "path": "platform-gateway/tests/test_transparency_anchoring.py",
+      "sha256": "4401514c8ec6a6c6bba0238c29a1807b0b7b97e23a6a6606b910381fecd0502f"
+    },
+    {
+      "path": "platform-gateway/tests/test_trust_graph_19.py",
+      "sha256": "a4810aafc422cb7c1b4b8b8a8bab9558b1ae30d9811d2c7ae610490e0a535d94"
+    },
+    {
+      "path": "platform-gateway/tests/test_trust_immune_model_22.py",
+      "sha256": "509dbdf2dfb420de80efa02246d18aab5fce606986f1b6e5ccb7a26990989b34"
+    },
+    {
+      "path": "platform-gateway/tests/test_trust_matrix_monotonicity.py",
+      "sha256": "50049be4423b9b057d492151d14b982d606baec18f43b9f7736230fc7b78f660"
+    },
+    {
+      "path": "platform-gateway/tests/test_webhooks.py",
+      "sha256": "abb3adae9c43bf9dbe020782458d59f6699171ed9d08b5c62bccc767c8ffa887"
+    },
+    {
+      "path": "platform-gateway/tests/test_workspaces.py",
+      "sha256": "eb3aebc9d80f8f9b92f7e0d563a85a8e7c1c76bc25bad726a582753e19945254"
+    },
+    {
+      "path": "platform-gateway/tool_rules.py",
+      "sha256": "3b028268e10d81a180303b6fd241a8ea736cb880cd0f27558bcaaa69ff8ac34d"
+    },
+    {
+      "path": "platform-gateway/tools/cain18_mutation_harness.py",
+      "sha256": "587b305448dd25760b9c6a03d4b6a45662000b61796bb22a314ee5dd9b071888"
+    },
+    {
+      "path": "platform-gateway/tools/cain_agi_mutation_harness.py",
+      "sha256": "23c44382541d56720b44732900e72f22d3b2613e8c4b51e4f65ff73941c2e304"
+    },
+    {
+      "path": "platform-gateway/trajectory_api.py",
+      "sha256": "517025983c34aaeed63eea22f434a7a1003b4ee88c8be8f25d4776e8dc603b0b"
+    },
+    {
+      "path": "platform-gateway/trajectory_benchmark.py",
+      "sha256": "8bf5b3426530030476dacae049ef9d3acd7939296460659c9dfd779d96945546"
+    },
+    {
+      "path": "platform-gateway/trajectory_enforcement.py",
+      "sha256": "c1058f79206f1c2a917ee7200424b5d5182729ad89ba0f11424102fb05381bf2"
+    },
+    {
+      "path": "platform-gateway/trajectory_observer.py",
+      "sha256": "459550435c8531b3ecdb82230dd3dbe3b37c8f6c2b0de21e2d9b6efa6f895423"
+    },
+    {
+      "path": "platform-gateway/trust_graph.py",
+      "sha256": "79e5fe3942c2c338eb042c33f768b9b5faba8dc35efff25346a5475150f8b584"
+    },
+    {
+      "path": "platform-gateway/trust_graph_api.py",
+      "sha256": "541a56ef6bbe9f2045104597008023af69d45a92d0ce4dd4d9700c85d466a5b5"
+    },
+    {
+      "path": "platform-gateway/trust_state.py",
+      "sha256": "7f44b50a5c7cf233cc7d97797fae4d3bb143a0c76961e342bdd9b7b788c5c14b"
+    },
+    {
+      "path": "platform-gateway/webhooks.py",
+      "sha256": "3e0c8e4a42662548bdd5f24f16f4f68299f94edaa1ec8d3179b30c07e72c624a"
+    },
+    {
+      "path": "platform-gateway/workspaces.py",
+      "sha256": "f5da22d4e452ae72176e0e01b1d7e6cc169b157a18fbc08dbfa96b73a0c6edb9"
+    },
+    {
+      "path": "cain/__init__.py",
+      "sha256": "e6c8e6fa6c59619bcfcb20217eef705fc8d433056aba80f9f4e095fec076abf5"
+    },
+    {
+      "path": "cain/adapters/__init__.py",
+      "sha256": "7a2e58620cbe775caef101d2b93461f464cc8b61e73e32f19169a186a97bf29f"
+    },
+    {
+      "path": "cain/adapters/crewai.py",
+      "sha256": "d501901ea2fbb9275a84aba1d27c824203d0a65a2308efe42a135926d4717fde"
+    },
+    {
+      "path": "cain/adapters/langchain.py",
+      "sha256": "1766ce5fe790749d8c67bcc63cd5fb4bfecdeddc97a04b854d2625239d7420c9"
+    },
+    {
+      "path": "cain/adapters/llamaindex.py",
+      "sha256": "7a6b9f7ba033de3b36c38f48fceadb5f4c282a1e2320ec812cd727492c866715"
+    },
+    {
+      "path": "cain/audit.py",
+      "sha256": "42603880c2c3938ee479302b3ce6ee1fb9c3a7bae832271efe519ca9719be750"
+    },
+    {
+      "path": "cain/cain_actuarial_notary.py",
+      "sha256": "b892ad1ef540e1670f138b6d8607bac33e5d4882b336bb5bb478c2f142805a38"
+    },
+    {
+      "path": "cain/cain_epistemic_swarm_defense.py",
+      "sha256": "3a75e3cec31427409ccae0895865fb2f38b9f01c7e54ad8b722602fd0946e729"
+    },
+    {
+      "path": "cain/cain_kernel_enforcement.py",
+      "sha256": "4ff8207b83917ac21cfb3418f5a47b809ea44c13db587cbc27a4ab1e98282e36"
+    },
+    {
+      "path": "cain/cain_trifecta_monopoly.py",
+      "sha256": "4b4ed7a85c7125bf35fee01377f4089bd6e8d81a38407997e79c1a3cdc65f134"
+    },
+    {
+      "path": "cain/certificate_cache.py",
+      "sha256": "a958ababdc5fd57e0ad82df7e9ed874cc95b17f4d8ec01210ef0137d01c2c458"
+    },
+    {
+      "path": "cain/cli_tools.py",
+      "sha256": "faad8140d27b58aa233b2b2a67cdffb8144c99586a00824458c68bc33f1ab049"
+    },
+    {
+      "path": "cain/compliance.py",
+      "sha256": "8aa8f9419f379ae877af269ae5e897033fdc2a796f699bca0d385f1c34947fd9"
+    },
+    {
+      "path": "cain/config.py",
+      "sha256": "8f4f929f3518f8a374919feb55b82e2470ff179719d7e0ab640ab103f42b872d"
+    },
+    {
+      "path": "cain/customer_cli.py",
+      "sha256": "62094c0865f07331af6bdbc081604881cfa4a80f472e25486f2ecad3d94bffa0"
+    },
+    {
+      "path": "cain/ebpf_enforcer.py",
+      "sha256": "b77698a2cbec2fbc47514b9b7d06b041c6b46632a074bf9d32b9ee6b4614c248"
+    },
+    {
+      "path": "cain/enclave.py",
+      "sha256": "2ae1293826429fff6c1d5a4b031e6ef4380b762763b41be9d8f134ddc84917a6"
+    },
+    {
+      "path": "cain/frontier/__init__.py",
+      "sha256": "a66361492537d87fc4ca6d2e577b3615c920a0344e26d4e3eacdaeef65219d7a"
+    },
+    {
+      "path": "cain/frontier/a2a.py",
+      "sha256": "df819e6e5e8edb7f19a24f09a73d10250852b108d116f4ed4435ad56b635a312"
+    },
+    {
+      "path": "cain/frontier/adapters/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "cain/frontier/adapters/webhook.py",
+      "sha256": "b47b8ca37de612be0afc0cf544e09527ddbe144cfa1f18728b79da17edc1403b"
+    },
+    {
+      "path": "cain/frontier/anchor.py",
+      "sha256": "84b057132de472786a7e50c1a7de66c656b75076a7dd1d28d513de95a4a3ae56"
+    },
+    {
+      "path": "cain/frontier/budget.py",
+      "sha256": "aa84c64b93e6ebf124278e210503def20a2ce3285fe25584a6e98c23a8b1fa3e"
+    },
+    {
+      "path": "cain/frontier/capability.py",
+      "sha256": "2c3819ca711e3fea27313a1400ebfb06d8fd1f24b795dfbe04a8d4b100970051"
+    },
+    {
+      "path": "cain/frontier/cluster.py",
+      "sha256": "d860e78778846d32487930d6db86c2a60607ec49dd67adb10f545e4c7e4a24c4"
+    },
+    {
+      "path": "cain/frontier/discovery.py",
+      "sha256": "9d3993971c3a707becb4bf61b786c9a2b2d69b8f4d18118672efd558a01a7f6a"
+    },
+    {
+      "path": "cain/frontier/enforcement.py",
+      "sha256": "0032c183b05278b8971da8376ed34422036357d10bec83a6e40a8d9ea9f0e7e2"
+    },
+    {
+      "path": "cain/frontier/epistemic.py",
+      "sha256": "fc9235643f8c97d1dea15e6f2fafa624e2880196d11444eb852f3ff2443a00cd"
+    },
+    {
+      "path": "cain/frontier/errors.py",
+      "sha256": "8dca0a4d5e3bf9b80edd72ed63964ff39c22b9d236b33e63a09bb1aa52e388b0"
+    },
+    {
+      "path": "cain/frontier/evalfabric.py",
+      "sha256": "00632e946abbf3adb97597f0ae69b15a9da32f94db4d772e6021a6f60c0590b2"
+    },
+    {
+      "path": "cain/frontier/exposure.py",
+      "sha256": "6faf6fa8be9d6c12d4a7b1478a8161dcff539934e31c9b88883cdf546681a92d"
+    },
+    {
+      "path": "cain/frontier/gate.py",
+      "sha256": "ae7181a9272d48b496ddeb62120bd3e55a0cf9d7c030281a0e9162c0d1481383"
+    },
+    {
+      "path": "cain/frontier/learning.py",
+      "sha256": "0e673a717d1eee126caf479e063fb7ac90be7966f019980f7fa18e96b7627f7a"
+    },
+    {
+      "path": "cain/frontier/memory_authority.py",
+      "sha256": "8767d7026392baf5580b2f7422906239ef6bf3d7a92a2ee7808f3de93a632b41"
+    },
+    {
+      "path": "cain/frontier/release_gate.py",
+      "sha256": "d897a54848dc6d5bd8316e87819c3caf5978410e75deaffbe5ca35fa75e92437"
+    },
+    {
+      "path": "cain/frontier/research.py",
+      "sha256": "2258a2cc1761f4b42f19fbb4b26737ba189b5d0abef7cef5bcedec4542786f99"
+    },
+    {
+      "path": "cain/frontier/runtime.py",
+      "sha256": "3f542aee4b383d0b6b6255962082190643926a0ab3f249e4513a85d173ffcb42"
+    },
+    {
+      "path": "cain/frontier/selfcritique.py",
+      "sha256": "f34f90331682d436ce20ead016c8dc51e779d5eea55712b7cef934ac2d2c93b0"
+    },
+    {
+      "path": "cain/frontier/session.py",
+      "sha256": "4fdac31419d15375ca5da3aaa9764f52bf592c14d960e97e2d813e342bc27695"
+    },
+    {
+      "path": "cain/frontier/studio.py",
+      "sha256": "4d2cd404e7391d08ceb00009e58f592571f3968449cec6730396283e37d853d9"
+    },
+    {
+      "path": "cain/frontier/three_site.py",
+      "sha256": "f396e114e88d7e1cbbd3798bad6cafce8e3b07a32443a0ae254adb070948e151"
+    },
+    {
+      "path": "cain/frontier/trajectory.py",
+      "sha256": "a70aa83099f38cf997ae4cebd32f75528f83b4651fda74d091f32bd857ce9a89"
+    },
+    {
+      "path": "cain/frontier/trustbom.py",
+      "sha256": "800c9d19cda6bccb83b379fbc29e7e5a8e73f842179699f4a9623f81d70efae9"
+    },
+    {
+      "path": "cain/frontier/world_model.py",
+      "sha256": "ef1421e36fceb4a3d1bed664967357854c9ba27942bcf47fc0f4073208b4086c"
+    },
+    {
+      "path": "cain/guard.py",
+      "sha256": "189979c7dfe4a8ff62c068762efff8711c76e9915957a1b1969802d146c799e3"
+    },
+    {
+      "path": "cain/insurance.py",
+      "sha256": "63bba984987b9ae377a3d782ba4c90f91f98b695fb25f7c5c6a61446ad81a1b4"
+    },
+    {
+      "path": "cain/jit_capability.py",
+      "sha256": "0feb80f8fbafff77fd57bdf1ebe2c454bf0d91be9ef82031774cedcc95510e64"
+    },
+    {
+      "path": "cain/kernel.py",
+      "sha256": "01473f89bf27c0ad0449ff2a1437d61051134cbb9999cc106f6f92147ed6dfe6"
+    },
+    {
+      "path": "cain/log_pseudonymizer.py",
+      "sha256": "470055661f011ca1bc5ff37b5ba5f546d7ae126a1d67e66c50cafe0290d10bbc"
+    },
+    {
+      "path": "cain/mcp_proxy.py",
+      "sha256": "2140e52db95483d203172e383c7a78a047aa71ac9c79c160d9836d21c1d261f4"
+    },
+    {
+      "path": "cain/mcp_residency.py",
+      "sha256": "09cb3614a7ae6e44526aa35bb473968053cdbb4b94122b926da178cff5a42a7a"
+    },
+    {
+      "path": "cain/memory.py",
+      "sha256": "26feb7ef1b55dac57ef413ce7d0a82d71f9746d891e646c1240734cd31b88109"
+    },
+    {
+      "path": "cain/opa.py",
+      "sha256": "e2432ecd72b5fb35e663136366e19d43b9b11953ecf2731230736299891b567e"
+    },
+    {
+      "path": "cain/passport.py",
+      "sha256": "dfa968f68a76c513572d846d651750a0edc8c60a2ca65f0f36a6b09ad216d066"
+    },
+    {
+      "path": "cain/quarantine.py",
+      "sha256": "8fa2af8f4bd2c14d378f37ae15a365a793364d4a0a53651075c768ec62606fe2"
+    },
+    {
+      "path": "cain/sdk.py",
+      "sha256": "17f2d53b3fa780468a48e74141cf9ea65c3e6c50f25a8058c43eb6d21789ad4f"
+    },
+    {
+      "path": "cain/sovereign.py",
+      "sha256": "2826ece995749509ae663b5df7010a2c9a7cc7918c4d17f15b4da481832f115e"
+    },
+    {
+      "path": "cain/spiffe.py",
+      "sha256": "e694453c4199b0c6aaf6366b7818e72ead57897c3d59cbff4363fa51e2f148a2"
+    },
+    {
+      "path": "cain/substrate/__init__.py",
+      "sha256": "0cfbc0693fcb608bbe3b2c52273a2fe7b1ebe03a3813122621e9e84064b4c339"
+    },
+    {
+      "path": "cain/substrate/action_risk.py",
+      "sha256": "6e43aae62ca2b30f954c38a014ee8dfa225fa22493a2112f31733ccf7874ae63"
+    },
+    {
+      "path": "cain/substrate/adversarial_engine.py",
+      "sha256": "4e6b405f20a6206bcdee31babc383d4908dbbb6fdb6b2c40c652850b79d81fdb"
+    },
+    {
+      "path": "cain/substrate/agent_runtime.py",
+      "sha256": "e74a40af64ada0c226e6459ab135da546092ea5abcf7c05fbeba867ddafc825a"
+    },
+    {
+      "path": "cain/substrate/agent_security.py",
+      "sha256": "6102933e02e3a17c57bcb34d1f2d7046a5aab3f6473e0fd175bb141ca5ea5fd5"
+    },
+    {
+      "path": "cain/substrate/agent_security_api.py",
+      "sha256": "3b11d4dbab385b1229a76b039272f1868f4c78052bd5372cf53700d021d61065"
+    },
+    {
+      "path": "cain/substrate/agentops.py",
+      "sha256": "22caa5d30b106ca417c3eb04236c176cc40ae501666fffaee422e155213ba601"
+    },
+    {
+      "path": "cain/substrate/benchruns.py",
+      "sha256": "da0127c5ee5fd85aea8e6a45cd1e023bd528340b8c229b272489ebfb8e080549"
+    },
+    {
+      "path": "cain/substrate/brand.py",
+      "sha256": "5da29721c0be018cdd29fb67826721e904689d30f8537d087aa1919cc62f0fe6"
+    },
+    {
+      "path": "cain/substrate/cain_35_independent_verifier.py",
+      "sha256": "94da7fc35b7dd1a5667f1e8bf59e8ad455a2ffeaf21dc4759d66b477520b2d37"
+    },
+    {
+      "path": "cain/substrate/cain_a2a.py",
+      "sha256": "d68f01214687466cddc1778fdcb79b338c801e76dfadbeaf01d32017958f234f"
+    },
+    {
+      "path": "cain/substrate/cain_actuarial_notary.py",
+      "sha256": "b892ad1ef540e1670f138b6d8607bac33e5d4882b336bb5bb478c2f142805a38"
+    },
+    {
+      "path": "cain/substrate/cain_adversarial_simulator_v2.py",
+      "sha256": "fc593e6eb76943a4cc028497a731fb7063637005bf5a4df266385c06752e3041"
+    },
+    {
+      "path": "cain/substrate/cain_adversarial_suite.py",
+      "sha256": "58c710bdeb5457407f84015f7cec8bc22a3dba53e73ae243b0660aadd768808f"
+    },
+    {
+      "path": "cain/substrate/cain_adversarial_worker.py",
+      "sha256": "06bdb581a5efc71ddcf29c4e263fc2524034e6fc703008dd200adc0cc3668f1b"
+    },
+    {
+      "path": "cain/substrate/cain_agentic.py",
+      "sha256": "ea9370e398e4fde78779fbf503b45f562011b1e83fb454272a1af897a1e28387"
+    },
+    {
+      "path": "cain/substrate/cain_api.py",
+      "sha256": "98f5520ce30eb47cc4d827ef5fd52069793fc13aae93970d9919b198a514ef7f"
+    },
+    {
+      "path": "cain/substrate/cain_attestation.py",
+      "sha256": "e65ac4eeb33d4074c73f457cbc7c9a9347b742cde1ec0f7cf2ab4ceeba7ed0ba"
+    },
+    {
+      "path": "cain/substrate/cain_attestation_api.py",
+      "sha256": "5e313ac961803cdc2ca2618c8023896f27fcb3a297dce616255a9f8ebfd1db76"
+    },
+    {
+      "path": "cain/substrate/cain_authority_attenuation.py",
+      "sha256": "01c579e4d271fe2d94829dafaab2fcf882517e82041aa2cf9f2ae0ecb36444f6"
+    },
+    {
+      "path": "cain/substrate/cain_benchmark.py",
+      "sha256": "93867eb269e688d99b8e8be8bc63fbee4e9f8fa57bfbbe6838d66fbfd82d9d23"
+    },
+    {
+      "path": "cain/substrate/cain_bft_consensus.py",
+      "sha256": "c4e45d03c8cacc328d38231e1c7dbe681b5f372b7ba9dc77dd885722f65bbecb"
+    },
+    {
+      "path": "cain/substrate/cain_bft_reality.py",
+      "sha256": "aa4fd99bc023bee1003761de77f92aee8c3e0d15ecff4c4a50b254a292631ef2"
+    },
+    {
+      "path": "cain/substrate/cain_budget.py",
+      "sha256": "4c6c15ca2e5584aebbd600e595e00c17673663e0ac9fdefc21096ca842b0056b"
+    },
+    {
+      "path": "cain/substrate/cain_budget_api.py",
+      "sha256": "0611a19a9e341cdd4d5ba4eec9ccecdcc3ca79d9c6514a9c24f9cc275f14c892"
+    },
+    {
+      "path": "cain/substrate/cain_canonical_pipeline.py",
+      "sha256": "380bcdd4ebb1f739b4b2fef09c31cfa8f8f015928aa491714ef8970270eaf69b"
+    },
+    {
+      "path": "cain/substrate/cain_capability.py",
+      "sha256": "73195f1c14b189c0b50517e70bbecc9f197f1f7b4f83594ae6edc274c00b2467"
+    },
+    {
+      "path": "cain/substrate/cain_causal_forensics.py",
+      "sha256": "27b01143e1c64b570406d51d47f7c76fc097c472b2f02be853ff4363c5608026"
+    },
+    {
+      "path": "cain/substrate/cain_cli.py",
+      "sha256": "f395f23128f93db18e539b433a377473dd72e3fe8489e96c6ecc865854b0fbec"
+    },
+    {
+      "path": "cain/substrate/cain_cluster.py",
+      "sha256": "4d629391c779cc20a9e970e2f12d6d3faf0a8487569b5eefb28681f2632ba41e"
+    },
+    {
+      "path": "cain/substrate/cain_compliance.py",
+      "sha256": "23ffa61f8fcf6cd51b9fe70e7bbbe1f86a14640335829e76dcefa520d3b0b169"
+    },
+    {
+      "path": "cain/substrate/cain_compliance_api.py",
+      "sha256": "c500c31a4e2208ce3e8393fc4b5ac4833ade6b527f49f33695831a0b46618bb8"
+    },
+    {
+      "path": "cain/substrate/cain_compliance_engine.py",
+      "sha256": "1bc73163d923db0440e10b650aab6bd758cf7d1caa3e343c61306fcb63b6f50f"
+    },
+    {
+      "path": "cain/substrate/cain_computer.py",
+      "sha256": "06ef2fb7382f69f315d068b4f3fc2bcffacdb302ddcb2fe9fdc4972a1152e588"
+    },
+    {
+      "path": "cain/substrate/cain_conformance.py",
+      "sha256": "a9c112ee40ace503f03f4263c02ef66e0aec7d77b259a6ae7be07c5a64a9e572"
+    },
+    {
+      "path": "cain/substrate/cain_conformance_api.py",
+      "sha256": "3f0a11d6948963b1f9fd739150179cb30a3d375ab8ef22b371aa932b38877a5c"
+    },
+    {
+      "path": "cain/substrate/cain_conformance_protocol.py",
+      "sha256": "3863c32683f5ba09790138e6e83a12679fa4cfc6f3e3170d435dc53b0ca28138"
+    },
+    {
+      "path": "cain/substrate/cain_conformance_protocol_v4.py",
+      "sha256": "3d6cd20725415f9621163a620612f499c507cf944e8a0053f46151f4e5dfa90f"
+    },
+    {
+      "path": "cain/substrate/cain_console.py",
+      "sha256": "47c8d5b19ec65d56e980469fe413bde0399eb8c31946b21f40859a3ea0395dfe"
+    },
+    {
+      "path": "cain/substrate/cain_context.py",
+      "sha256": "e838d84525cb0e1094e69b0c33ed4b5cd233071bc0e596857772c82574a92d01"
+    },
+    {
+      "path": "cain/substrate/cain_context_api.py",
+      "sha256": "c555a9bca2037fc3dd57f0dbe0c4aeaad1dfd4fdce59c57c620a9d5f986aaaee"
+    },
+    {
+      "path": "cain/substrate/cain_contextual_trust.py",
+      "sha256": "27631eb64e9d27258940c15bd64d1047890858daab5a7a7aaf8f15d96176290d"
+    },
+    {
+      "path": "cain/substrate/cain_continuous_authorization.py",
+      "sha256": "9ff89700e501824bb9fba59fce205bd796648c4bbc22882c8e520309280d820b"
+    },
+    {
+      "path": "cain/substrate/cain_continuous_integrity.py",
+      "sha256": "af134bc03173d098131f647339bf9c7ef7601e83897bc3c74d7a44f058c6e7b6"
+    },
+    {
+      "path": "cain/substrate/cain_control.py",
+      "sha256": "d0bf9573561d4573076ceb5cbabefcdffcdedf73ac96cef4a2237c91c03c3db1"
+    },
+    {
+      "path": "cain/substrate/cain_control_api.py",
+      "sha256": "60dd660b35cb8a7bb343fdc3c835aff8404b46538aca5377bdd270875aac00de"
+    },
+    {
+      "path": "cain/substrate/cain_control_loop.py",
+      "sha256": "b25ea08b70360bb6a3fd2633a7d32ad4dc0373dd064ddec9a3ea04decf8c4704"
+    },
+    {
+      "path": "cain/substrate/cain_control_loop_api.py",
+      "sha256": "fc050fb5c6c7c89ef2b4921343fc532c7ea35645997fa9702da83f381c2940e2"
+    },
+    {
+      "path": "cain/substrate/cain_counterfactual.py",
+      "sha256": "d41a84d2210abc76b430ed4117003d7c8504bacab93b050ae54c3003e0fd7da3"
+    },
+    {
+      "path": "cain/substrate/cain_counterfactual_v2.py",
+      "sha256": "936f463b1b009d84fdfc67d03222b90c0ab9899dc70178e4522cad0aa9cbb1d5"
+    },
+    {
+      "path": "cain/substrate/cain_cross_protocol.py",
+      "sha256": "f5c3df791c2267ee3a95626c8029c1f707bbf5a26da9c728f3389875ea00cd13"
+    },
+    {
+      "path": "cain/substrate/cain_cross_verifier.py",
+      "sha256": "12a983818185e855dc495fd0e15f59f34c3bf952a6e80fb4f6f5aba37227c416"
+    },
+    {
+      "path": "cain/substrate/cain_defense_governance.py",
+      "sha256": "b0bf11a9d9f38d1453c0f746c81789ce8ed2ee0dcbe461a4e586f1858b4288c2"
+    },
+    {
+      "path": "cain/substrate/cain_discovery.py",
+      "sha256": "426e6fc8f63b52c64d8ccd7489bdebd57a09876b01de98ba0ef94639d296dd30"
+    },
+    {
+      "path": "cain/substrate/cain_distributed_adversarial.py",
+      "sha256": "8f24dcf78c7a19e041a9d1a8929efd0af395685eac560513b993ea4e396ec691"
+    },
+    {
+      "path": "cain/substrate/cain_distributed_production.py",
+      "sha256": "758d5b4f302bd94eb0c981c55dc5411fcf68415774f7524da4e4aaee4257a853"
+    },
+    {
+      "path": "cain/substrate/cain_distributed_transport.py",
+      "sha256": "5c44dc627bad5a20e5b54e8e9e8e78d8a3cd73171424a74ace9b5dd335df4fda"
+    },
+    {
+      "path": "cain/substrate/cain_distributed_trust.py",
+      "sha256": "7ce4fe99397c58841ce61ab8fcb40c05906330603603cfe5f3be5d5db5ee0bdf"
+    },
+    {
+      "path": "cain/substrate/cain_doctor.py",
+      "sha256": "23693cfc0382dc72fa0cf28d74966204a037d4fbf4c51bb6d2ccf6d6abd73dda"
+    },
+    {
+      "path": "cain/substrate/cain_drift.py",
+      "sha256": "1cc825ad9c1bec7dec341a0fda67f13fb8c309e121a9ae17ea0ea89e4529b3ed"
+    },
+    {
+      "path": "cain/substrate/cain_drift_api.py",
+      "sha256": "9d0384862f62d615a0c69ff3dda873a2a043bf4095e5e8c8efa5245e03d2a62b"
+    },
+    {
+      "path": "cain/substrate/cain_drift_detector.py",
+      "sha256": "0855cbba7c44299c0a6e3bc4bb349177b617f49dcfa6981af922805a01e2058a"
+    },
+    {
+      "path": "cain/substrate/cain_effect_engine.py",
+      "sha256": "3be4ecebc31b6854915744c815b472f7ffbde972c43ae9622b891f6ae4e23732"
+    },
+    {
+      "path": "cain/substrate/cain_effect_reconciliation.py",
+      "sha256": "cc3e4d8967c1e6dfdc11ba6c5feca3656aacf24f090a91c75df7835e4aaf1e7d"
+    },
+    {
+      "path": "cain/substrate/cain_effect_security.py",
+      "sha256": "aab39da4e093ed2a68540b249e785fc3c5d3f3c244a382dcbe4f00925cafcd90"
+    },
+    {
+      "path": "cain/substrate/cain_enclave_attestation.py",
+      "sha256": "0cc6f05daabad38e19162a83effa7f7f35f2ba8a3c4f74d7da78f0d29de8c763"
+    },
+    {
+      "path": "cain/substrate/cain_enforcement_verification.py",
+      "sha256": "19e9374fee717825a124f4c9ffc7bc1bbc4b09eda7c5a5f284badb0a7ee363e9"
+    },
+    {
+      "path": "cain/substrate/cain_epistemic.py",
+      "sha256": "2bac05edea7379717abce132463977fa8bee6aa9a46ca70a0f750d6419ea3840"
+    },
+    {
+      "path": "cain/substrate/cain_epistemic_swarm_defense.py",
+      "sha256": "3a75e3cec31427409ccae0895865fb2f38b9f01c7e54ad8b722602fd0946e729"
+    },
+    {
+      "path": "cain/substrate/cain_eval.py",
+      "sha256": "fe7908cad55f344975972f68a0d4b54c7d847eea93bbce2fc092bc2f31ed1995"
+    },
+    {
+      "path": "cain/substrate/cain_eval_api.py",
+      "sha256": "6cd97e77173df0e933cdeadbce27e164aba4ff78f0c35c994a6a19daec3e5227"
+    },
+    {
+      "path": "cain/substrate/cain_evidence_fabric.py",
+      "sha256": "f8d8df91b9dc1a00ba5b9d0c93b02833717ef6a0166117152698752472052df3"
+    },
+    {
+      "path": "cain/substrate/cain_evidence_graph.py",
+      "sha256": "cba0f7644f74fa46bc2886ef4e8269b69dffa27acafbb1538234a82c90cf728b"
+    },
+    {
+      "path": "cain/substrate/cain_evidence_quality.py",
+      "sha256": "be1127217cf23a0963f22c542963cd9bb50f5bab7d07be118093e293ab9ab1d1"
+    },
+    {
+      "path": "cain/substrate/cain_evidence_survivability.py",
+      "sha256": "40d93c932717386f666a95d26ca39f0b3ecaecdcf9b5b119e99f1d1837faeeeb"
+    },
+    {
+      "path": "cain/substrate/cain_execution_proof.py",
+      "sha256": "84aac6d8a7580e0839770bc85baffe2761430aba70e1a78e04b7c86c269f66d1"
+    },
+    {
+      "path": "cain/substrate/cain_expert_chatbot.py",
+      "sha256": "d95432abbd27eb31515551e22fc44a4dd18feece5b7c957f16fa29020dce7eb6"
+    },
+    {
+      "path": "cain/substrate/cain_expert_chatbot_api.py",
+      "sha256": "cce525af191752bae2ce8e2694c1be1a27d8fbca6de3bd12c65b8f33a2f2487b"
+    },
+    {
+      "path": "cain/substrate/cain_fabric_explorer.py",
+      "sha256": "6cc9c67bc40f74a4ec0389352f1d660f3dc4f00ae1e7f65a4fc45fd2fb2dea26"
+    },
+    {
+      "path": "cain/substrate/cain_formal_verifier.py",
+      "sha256": "f7a8ef6224db098fdf87f1890773217bbf1eec206cc37299262700ad64302ca9"
+    },
+    {
+      "path": "cain/substrate/cain_gateway.py",
+      "sha256": "f2a5567417781186fb81d8ca1f112da1191d2e46b5deed5336d74fc02db9f50e"
+    },
+    {
+      "path": "cain/substrate/cain_governance.py",
+      "sha256": "626890df5ed1f75f2bcdf55b98f799afbfd27dc73c4fb3f24210a67a931bd7c0"
+    },
+    {
+      "path": "cain/substrate/cain_governance_api.py",
+      "sha256": "99d183986c2451c41ee4330d41f7f7e01f4c89777649b55d852d4f98d6dbdf40"
+    },
+    {
+      "path": "cain/substrate/cain_governed_memory.py",
+      "sha256": "50412302f033ba86213950b34148111278af1073fbace12be3b7f42f3df628e6"
+    },
+    {
+      "path": "cain/substrate/cain_guard.py",
+      "sha256": "4be35be60de203b910a651ddd1be5b2d84e1e4f9b14e6098a44c6e50696a97c6"
+    },
+    {
+      "path": "cain/substrate/cain_guard_api.py",
+      "sha256": "6da3c2c2c78439eed367885dfdd31fc6caaad13540b955618058dc9cc046e816"
+    },
+    {
+      "path": "cain/substrate/cain_guardian.py",
+      "sha256": "b91b409f33080441467cebc5f757b9a3169ac37216570762b4b313c09b50725c"
+    },
+    {
+      "path": "cain/substrate/cain_health_score.py",
+      "sha256": "5ad248edc2364fdbc0c233c0030e2f19580e4f660ad23f09353ada2617ac86cf"
+    },
+    {
+      "path": "cain/substrate/cain_impact.py",
+      "sha256": "4a182e0d96791df471e0134cd689df1186d7ccd6d2e188cbd5a9edb2c4569b16"
+    },
+    {
+      "path": "cain/substrate/cain_impact_api.py",
+      "sha256": "b4bdb8d7188af16da78f6215f864bd72d2ca87124746267dba738892e53cb173"
+    },
+    {
+      "path": "cain/substrate/cain_independent_verifier.py",
+      "sha256": "edc75844f58e1cb1bc4d47a8d002743962eefbf95612210800c8dd98b2b0de27"
+    },
+    {
+      "path": "cain/substrate/cain_independent_verifier_v2.py",
+      "sha256": "8f30f543347c6080923a4b49ace7b6aaf4c8e7df68191698ef97621bd6a45234"
+    },
+    {
+      "path": "cain/substrate/cain_injection_detector.py",
+      "sha256": "2b62a6a0e2449778a632416ef362c0fec26fd4984c6692e020631c8305565b18"
+    },
+    {
+      "path": "cain/substrate/cain_intent_action_fabric.py",
+      "sha256": "c3d8cbd7a1323704245882e7e3bbf2f56446e44091a2502dcbf661a3b8b26f5f"
+    },
+    {
+      "path": "cain/substrate/cain_invariants.py",
+      "sha256": "2314cc3cdf32fe0335514e74889fe5e89592576effb53e25b97c877d997bf126"
+    },
+    {
+      "path": "cain/substrate/cain_kernel_enforcement.py",
+      "sha256": "4ff8207b83917ac21cfb3418f5a47b809ea44c13db587cbc27a4ab1e98282e36"
+    },
+    {
+      "path": "cain/substrate/cain_kernel_self_defense.py",
+      "sha256": "c3ce4782e9ab4cd3b4c3c32ef0031835de11fc259edb7531a0e9527aadf4c825"
+    },
+    {
+      "path": "cain/substrate/cain_key_lifecycle.py",
+      "sha256": "dfa35a7ed146a16278461ca01aafc971e28b20ab5b0720f45d9539ff6f591329"
+    },
+    {
+      "path": "cain/substrate/cain_kms.py",
+      "sha256": "a00a0ee20c895ed017310371691fbb8d70b0c6d4bb745a18d7824f163d7bffdb"
+    },
+    {
+      "path": "cain/substrate/cain_knowledge.py",
+      "sha256": "3bf7325b595338697084edee9024db47e7f47805e5a50eb0c1b9bb10128fbe22"
+    },
+    {
+      "path": "cain/substrate/cain_last_mile_enforcement.py",
+      "sha256": "4e19230ffbeb9286dd6480046f18e9fb2d87d4a010b67335cb6dc4023b3c7564"
+    },
+    {
+      "path": "cain/substrate/cain_last_responsible_moment.py",
+      "sha256": "26789c603076c8f0643893b92eb4b144a112b89940cf5da60d46ba54b57bd453"
+    },
+    {
+      "path": "cain/substrate/cain_manifest.py",
+      "sha256": "10bb11b825f73417ad9303244a740bd0f05c423e474eb9ba866ba402e343e2c1"
+    },
+    {
+      "path": "cain/substrate/cain_mcp_discovery.py",
+      "sha256": "a7e8c88759203290a9a0356aef547936b5a886776125cf0cada4ca056c6915db"
+    },
+    {
+      "path": "cain/substrate/cain_mcp_trust.py",
+      "sha256": "cfa89571c89161fc2db1ce1377cee4001138160dd6bd9061f2f8440f7d2e4082"
+    },
+    {
+      "path": "cain/substrate/cain_memory.py",
+      "sha256": "3b60073830302b4c575e9062d03a4c8d04ec8a02a9bb2334e52de36e07e2a42e"
+    },
+    {
+      "path": "cain/substrate/cain_memory_api.py",
+      "sha256": "1ec2772e5634ffce94ac0da12cced957a87dcd9a06a1f35d6db384185392260a"
+    },
+    {
+      "path": "cain/substrate/cain_meta_verification.py",
+      "sha256": "0c4af7c43518a31a1a5d2c088add56c283e2ade25f5c2d28b43085c4bfbfeb5f"
+    },
+    {
+      "path": "cain/substrate/cain_mr_client.py",
+      "sha256": "bade88a159aae78bf6b2f20487a9d171caa12047803f486c353dfcc4f0ed334d"
+    },
+    {
+      "path": "cain/substrate/cain_node_main.py",
+      "sha256": "7df8536ac6b01a2efa25188f5db0c5a190734123d4b9902aa5b7152c67c34084"
+    },
+    {
+      "path": "cain/substrate/cain_observability.py",
+      "sha256": "b5676e4593dc9c21d78347c1d53174bb76e0f1a2581baf5ee0d0f3dcb7c876c2"
+    },
+    {
+      "path": "cain/substrate/cain_observability_api.py",
+      "sha256": "b5c44a3690f7decd238b70414ec75d762da96f6cc36c2a505cf48f3717beee30"
+    },
+    {
+      "path": "cain/substrate/cain_observability_production.py",
+      "sha256": "535cb9265f90119baef31e4efa43c68c21116450bce1226e25b1e4aef9c0b9d6"
+    },
+    {
+      "path": "cain/substrate/cain_operator_auth.py",
+      "sha256": "30d7e58323d08eb47b5fb9e8bd37031fe4b720d73fc86009704acc320fad2039"
+    },
+    {
+      "path": "cain/substrate/cain_passport.py",
+      "sha256": "24c2884286ed980f556509611157f1d8894777593bde98b272bcd3b38592445c"
+    },
+    {
+      "path": "cain/substrate/cain_pbft_authorization.py",
+      "sha256": "1525093654a356c67dfbee06c3f7a524c452e18b75d1d98d0ad00759948de46e"
+    },
+    {
+      "path": "cain/substrate/cain_pbft_dag.py",
+      "sha256": "7e1ab114c4dc41ca64421a17ccc2a965631d148582d7571adb4f922d64bf1840"
+    },
+    {
+      "path": "cain/substrate/cain_pbft_dag_service.py",
+      "sha256": "ed30639dc0c78c64b802ec41b8fc210571b7b19ffcb0652561614d84426e1bee"
+    },
+    {
+      "path": "cain/substrate/cain_pbft_enforcement.py",
+      "sha256": "f3accaa3a240ed55bf0a32f7d5f47db2cb30366594a65a164e04ee11a0d4697f"
+    },
+    {
+      "path": "cain/substrate/cain_pbft_engine_33.py",
+      "sha256": "3b65af382c6f0480e97940933aa71a70f22f92aba27039ddd28bcf89514c6d6c"
+    },
+    {
+      "path": "cain/substrate/cain_pbft_progress.py",
+      "sha256": "8c235c647c979aed328261525793012d53660a0174eaf695a43cf20780ac8645"
+    },
+    {
+      "path": "cain/substrate/cain_pbft_qc.py",
+      "sha256": "00648fc52779b132dc9ff73d66f6e942513941b2eb38563bc159f8549c35a8ff"
+    },
+    {
+      "path": "cain/substrate/cain_performance.py",
+      "sha256": "c4c4af8436a1f0bbfb55ada8d5dd17e7947efa65daf2b25437966b2e365e7057"
+    },
+    {
+      "path": "cain/substrate/cain_performance_benchmark_tk3.py",
+      "sha256": "9d0b4dd205f9a13677648db995c1c7a13c44b64afccdae6318519b1c38aeed3c"
+    },
+    {
+      "path": "cain/substrate/cain_physical.py",
+      "sha256": "203a507b66b2f4a6e66a9d323f4cd7ad2a488f1b7c0d79cfaac38e0466127e61"
+    },
+    {
+      "path": "cain/substrate/cain_planner.py",
+      "sha256": "b8f585ab016886845a3ca20af1776b12cd09dfd809839d98e48cd65e17947372"
+    },
+    {
+      "path": "cain/substrate/cain_planner_api.py",
+      "sha256": "7c95520341ada92b5cf3ae8198c0765b98a24ba3361cf9067ddde223d349427e"
+    },
+    {
+      "path": "cain/substrate/cain_policy_algebra.py",
+      "sha256": "2417465e27147f51dd16d9cc84f5ec228d99103a1c0de180ba80f5222b33adb3"
+    },
+    {
+      "path": "cain/substrate/cain_policy_signer.py",
+      "sha256": "4008f2f4a7de4c077085fd5d18a591c1a920ffe37afcfd6b2337351de096279c"
+    },
+    {
+      "path": "cain/substrate/cain_pqc.py",
+      "sha256": "4164feb59ef6c6f1d68a14ea62fddce2d4c31e9af5c9fa6b9d46e77ad8e449e1"
+    },
+    {
+      "path": "cain/substrate/cain_predictive_trust.py",
+      "sha256": "f8778e7745d2bbc800e29838fc33f2327554a058cdc92e320deb024b90687dc6"
+    },
+    {
+      "path": "cain/substrate/cain_private.py",
+      "sha256": "3699d0928faf1cba4db88040b96b2a4daad7869915cb2acb7c31a6a276561afb"
+    },
+    {
+      "path": "cain/substrate/cain_private_api.py",
+      "sha256": "d9c4d46fcc69a5aae25ff149490ef42fe5a8368f1682b4855cd42a686d4a01b5"
+    },
+    {
+      "path": "cain/substrate/cain_proof_carrying_action.py",
+      "sha256": "5460de6e731b413ee49f0555abb02d05b1e0d076536264ffe478c1208c4254ed"
+    },
+    {
+      "path": "cain/substrate/cain_proof_carrying_decision.py",
+      "sha256": "bf6342f666c22736b1023ad1566a0213f1461fc621326f4dc5102ec88b185d0d"
+    },
+    {
+      "path": "cain/substrate/cain_proof_carrying_fabric.py",
+      "sha256": "87a617c98346ddf08857221c143eaae329e9697c65b20e98528aa4a7e3cd94dd"
+    },
+    {
+      "path": "cain/substrate/cain_proof_center.py",
+      "sha256": "7eff5e956b3880b863ccf4339ee6bead5cb680687c2d11ecf674f84d975aef0a"
+    },
+    {
+      "path": "cain/substrate/cain_provenance_manifest.py",
+      "sha256": "f7f73d8d38bdb985e109f2e1dd8adda0fdde06d0e23a9b32daed77a907ae55ea"
+    },
+    {
+      "path": "cain/substrate/cain_quorumseal.py",
+      "sha256": "02c3287bcc6980f607a586573882365198696ac0c9506b22bc1d98c05106f145"
+    },
+    {
+      "path": "cain/substrate/cain_resilience.py",
+      "sha256": "3f437475d551db0d3895970d833038e70da28b3f580ca641130f9ce112ad2fe5"
+    },
+    {
+      "path": "cain/substrate/cain_resilience_api.py",
+      "sha256": "75e84fd710dfab849ca4521dc74c042bc2582e561ffc49c49debd2f98d51736f"
+    },
+    {
+      "path": "cain/substrate/cain_rfc3161.py",
+      "sha256": "933994ac49e8a610b77890eea3b0069721f9b9141033b9b661be1b1dee1bf4c1"
+    },
+    {
+      "path": "cain/substrate/cain_rolling_upgrade.py",
+      "sha256": "17c66a103e8a6761662a232628dabd7ca999d7fdc35362306f4bfc3127afa5e4"
+    },
+    {
+      "path": "cain/substrate/cain_root_of_trust.py",
+      "sha256": "e5b12b61b68f4b137c1774c07db4373d706782156de2e9f4da9562cba3478c00"
+    },
+    {
+      "path": "cain/substrate/cain_runtime.py",
+      "sha256": "ae39a87183afc2c343bb1133447991a29328171ecc4f75f6905df4314a62a8e1"
+    },
+    {
+      "path": "cain/substrate/cain_runtime_schema.py",
+      "sha256": "3781ee7a4bd850d762839b3541b7482a051f398ec2c4064ec4738cec31e284ec"
+    },
+    {
+      "path": "cain/substrate/cain_runtime_sdk.py",
+      "sha256": "fa9c194659a304b0ec60046e868f7204ff41bbf8d411f5f92a1d2efb926af8a7"
+    },
+    {
+      "path": "cain/substrate/cain_runtime_trust.py",
+      "sha256": "b9dff7ed36fe15d0b2cdd9aad662f54c0575b2e6a3720632efcd5bbceb1caad3"
+    },
+    {
+      "path": "cain/substrate/cain_schema.py",
+      "sha256": "933d6481281349b3229b0f07496998b2e60dc69282830e2fe61a77cf255741ac"
+    },
+    {
+      "path": "cain/substrate/cain_security_context.py",
+      "sha256": "94ae8e2b84a1f312f1907074284266a7baac7e832fb9e5da64d0e8e6940b92c6"
+    },
+    {
+      "path": "cain/substrate/cain_security_core.py",
+      "sha256": "23bff1ce5fb0f925b178380ac0f90d640e9ceaca127a092b54b9883d97195f04"
+    },
+    {
+      "path": "cain/substrate/cain_security_versioning.py",
+      "sha256": "a98baf2e662550de5cd5db5580323850b8969316a49f8d04f9ee3789bbf74ea4"
+    },
+    {
+      "path": "cain/substrate/cain_self_verification.py",
+      "sha256": "ad89ab2c8ce021c4598592683836b4ff6aa8626e4d418d9cd2b5b5212c01f29e"
+    },
+    {
+      "path": "cain/substrate/cain_sentinel.py",
+      "sha256": "7d7b97e97e9bdb2b4a7fa68f13feccb23fbe71cfe83db7046cf93b0965cac722"
+    },
+    {
+      "path": "cain/substrate/cain_sentinel_api.py",
+      "sha256": "88829a9d9fa5edc75a1fce1540631016a1797bc1c5b53c8fe519012dac1953ce"
+    },
+    {
+      "path": "cain/substrate/cain_simulation.py",
+      "sha256": "951dd6fb0839a77081ceaa3a7fd7011f77b45e02411d71e9343a4b65e34a5739"
+    },
+    {
+      "path": "cain/substrate/cain_skills.py",
+      "sha256": "22d18eb223f2af77cb17b8aa0d95e14a16883167208a4f5941d90fbd66c25715"
+    },
+    {
+      "path": "cain/substrate/cain_skills_api.py",
+      "sha256": "11c62ae3afc811ac41a2a52623c0f805cd5a535448d0654e11aee99940f02861"
+    },
+    {
+      "path": "cain/substrate/cain_sovereign_api.py",
+      "sha256": "75857f185194a75c56da1a9bf3c6cdaf9dc4bdae1fbc2969dab1221847c8a489"
+    },
+    {
+      "path": "cain/substrate/cain_sovereign_enforcement.py",
+      "sha256": "482b2d410d31883a44809e5095d89afd35bd9bf98ac4b438b77128cab106441d"
+    },
+    {
+      "path": "cain/substrate/cain_split_brain.py",
+      "sha256": "4573715ece7551463cb98b072700423c6a2f422c67cba0036758251e219bd1ee"
+    },
+    {
+      "path": "cain/substrate/cain_state_reconstruction.py",
+      "sha256": "d9659b7ea2ad605bc13d4a759ac7c9dac882b9608f0352ab41c5c61035e3e91c"
+    },
+    {
+      "path": "cain/substrate/cain_substrate_self_quarantine.py",
+      "sha256": "e70eee57e549fcea45ff659e5a11dac1faa3b981f35db6fc598ced587f36bf12"
+    },
+    {
+      "path": "cain/substrate/cain_time_travel.py",
+      "sha256": "a28f69e6bba0cb9b7ea34c91b6f2b07155539fd07b949d2a5fdae4bf64ee1782"
+    },
+    {
+      "path": "cain/substrate/cain_trace.py",
+      "sha256": "e911fa0ed458cbab36174ebd6182fe4ad06f77456fcc4de8bd3b996522657802"
+    },
+    {
+      "path": "cain/substrate/cain_trace_api.py",
+      "sha256": "798e668d53032db33cbccf9f21fb07f681ca93ed464e09e388ee0d3c3d9fdd34"
+    },
+    {
+      "path": "cain/substrate/cain_trajectory_engine.py",
+      "sha256": "bd63a8e491f5694ba3021a87ce14602960ed4f27980d4c8753552eefdbfc4795"
+    },
+    {
+      "path": "cain/substrate/cain_trajectory_model.py",
+      "sha256": "8e8996b92f4f1e0510d1f74223cb81c5a3c04696fa54ac8d3f0883d334daf14e"
+    },
+    {
+      "path": "cain/substrate/cain_transparency.py",
+      "sha256": "e9a932b62722f173dc45d33e39bccb8680bdd331a438c8d9993bd954429a2a82"
+    },
+    {
+      "path": "cain/substrate/cain_trifecta_monopoly.py",
+      "sha256": "4b4ed7a85c7125bf35fee01377f4089bd6e8d81a38407997e79c1a3cdc65f134"
+    },
+    {
+      "path": "cain/substrate/cain_trust_budget.py",
+      "sha256": "a08bf3cc66b1322e646dd0c244bca9f6f3f70225d64e29ab194fb579dff87a5e"
+    },
+    {
+      "path": "cain/substrate/cain_trust_budget_v2.py",
+      "sha256": "c09d84ad70053dc3feeed7575ea2aeac142627ae0fd549047789dfddb2b4d90d"
+    },
+    {
+      "path": "cain/substrate/cain_trust_composition.py",
+      "sha256": "e38bc07277ae22cf72df5087b2b04d730b39c18cf261e122eabdfdf9c4389648"
+    },
+    {
+      "path": "cain/substrate/cain_trust_dependency.py",
+      "sha256": "482bd492ffb7bfd9c940dd1b8a3a33381cc43b1b272a34302f91d1708f872931"
+    },
+    {
+      "path": "cain/substrate/cain_trust_drift.py",
+      "sha256": "143140d1b7ed2bfd9dbd3a1aa5c2b46fb0fc4a781db66f88d2320557b342fc2e"
+    },
+    {
+      "path": "cain/substrate/cain_trust_envelope.py",
+      "sha256": "3afd76af1d5f98aadbd5163611f1c772d254cf89d2a19929837d86dfa9c08cef"
+    },
+    {
+      "path": "cain/substrate/cain_trust_gate.py",
+      "sha256": "04ab771a7b3a1077655e37f6007ea32f6255ad76c6f3cbeb3d50bd7fcf9dea0b"
+    },
+    {
+      "path": "cain/substrate/cain_trust_graph.py",
+      "sha256": "6a552f07ee6329d2ace20318f0e05a2ad6028174ea233e190771a7827e45d25b"
+    },
+    {
+      "path": "cain/substrate/cain_trust_kernel.py",
+      "sha256": "0b28d71f4e56d18c7cc405a15fdb3a89816ab964d32bb457e348e63f8790a2f8"
+    },
+    {
+      "path": "cain/substrate/cain_trust_kernel_api.py",
+      "sha256": "3d1a078a8e6446913cd7241aaa94b9dd14ddb384195c8a78a7682a2ec3111e22"
+    },
+    {
+      "path": "cain/substrate/cain_trust_provenance.py",
+      "sha256": "c66137c9cd9e3ca8efad409008c3358390b3356c0de67849dd6c19649d596402"
+    },
+    {
+      "path": "cain/substrate/cain_trust_state_machine.py",
+      "sha256": "73af9710c5e71a304ed954956b7bc5beb83eee843415848db5d950d15a29a4ce"
+    },
+    {
+      "path": "cain/substrate/cain_trust_uncertainty.py",
+      "sha256": "5a3d911635161838698bae8d58954fd7b8dd071c161985a00b56e9b91b55291e"
+    },
+    {
+      "path": "cain/substrate/cain_trust_vector.py",
+      "sha256": "ac0589e3507b8c328ee7c872452f5f4e7bdcf591fecbbe00ff1d20ec9fad6dd8"
+    },
+    {
+      "path": "cain/substrate/cain_unified_runtime.py",
+      "sha256": "2a71099fe2b917ce428e5939a062f4bfed7fb0d8899619c189f1790399f2361e"
+    },
+    {
+      "path": "cain/substrate/cain_universal_wrapper.py",
+      "sha256": "90a1191bc7a842661c90626313d63b030f8d71b6c1b78675f8531a335fdea25d"
+    },
+    {
+      "path": "cain/substrate/cain_wasmtime.py",
+      "sha256": "1c9f3649f5aeb2d29879e59e75e9b5b987b94f8976df64b0a20797055fe4f84c"
+    },
+    {
+      "path": "cain/substrate/cain_worm.py",
+      "sha256": "f9cf4c9d91ad10cebe92f3cf3a6d7e9585318aa5e522c0d7a731bb0f475e855f"
+    },
+    {
+      "path": "cain/substrate/canonical.py",
+      "sha256": "694c710086a6f5823e727084a1d25dcb6fcd76e53804e350b56723b19ed9d43d"
+    },
+    {
+      "path": "cain/substrate/chain_utils.py",
+      "sha256": "f628e3d7652ffb6f396884aa5668a4f33f5ac6da2b22828244efeaae01a952aa"
+    },
+    {
+      "path": "cain/substrate/changelog_generator.py",
+      "sha256": "f38b181ab9c8663ac708162492c3c8eb719dad6ec0c480863fd00c15481a4a9a"
+    },
+    {
+      "path": "cain/substrate/cluster_api.py",
+      "sha256": "04b67cc060c4a95fc14f456c68bcdf8bf400e0faea230b71a8fb014f89c18e89"
+    },
+    {
+      "path": "cain/substrate/company.py",
+      "sha256": "ef995b2cd887f34e2591aa50f926d92455d9b23a0c1a94f22d8a80ffc9fff7ae"
+    },
+    {
+      "path": "cain/substrate/containment.py",
+      "sha256": "0fc818c7ce8b67e15352c9547bfe209f20c0d45673683ef6f7e6d26d72903047"
+    },
+    {
+      "path": "cain/substrate/counters.py",
+      "sha256": "ccc08a4f277a9faffaa79dd0b706154669ed4896a79d07101a78e4f27f98498a"
+    },
+    {
+      "path": "cain/substrate/demo_requests.py",
+      "sha256": "b2f2d18070fc72018e893af2b00468e196886469b4a9916cb5772fa7492d0192"
+    },
+    {
+      "path": "cain/substrate/devx.py",
+      "sha256": "692e4b003fe877001c77dbd2163caf9133469e863fe686a5742aa7f76552d972"
+    },
+    {
+      "path": "cain/substrate/events.py",
+      "sha256": "be5947a84438474e889b1427ffbfcc9314933df2a53d8b478d0f0f73dc82bdbb"
+    },
+    {
+      "path": "cain/substrate/evidence_store.py",
+      "sha256": "c00d559b296199ed8d2ee1266800be5645055eeb1ec25915afcd72d76777dbe2"
+    },
+    {
+      "path": "cain/substrate/fabric.py",
+      "sha256": "5fa0992c1f647c481972ad5266024c84dd885cbf759ca76214905201193e500c"
+    },
+    {
+      "path": "cain/substrate/fabric_control_plane.py",
+      "sha256": "8c000660ba2ed2b93bd7ab36aac678b7c46c885f28d8e342106153237034ccf5"
+    },
+    {
+      "path": "cain/substrate/generate_audit_index.py",
+      "sha256": "0032ea67d2619cc549b6ea8faa79671f3f872590f820e1f8fce1df7e2c0f4759"
+    },
+    {
+      "path": "cain/substrate/governance_runtime.py",
+      "sha256": "370adb7fbe083a8ded6c361727fc118e0f05beb246399e5050d5a8abb9f7cd4b"
+    },
+    {
+      "path": "cain/substrate/governance_snapshot.py",
+      "sha256": "ff0bc0c029079598f2ad296c2e13aeb52e9f55ceee5516fd7eca40fca3b287f7"
+    },
+    {
+      "path": "cain/substrate/identity_api.py",
+      "sha256": "6c8cfe3071aaf1a4888616ac4bb20aea011589c2fa2a125df1b782e1df5a4a5e"
+    },
+    {
+      "path": "cain/substrate/identity_engine.py",
+      "sha256": "bc568f145dfc486d9082d5feee8a4e5724a22fa5069c8ca7e229bd6d96d2faa7"
+    },
+    {
+      "path": "cain/substrate/identity_integration.py",
+      "sha256": "9e62a78d2e43594a82bc86371bde59356b23c60ca61ccc0ab16e0c2bb94540ee"
+    },
+    {
+      "path": "cain/substrate/main.py",
+      "sha256": "0122840acf7da5f9de2c77814292e6b56d721d2147a4a0c2be332461301e6420"
+    },
+    {
+      "path": "cain/substrate/mcp_runtime.py",
+      "sha256": "a737b122c7b1996391e681acb9bde5b95eda07fe99f0a2477f11bcae9d906fd7"
+    },
+    {
+      "path": "cain/substrate/onboarding.py",
+      "sha256": "bd0854fde02cfd0879b5105a851a683cb14d11c70c98da4d640700a6fd18f0c4"
+    },
+    {
+      "path": "cain/substrate/pages.py",
+      "sha256": "fbd4904b31b5ffbf691c26cd6faeac483b533127c5c073208ba3228c5195613d"
+    },
+    {
+      "path": "cain/substrate/policy_ops.py",
+      "sha256": "5960503dc91e93b28c054945b820fb499560f81fff71a3ee60988ca2be98c17d"
+    },
+    {
+      "path": "cain/substrate/portal.py",
+      "sha256": "86bb1c9ab46654b84c0d925861e5aee7b5b12b50f5ea495b9faa1e439759c9a4"
+    },
+    {
+      "path": "cain/substrate/pricing.py",
+      "sha256": "98885b7f982bdc55e2505af6039d478cf9ac0a57a27981fcb70a9cedbb386832"
+    },
+    {
+      "path": "cain/substrate/production_impact_test.py",
+      "sha256": "7753fede7a8d893045890b00e251cc7394e361bcfe9f17ded90243f0218b0330"
+    },
+    {
+      "path": "cain/substrate/production_resilience_test.py",
+      "sha256": "e174ffd7d54c8dc010bd160ff8d4af4467365b13235050263e4012973d4d9746"
+    },
+    {
+      "path": "cain/substrate/production_sentinel_test.py",
+      "sha256": "7b7a635d025cfa2c3afc146c20737c74a9fc41f0b0b49e43f040f3bc96485414"
+    },
+    {
+      "path": "cain/substrate/proof.py",
+      "sha256": "51e9833d1703696b7f80d18bc9ab54545b26b93c31f89319d6b1bd5c9221ca91"
+    },
+    {
+      "path": "cain/substrate/proof_api.py",
+      "sha256": "68cbeda1e2ee24976d9393c3c553e83d1aa052cfe87e8f34160236f80eb568a4"
+    },
+    {
+      "path": "cain/substrate/ratelimit.py",
+      "sha256": "e8830719f85309bab648defaa5683da4d287e27e037e8409e573fb8abd16bc82"
+    },
+    {
+      "path": "cain/substrate/registry.py",
+      "sha256": "3243be50c0a60ddeca8b6d8c1cd6a3436ffbff76db267cb5c4f61675b4f62596"
+    },
+    {
+      "path": "cain/substrate/resilience_controller.py",
+      "sha256": "3a81286fe09b9e6b1451621787bcbc1d5d85fa4c63e94bc89cfbb826a2c6bf0c"
+    },
+    {
+      "path": "cain/substrate/runtime_engine.py",
+      "sha256": "4c25295f052c0b4355f824762e85c46d34d426cf803e91fc714ccac4bced1e3c"
+    },
+    {
+      "path": "cain/substrate/runtime_policies.py",
+      "sha256": "08af023279801f7e0ab5d77ea61a8a0cd1b15af03131c409d7dc58a16c925498"
+    },
+    {
+      "path": "cain/substrate/security_context.py",
+      "sha256": "787ac696720cfa0737db6b4ac9e943323682878a6989728b41554d75e954e9ca"
+    },
+    {
+      "path": "cain/substrate/security_context_api.py",
+      "sha256": "a9231919d7a110359e1986bdf9f02baf3c98463778e7fc8e8b90f6f131f49e05"
+    },
+    {
+      "path": "cain/substrate/security_engine.py",
+      "sha256": "acfc8fae792a642f55e34a32f4668e366a72d54fbb8e9dad3469aee60b43a41a"
+    },
+    {
+      "path": "cain/substrate/security_integration.py",
+      "sha256": "baa071805e277ad5e999c13ec875e3b258201fd943e2bf919ac39747c380e49d"
+    },
+    {
+      "path": "cain/substrate/seed_48h_changelog.py",
+      "sha256": "c9fe14ee5a0c165192ff122e8d7cc5e49092f44be523722c80ec1c239cef077c"
+    },
+    {
+      "path": "cain/substrate/team.py",
+      "sha256": "e52f1b277e4bedc694a46375238b95a34bcf2c45bc64932f7bb96fe608652244"
+    },
+    {
+      "path": "cain/substrate/test_acceptance_final.py",
+      "sha256": "b460b3a58b32a0d48a5101865e66938ec17477b79489e95828b4bf1a9ff0dc2f"
+    },
+    {
+      "path": "cain/substrate/test_agent_runtime.py",
+      "sha256": "16a51b3f79fa0876e000fdfcd6b7e016493fb8c0fd4541f0e75371444f2dd9c1"
+    },
+    {
+      "path": "cain/substrate/test_attack_suite.py",
+      "sha256": "25e8bb9cedb8025a5824eebbcef4c7d794243cf8d47f0fe08fe5a1594a70d52a"
+    },
+    {
+      "path": "cain/substrate/test_cain_eval.py",
+      "sha256": "cc8c5e38e48e8aaa1717262b0dfe4e4791826dd620c7e1081fb2ae581d41e256"
+    },
+    {
+      "path": "cain/substrate/test_cain_impact.py",
+      "sha256": "9d06664d87fdb03c0d17100fd33cc766d4b1fc0e5106d344d17312fdf6d99333"
+    },
+    {
+      "path": "cain/substrate/test_cain_private_production.py",
+      "sha256": "e89a3907974891f9ab3453ac0211f866b3afc962f2f96a680aecfa44f32295c0"
+    },
+    {
+      "path": "cain/substrate/test_cain_private_security.py",
+      "sha256": "d603f9492f22876956c0ffec9753d8bb45ee0495f295a66e46acd907e27af4db"
+    },
+    {
+      "path": "cain/substrate/test_capability_security.py",
+      "sha256": "29873ffdbc7d70ef2071f6e30c5b3e393585b41d9efe204cc634a4485ca91850"
+    },
+    {
+      "path": "cain/substrate/test_counterfactual_security.py",
+      "sha256": "137aa4b6c3a68281f3672483d0d8d8e8b66d12a17cae20f5d29279b28379c1b9"
+    },
+    {
+      "path": "cain/substrate/test_security_attacks.py",
+      "sha256": "a4f748505a4a8484212905b6f223d885dbe65e4dc9dd37203db6db59a7cb2b57"
+    },
+    {
+      "path": "cain/substrate/test_security_regression.py",
+      "sha256": "c0445944277921d9f448bebcb6f467998accc3423dd2ad2a5236b1367441ab9d"
+    },
+    {
+      "path": "cain/substrate/test_trace_conformance.py",
+      "sha256": "d86d1abc2450bafb231143bbf54c10ff562c19ccc198c0852761f3b319877416"
+    },
+    {
+      "path": "cain/substrate/test_trajectory_conformance.py",
+      "sha256": "94373c3109b8ec86e994f1a3b0f20ae525a67fe468d4df8d7345d95bbf39c53c"
+    },
+    {
+      "path": "cain/substrate/test_validated_trust_runtime.py",
+      "sha256": "a6e042cf08ab71157ded850146b499e2994bfa5d3cc18bd3805649a7efec7515"
+    },
+    {
+      "path": "cain/substrate/tool_rules.py",
+      "sha256": "3b028268e10d81a180303b6fd241a8ea736cb880cd0f27558bcaaa69ff8ac34d"
+    },
+    {
+      "path": "cain/substrate/trajectory_api.py",
+      "sha256": "517025983c34aaeed63eea22f434a7a1003b4ee88c8be8f25d4776e8dc603b0b"
+    },
+    {
+      "path": "cain/substrate/trajectory_benchmark.py",
+      "sha256": "8bf5b3426530030476dacae049ef9d3acd7939296460659c9dfd779d96945546"
+    },
+    {
+      "path": "cain/substrate/trajectory_enforcement.py",
+      "sha256": "c1058f79206f1c2a917ee7200424b5d5182729ad89ba0f11424102fb05381bf2"
+    },
+    {
+      "path": "cain/substrate/trajectory_observer.py",
+      "sha256": "459550435c8531b3ecdb82230dd3dbe3b37c8f6c2b0de21e2d9b6efa6f895423"
+    },
+    {
+      "path": "cain/substrate/trust_graph.py",
+      "sha256": "79e5fe3942c2c338eb042c33f768b9b5faba8dc35efff25346a5475150f8b584"
+    },
+    {
+      "path": "cain/substrate/trust_graph_api.py",
+      "sha256": "541a56ef6bbe9f2045104597008023af69d45a92d0ce4dd4d9700c85d466a5b5"
+    },
+    {
+      "path": "cain/substrate/trust_state.py",
+      "sha256": "7f44b50a5c7cf233cc7d97797fae4d3bb143a0c76961e342bdd9b7b788c5c14b"
+    },
+    {
+      "path": "cain/substrate/webhooks.py",
+      "sha256": "3e0c8e4a42662548bdd5f24f16f4f68299f94edaa1ec8d3179b30c07e72c624a"
+    },
+    {
+      "path": "cain/substrate/workspaces.py",
+      "sha256": "f5da22d4e452ae72176e0e01b1d7e6cc169b157a18fbc08dbfa96b73a0c6edb9"
+    },
+    {
+      "path": "cain/telemetry.py",
+      "sha256": "f3a4b8ac2a5a30f736f876cab626e44628092d104b0c688bb6b4598cfe8d5741"
+    },
+    {
+      "path": "cain/tool_metadata_guard.py",
+      "sha256": "7acdc642fcfe80d89f2dfabedbe2f473cefa7f5dc52283116e5adff70f64de6b"
+    },
+    {
+      "path": "cain/universal_wrapper.py",
+      "sha256": "90a1191bc7a842661c90626313d63b030f8d71b6c1b78675f8531a335fdea25d"
+    },
+    {
+      "path": "cain/worm_export.py",
+      "sha256": "dc16d48268d13b56a67d4a2c9b1f380462ad92554c90b38fd1bf9c99286b2a1c"
+    },
+    {
+      "path": "cain/wrap.py",
+      "sha256": "22b118227b86bd59a4c3dc0f17e7d25ae256cb0088a5b60e5e8d58509129e116"
+    },
+    {
+      "path": "cain45/__init__.py",
+      "sha256": "f49aeb53bd8c10bffba6a9b7477c62d5ec5c7189b65ee6dc6d8bfa9f77c1e616"
+    },
+    {
+      "path": "cain45/authoritative_state.py",
+      "sha256": "0e8551ad7e66eb95b8dd75072972e051bed4e3a3eb68c988698e6435c99b6eb4"
+    },
+    {
+      "path": "cain45/authority.py",
+      "sha256": "886bd7ced176043546681626d9677e6964af7bbafc769cc48d2020b1834cf9f8"
+    },
+    {
+      "path": "cain45/canon.py",
+      "sha256": "50f3134f85d36cfade939ef96482450dcfeed3c0dbdebc4a2bfebceef9e21541"
+    },
+    {
+      "path": "cain45/confine.py",
+      "sha256": "92cf015bdd08d9000276f6f15e82242857f71017f5a3f4b0e129eadd4bca119d"
+    },
+    {
+      "path": "cain45/consensus.py",
+      "sha256": "3668b13aad84441ecdf6878c49cc95c4bdb9f55917c5c270fc0def6a5dba5257"
+    },
+    {
+      "path": "cain45/economics.py",
+      "sha256": "53a0d2fa1510851c945ea447054d82c6fedde8757455821aec2880265bddc960"
+    },
+    {
+      "path": "cain45/evidence.py",
+      "sha256": "b055d8e4487cc0d535f9678234facb81445cf710999a90061773d6dc1d191a81"
+    },
+    {
+      "path": "cain45/governance.py",
+      "sha256": "45cd23b93f43b258677369762d80496b0b75eb3d7883b5619c51ec34f22d6fac"
+    },
+    {
+      "path": "cain45/hypervisor.py",
+      "sha256": "b184311ab8d82ae88262f4380818356bead241a851549cac8e33c62307b82ca0"
+    },
+    {
+      "path": "cain45/identity.py",
+      "sha256": "d979847b0ed75c2d4e14f77e621ce77fa834845988211bf2a5045e08e9b663ae"
+    },
+    {
+      "path": "cain45/l5/__init__.py",
+      "sha256": "1cc5e361d5a7e8cb803ebd951a131d06488a6d921ebb01a9509476aa5c66a80e"
+    },
+    {
+      "path": "cain45/l5/adaptive_governance.py",
+      "sha256": "b93f213aacd4e7968359b0b5cc7277aa8beb10e3f2b771d9f43831dd5c0b8d67"
+    },
+    {
+      "path": "cain45/l5/adaptive_reference.py",
+      "sha256": "81d59ea50d99bfc7ac85f515a6659e8d5f4ad979c3be2ed7cd600c6e06158fc5"
+    },
+    {
+      "path": "cain45/l5/agent_identity.py",
+      "sha256": "12ca0ebd9fe724ef55c760eb19d54311d6da1d11c4930de118ced44c47259c02"
+    },
+    {
+      "path": "cain45/l5/authority.py",
+      "sha256": "327b9f489a9a42d4fa92008bdffe77655c9a058f8fcd0e3d0f5ff389cced740e"
+    },
+    {
+      "path": "cain45/l5/authority_fabric.py",
+      "sha256": "29fcfa1dfd018d6300c8fb92bdbc9ff38b1276ce6f291b6bf85f04d78fd4818b"
+    },
+    {
+      "path": "cain45/l5/autonomy.py",
+      "sha256": "cdc29c399d668c94b0c136e4bb71b9b7811e722f4ff5ee285f06e9d64dfdb46a"
+    },
+    {
+      "path": "cain45/l5/autonomy_evidence.py",
+      "sha256": "e0dbf30631c276c32c4258bebc257b881e1cf2d3f1799df0f785f117a94d04ad"
+    },
+    {
+      "path": "cain45/l5/autonomy_state.py",
+      "sha256": "ef8aa8e1411cd7dbff171b41d06cb81f6729ce572647bf51da42248251cd0f54"
+    },
+    {
+      "path": "cain45/l5/boundary.py",
+      "sha256": "3c5cdc5875b0a28a9c8b9a95ed092ab8e61c8a6c1a997a8b5679a4f3af812bab"
+    },
+    {
+      "path": "cain45/l5/caller_auth.py",
+      "sha256": "d843b1ff6ebfd4bbf6d016cbce13621656dc96e94abcac562b57dd15cbe3a9b6"
+    },
+    {
+      "path": "cain45/l5/capability.py",
+      "sha256": "7ddfefe8bb5dbb264af5d50a5c913c2e8f157784310931e2a535a1b030d5a959"
+    },
+    {
+      "path": "cain45/l5/causal_world.py",
+      "sha256": "40e9dad9d6778cbf1e1d3af50bcf4fb6c3310b65461622979e2abe1fe3862e07"
+    },
+    {
+      "path": "cain45/l5/certificate.py",
+      "sha256": "881c4d8cb1bd4cca8161547315657e6ffa140f0508dbf6dbd8e81c5d00fde2ac"
+    },
+    {
+      "path": "cain45/l5/cognitive_runtime.py",
+      "sha256": "df8e06c35e96efbdd8133228d1bfd39f76b0df96a38bb3474deafb6d321f784a"
+    },
+    {
+      "path": "cain45/l5/collective.py",
+      "sha256": "66a8f836e62749525b4c0f051df3d550d31e753d9041f42f31fefc563e97e20a"
+    },
+    {
+      "path": "cain45/l5/collective_fabric.py",
+      "sha256": "e684a3dfbb7db45ea3074a2560f7f3992503faba51aa53f6d86625d0df0afec5"
+    },
+    {
+      "path": "cain45/l5/consequence_governance.py",
+      "sha256": "175a7ead84aafa96a15764b822ce971dd487a49e141b63c2e90411e3b1ca4503"
+    },
+    {
+      "path": "cain45/l5/decision.py",
+      "sha256": "7a5d963b93fbba0d3ddc4981679c0caaccdbe566c5d724397bd7a2a4d0aad903"
+    },
+    {
+      "path": "cain45/l5/discovery_evidence.py",
+      "sha256": "3029a8846256f9f63f610d20081edc1b44db5245e458533464a29ffd0a19f4a2"
+    },
+    {
+      "path": "cain45/l5/discovery_fabric.py",
+      "sha256": "0670baf5857cab458bdd9dcb658f8ad81a2df27567aec612e31ba9674757d429"
+    },
+    {
+      "path": "cain45/l5/governance.py",
+      "sha256": "0d7f8942c000d2d56dd90492e96715c7fd54b53687cb1ac2691b17c6a59e9b73"
+    },
+    {
+      "path": "cain45/l5/institution_evidence.py",
+      "sha256": "fdc2d00f33df587dc6b82b0e23e569711360364bd9f96d9b88c5c0a817633d2d"
+    },
+    {
+      "path": "cain45/l5/institution_fabric.py",
+      "sha256": "9e0863477eca21aa7b3c1942b90bc369a50add8d7e8388aa563b9253553f2e57"
+    },
+    {
+      "path": "cain45/l5/intent.py",
+      "sha256": "603b74f5b3f00148dd1e6c1a7afabde4f301d4b45ba20fdd1cf910056564097a"
+    },
+    {
+      "path": "cain45/l5/intent_governance.py",
+      "sha256": "e313de56cddebf7ceb52a428b917b5b88d8ad59107ac59f828a5afcdfb429800"
+    },
+    {
+      "path": "cain45/l5/invariants.py",
+      "sha256": "abbf09259a63c31fd4dfb895886307296df697f2fe2ff6905ba381e66eacd209"
+    },
+    {
+      "path": "cain45/l5/kernel.py",
+      "sha256": "e70cc8cd43d1a1f2a32f3aba7733298aea0cda19495676662091ec04d380b673"
+    },
+    {
+      "path": "cain45/l5/meta_evidence.py",
+      "sha256": "0072797bd96f62aa9591ebe4c4c024a875c028165f15249812b8893db115fa50"
+    },
+    {
+      "path": "cain45/l5/meta_fabric.py",
+      "sha256": "1025414aff281d80e808a9b88cf0d9253cb5f3a2fcd1c6124b1430e2d35db0cb"
+    },
+    {
+      "path": "cain45/l5/net_evidence.py",
+      "sha256": "a8c68b08d17c13baef87e781b43e42294e7845c614d3e5bc5e7d1944a05009b7"
+    },
+    {
+      "path": "cain45/l5/net_fabric.py",
+      "sha256": "2dba6a5e6661aab524f8db33fc76e614b4221088e8e28b040af6541be0fd22a5"
+    },
+    {
+      "path": "cain45/l5/passport.py",
+      "sha256": "f73bbb438a86e2ad7d267d4f3b7bb12d83c245c81e64ba6c8eca6821905302d3"
+    },
+    {
+      "path": "cain45/l5/perception.py",
+      "sha256": "f58472148a85fba0877620c44589d539e3e79a0030e273799348bff6f838efc3"
+    },
+    {
+      "path": "cain45/l5/spatial_autonomy.py",
+      "sha256": "3cfb6f2ae8acda2c7ad3b7b2b2ae92f58c4153e2b812a5bf5a866679e5f63880"
+    },
+    {
+      "path": "cain45/l5/spatial_physical.py",
+      "sha256": "9228c9512bf48f7c8e3203811371ea091323bd0c93ee405a85e4f66bf84a8dce"
+    },
+    {
+      "path": "cain45/l5/system_governance.py",
+      "sha256": "39117719c24ab5b626df2a6f759a1040969f92617c22ca099807d99ba0814801"
+    },
+    {
+      "path": "cain45/l5/system_reference.py",
+      "sha256": "dd6f40a541e0430e249b5bb4667155c6b148794f92198cf4afa831ddc298b090"
+    },
+    {
+      "path": "cain45/l5/trajectory_governance.py",
+      "sha256": "bf85c38276e0f01c4c2e4befdff745a720d3e2d9443c0838e7cb108db1cb419e"
+    },
+    {
+      "path": "cain45/l5/world_state.py",
+      "sha256": "9d03e69030fc26b5d97b0346b935325032671304478afdfa9e61ba596601e574"
+    },
+    {
+      "path": "cain45/memory.py",
+      "sha256": "97169206d5b2180afee2a4a71ced78df63a13dd1664eb9bf5a4006148fd7ff22"
+    },
+    {
+      "path": "cain45/stopping.py",
+      "sha256": "63a7aa713121d57fd4864b33c4fc2176c0f1163842860ccdccaf0a3df22bb030"
+    },
+    {
+      "path": "cain45/swarm.py",
+      "sha256": "6aecf0b2f50a3c688aa188e43063c20374a10a7e288ade77276a890f0d7ef92c"
+    },
+    {
+      "path": "cain45/tooling.py",
+      "sha256": "c178e09f26e578837938d1fd7959a87d6e7709de76ed8159f16234f78777dacf"
+    },
+    {
+      "path": "cain45/trajectory.py",
+      "sha256": "61a53977e621ced733ffa6a7298612448db57177d32886815722803da280776b"
+    },
+    {
+      "path": "cain45/world_model.py",
+      "sha256": "6a21df3760354eb0a6c1af59b8bb200ef23cdd449899cd6337bdbfe6dac5394c"
+    },
+    {
+      "path": "cain45/zod.py",
+      "sha256": "ffb5495058133e17e5259fc025349c9d3c800c6e2683ff7d472a4473d3677117"
+    }
+  ]
+}

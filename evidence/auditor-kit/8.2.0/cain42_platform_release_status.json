@@ -1,0 +1,78 @@
+{
+ "schema": "cain42.platform_release_status.v1",
+ "evaluated_at_utc": "2026-10-11T15:32:08Z",
+ "source": "EVIDENCE/platform_release_gates.json inside the signed kit (output of scripts/ironclad/release_gate_engine.py)",
+ "snapshot_captured_at_utc": "2026-10-11T15:12:28Z",
+ "engine_commit_short": "5699602c",
+ "kit_source_commit": "9684fef3d787074452d2a46a33328a8c61ffe396",
+ "platform_version": "none: the platform has no authoritative version identifier; identified by commit only",
+ "overall_gate_status": "RELEASE_GATE_BLOCKED",
+ "production_ready": false,
+ "gates": [
+  {
+   "id": "GATE-1",
+   "name": "Byzantine Fault Tolerant Consensus Quorum Liveness & Safety",
+   "status": "PASSED_TESTED_SCOPE",
+   "blocking_reasons": []
+  },
+  {
+   "id": "GATE-2",
+   "name": "Multi-Region Geographic Isolation & Multi-Provider Resilience",
+   "status": "BLOCKED",
+   "blocking_reasons": [
+    "cain-mr-01: replicas share host(s) ['vultr-lax-1']; losing one of them stops the quorum (2026-10-11T15:12:45Z).",
+    "cain-mr-01: all replicas on one provider ['vultr']; fails multi-provider diversity (2026-10-11T15:12:45Z).",
+    "cain-mr-02: all replicas on one provider ['vultr']; fails multi-provider diversity (2026-10-11T15:12:45Z).",
+    "Multi-cloud deployment templates (AWS, GCP, Azure, Vultr in multicloud_mesh.tf) remain unprovisioned due to absence of cloud provider credentials in environment."
+   ]
+  },
+  {
+   "id": "GATE-3",
+   "name": "Transparent Non-Bypassable Execution Enforcement",
+   "status": "PASSED_TESTED_SCOPE",
+   "blocking_reasons": []
+  },
+  {
+   "id": "GATE-4",
+   "name": "Ephemeral Action Capability Tokens & Anti-Replay",
+   "status": "PASSED_TESTED_SCOPE",
+   "blocking_reasons": []
+  },
+  {
+   "id": "GATE-5",
+   "name": "RFC 6962 Merkle Proof Integrity & WORM Audit Storage",
+   "status": "PASSED_TESTED_SCOPE",
+   "blocking_reasons": []
+  },
+  {
+   "id": "GATE-6",
+   "name": "Independent Clean-Room Reproducibility & Third-Party Audit",
+   "status": "BLOCKED",
+   "blocking_reasons": [
+    "Absence of signed third-party attestation in verification/reports/THIRD_PARTY_ATTESTATION.json",
+    "Self-attestation by authors, founders, or automated agents is strictly prohibited by CAIN doctrine"
+   ]
+  },
+  {
+   "id": "GATE-7",
+   "name": "Public Truth & Documentation Parity",
+   "status": "PASSED_TESTED_SCOPE",
+   "blocking_reasons": []
+  }
+ ],
+ "blockers": [
+  "GATE-2: cain-mr-01: replicas share host(s) ['vultr-lax-1']; losing one of them stops the quorum (2026-10-11T15:12:45Z).",
+  "GATE-2: cain-mr-01: all replicas on one provider ['vultr']; fails multi-provider diversity (2026-10-11T15:12:45Z).",
+  "GATE-2: cain-mr-02: all replicas on one provider ['vultr']; fails multi-provider diversity (2026-10-11T15:12:45Z).",
+  "GATE-2: Multi-cloud deployment templates (AWS, GCP, Azure, Vultr in multicloud_mesh.tf) remain unprovisioned due to absence of cloud provider credentials in environment.",
+  "GATE-6: Absence of signed third-party attestation in verification/reports/THIRD_PARTY_ATTESTATION.json",
+  "GATE-6: Self-attestation by authors, founders, or automated agents is strictly prohibited by CAIN doctrine"
+ ],
+ "independent_failure_domains": "NOT_MET (GATE-2: single provider)",
+ "external_review": "PENDING_EXTERNAL_REVIEW (GATE-6)",
+ "what_clears_blockers": {
+  "GATE-2": "validators on >=2 (preferably 3) independent providers with separate accounts/admins, host-generated keys, and an independently observed cross-provider fault soak",
+  "GATE-6": "an engaged independent security firm executes the audit and publishes a signed independent_review_record under its own key"
+ },
+ "derived_from_kit_status": false
+}

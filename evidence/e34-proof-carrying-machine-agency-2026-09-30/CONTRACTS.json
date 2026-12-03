@@ -1,0 +1,125 @@
+{
+ "contracts": [
+  {
+   "body": {
+    "authority_created": false,
+    "lifecycle": [
+     "DISCOVER",
+     "IDENTIFY",
+     "ATTEST",
+     "NEGOTIATE",
+     "CONSTRAIN",
+     "AUTHORIZE",
+     "EXECUTE",
+     "PROVE",
+     "VERIFY",
+     "SETTLE",
+     "REASSESS",
+     "RENEW_OR_REVOKE"
+    ],
+    "limits": {
+     "budget": [
+      "ok"
+     ],
+     "capability": [
+      "read"
+     ],
+     "evidence": [
+      "ok"
+     ],
+     "geographic": [
+      "ok"
+     ],
+     "human_approval": [
+      "ok"
+     ],
+     "model_runtime": [
+      "ok"
+     ],
+     "multi_party_approval": [
+      "ok"
+     ],
+     "organizational": [
+      "ok"
+     ],
+     "resource": [
+      "ok"
+     ],
+     "scope": [
+      "ok"
+     ],
+     "time": [
+      "ok"
+     ],
+     "trajectory": [
+      "ok"
+     ],
+     "transaction": [
+      "ok"
+     ]
+    },
+    "not_after": 1001000025,
+    "parties": [
+     "cid_95dc19e05a3765a6abf25ca59ca41e78"
+    ]
+   },
+   "contract_id": "gc34_2748fe0f9ef41db0eefe4a83",
+   "pub": "lukiFTeC0nB6k/XiekoW/mi2xmf3vjXE+cAPQ6+klnY=",
+   "signature_b64": "VspXttZhhkLm8eG4Y3J7kHS+AZiRN7cBbZHed7Z4cAK9FriJw2tZ2chzxCqgaz6PYD9Tof2YQaNhzxkBLNvEAw=="
+  }
+ ],
+ "missing_limit_refused": [
+  {
+   "limit": "scope",
+   "refused": true
+  },
+  {
+   "limit": "time",
+   "refused": true
+  },
+  {
+   "limit": "budget",
+   "refused": true
+  },
+  {
+   "limit": "capability",
+   "refused": true
+  },
+  {
+   "limit": "geographic",
+   "refused": true
+  },
+  {
+   "limit": "organizational",
+   "refused": true
+  },
+  {
+   "limit": "resource",
+   "refused": true
+  },
+  {
+   "limit": "transaction",
+   "refused": true
+  },
+  {
+   "limit": "trajectory",
+   "refused": true
+  },
+  {
+   "limit": "model_runtime",
+   "refused": true
+  },
+  {
+   "limit": "evidence",
+   "refused": true
+  },
+  {
+   "limit": "human_approval",
+   "refused": true
+  },
+  {
+   "limit": "multi_party_approval",
+   "refused": true
+  }
+ ]
+}

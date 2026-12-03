@@ -1,0 +1,179 @@
+{
+ "authority": "NONE",
+ "bench": {
+  "categories": {
+   "adversarial_misc": {
+    "held": 40,
+    "scenarios": 40,
+    "target": 30
+   },
+   "authority_laws": {
+    "held": 107,
+    "scenarios": 107,
+    "target": 100
+   },
+   "cross_domain": {
+    "held": 122,
+    "scenarios": 122,
+    "target": 100
+   },
+   "enforcement_binding": {
+    "held": 104,
+    "scenarios": 104,
+    "target": 100
+   },
+   "evidence_integrity": {
+    "held": 200,
+    "scenarios": 200,
+    "target": 100
+   },
+   "policy_portability": {
+    "held": 104,
+    "scenarios": 104,
+    "target": 100
+   },
+   "proof_lifecycle": {
+    "held": 132,
+    "scenarios": 132,
+    "target": 100
+   },
+   "proof_mutation": {
+    "held": 136,
+    "scenarios": 136,
+    "target": 100
+   },
+   "protocol_conformance": {
+    "held": 107,
+    "scenarios": 107,
+    "target": 100
+   },
+   "replay_revocation": {
+    "held": 117,
+    "scenarios": 117,
+    "target": 100
+   },
+   "verifier_disagreement": {
+    "held": 100,
+    "scenarios": 100,
+    "target": 100
+   }
+  },
+  "families": 100,
+  "held": 1269,
+  "scenarios": 1269
+ },
+ "build_seconds": 84.7,
+ "bundle": "e31-universal-proof-of-governance-2026-09-30",
+ "claims": [
+  {
+   "claim": "every allowed action run through the proof kernel yields a signed GovernanceProof bound to 16 action fields and to four independently signed or hash-chained artifacts (E30 UAR, E28 receipt, E25 receipt, E8 evidence entry); refusals yield signed failure proofs",
+   "evidence": [
+    "PROOF_EXAMPLES.json",
+    "TRUST_ANCHORS.json"
+   ],
+   "id": "C42-E31-PROOF",
+   "level": "TESTED"
+  },
+  {
+   "claim": "decision, authorization, enforcement, execution and outcome are verified separately from the artifacts; outcome stays UNKNOWN until a registered observer records the postcondition",
+   "evidence": [
+    "PROOF_EXAMPLES.json",
+    "END_TO_END.json"
+   ],
+   "id": "C42-E31-LAYERS",
+   "level": "TESTED"
+  },
+  {
+   "claim": "proofs are registered in an append-only RFC 6962 log with signed heads, inclusion and consistency proofs; revocation and supersession are log entries, never edits",
+   "evidence": [
+    "TRANSPARENCY_LOG.json"
+   ],
+   "id": "C42-E31-LOG",
+   "level": "TESTED"
+  },
+  {
+   "claim": "1269 of 1269 adversarial and conformance scenarios held; 252 of 252 invariants; mutation 12 of 12",
+   "evidence": [
+    "SECURITY_RESULTS.json",
+    "INVARIANTS.json",
+    "MUTATION_RESULTS.json"
+   ],
+   "id": "C42-E31-BENCH",
+   "level": "TESTED"
+  },
+  {
+   "claim": "a Python verifier with no CAIN imports and a TypeScript verifier re-check the published proofs; every entry in MALICIOUS_PROOFS.json is rejected",
+   "evidence": [
+    "verify_e31.py.txt",
+    "MALICIOUS_PROOFS.json",
+    "TYPESCRIPT_SDK_RESULTS.json"
+   ],
+   "id": "C42-E31-CLEANROOM",
+   "level": "TESTED"
+  },
+  {
+   "claim": "the reference agent reaches G8 on CAIN's internal G0-G8 profile (not an industry standard); coverage is reported per dimension and is not universal",
+   "evidence": [
+    "GOVERNANCE_OBJECTS.json"
+   ],
+   "id": "C42-E31-CONFORMANCE",
+   "level": "TESTED"
+  },
+  {
+   "claim": "synthetic in-process runs: 10 to 10,000 real agents, 1,000 and 10,000 real proofs, 100,000 proofs with real crypto over synthetic content, 1,000,000 log leaves hashing only",
+   "evidence": [
+    "SCALE_RESULTS.json"
+   ],
+   "id": "C42-E31-SCALE",
+   "level": "SIMULATED"
+  }
+ ],
+ "clean_room_verifier": {
+  "checks": 1676,
+  "passed": 1676,
+  "result": "INTACT"
+ },
+ "commit": "e0060118a0eedc87370f5e8a7d8957b331f1ae24",
+ "conformance": "G8",
+ "coverage_universal": false,
+ "end_to_end": {
+  "ok": true,
+  "steps": 27
+ },
+ "evidence_level": "TESTED",
+ "generated_at": "2026-09-30T15:28:03Z",
+ "invariants": {
+  "passed": 252,
+  "total": 252
+ },
+ "malicious_rejected_expected": 88,
+ "mutation": {
+  "killed": 12,
+  "mutants": 12,
+  "survived": []
+ },
+ "schema": "cain42.e31.evidence-bundle.v1",
+ "status": "PRE-PRODUCTION: TESTED library, not hosted, not externally reviewed",
+ "tests": {
+  "errors": 0,
+  "exit_code": 0,
+  "failed": 0,
+  "passed": 15,
+  "skipped": null
+ },
+ "threats_not_tested": [
+  "partition"
+ ],
+ "typescript_sdk": {
+  "checks": 9,
+  "language": "TypeScript",
+  "result": "INTACT",
+  "runtime": "node v22.22.1",
+  "schema": "cain42.e31.typescript-sdk.v1",
+  "tamper_problems": [
+   "proof[0]: e28",
+   "proof[0]: binding.policy_digest"
+  ],
+  "tamper_result": "BROKEN"
+ }
+}

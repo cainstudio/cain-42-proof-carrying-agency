@@ -1,0 +1,67 @@
+{
+ "CAIN Agent Passport": {
+  "customers": 0,
+  "pricing": null,
+  "status": "TECHNICAL FOUNDATION (not a product, not deployed)"
+ },
+ "CAIN Conformance": {
+  "customers": 0,
+  "pricing": null,
+  "status": "TECHNICAL FOUNDATION (not a product, not deployed)"
+ },
+ "CAIN Enterprise Verification": {
+  "customers": 0,
+  "pricing": null,
+  "status": "TECHNICAL FOUNDATION (not a product, not deployed)"
+ },
+ "CAIN Federation": {
+  "customers": 0,
+  "pricing": null,
+  "status": "TECHNICAL FOUNDATION (not a product, not deployed)"
+ },
+ "CAIN Governance Audit": {
+  "customers": 0,
+  "pricing": null,
+  "status": "TECHNICAL FOUNDATION (not a product, not deployed)"
+ },
+ "CAIN Governance Certificates": {
+  "customers": 0,
+  "pricing": null,
+  "status": "TECHNICAL FOUNDATION (not a product, not deployed)"
+ },
+ "CAIN Governance Evidence Cloud": {
+  "customers": 0,
+  "pricing": null,
+  "status": "TECHNICAL FOUNDATION (not a product, not deployed)"
+ },
+ "CAIN Governance Gateway": {
+  "customers": 0,
+  "pricing": null,
+  "status": "TECHNICAL FOUNDATION (not a product, not deployed)"
+ },
+ "CAIN Governance Receipts": {
+  "customers": 0,
+  "pricing": null,
+  "status": "TECHNICAL FOUNDATION (not a product, not deployed)"
+ },
+ "CAIN Governance SDK": {
+  "customers": 0,
+  "pricing": null,
+  "status": "TECHNICAL FOUNDATION (not a product, not deployed)"
+ },
+ "CAIN Proof API": {
+  "customers": 0,
+  "pricing": null,
+  "status": "TECHNICAL FOUNDATION (not a product, not deployed)"
+ },
+ "CAIN Trust Network": {
+  "customers": 0,
+  "pricing": null,
+  "status": "TECHNICAL FOUNDATION (not a product, not deployed)"
+ },
+ "CAIN Verify": {
+  "customers": 0,
+  "pricing": null,
+  "status": "TECHNICAL FOUNDATION (not a product, not deployed)"
+ }
+}

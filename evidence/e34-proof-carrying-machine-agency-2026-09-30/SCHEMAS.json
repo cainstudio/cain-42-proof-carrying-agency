@@ -1,0 +1,351 @@
+{
+ "conformance_profiles": [
+  "agent",
+  "model_runtime",
+  "tool",
+  "mcp_server",
+  "a2a_agent",
+  "gateway",
+  "sidecar",
+  "organization",
+  "transaction",
+  "physical_system",
+  "computer_use_runtime",
+  "research_agent",
+  "self_improving_agent"
+ ],
+ "coverage_classes": [
+  "ENFORCED",
+  "MONITORED",
+  "OBSERVED",
+  "PARTIALLY_ENFORCED",
+  "BYPASSABLE",
+  "UNCONTROLLED",
+  "UNKNOWN"
+ ],
+ "domains": {
+  "D_CERT": "CAIN42/E34-GOVERNANCE-CERTIFICATE/v1",
+  "D_CONTRACT": "CAIN42/E34-MACHINE-GOVERNANCE-CONTRACT/v1",
+  "D_CU": "CAIN42/E34-COMPUTER-USE-PROOF/v1",
+  "D_DELEGATION_CHAIN": "CAIN42/E34-DELEGATION-PROOF-CHAIN/v1",
+  "D_DENIAL": "CAIN42/E34-DENIAL-PROOF/v1",
+  "D_DISCLOSURE": "CAIN42/E34-SELECTIVE-DISCLOSURE-ROOT/v1",
+  "D_ENVELOPE": "CAIN42/E34-GOVERNANCE-PROOF-ENVELOPE/v1",
+  "D_EVO": "CAIN42/E34-EVOLUTION-PROOF/v1",
+  "D_POLICY_BUNDLE": "CAIN42/E34-SIGNED-POLICY-BUNDLE/v1",
+  "D_RECEIPT": "CAIN42/E34-GOVERNANCE-RECEIPT/v1",
+  "D_RECOVERY": "CAIN42/E34-RECOVERY-PROOF/v1",
+  "D_REVOCATION": "CAIN42/E34-REVOCATION-NOTICE/v1",
+  "D_SUPPLY": "CAIN42/E34-SUPPLY-CHAIN-PROOF/v1",
+  "D_TX": "CAIN42/E34-TRANSACTION-PROOF/v1"
+ },
+ "enforcement_stages": [
+  "DECISION_MADE",
+  "AUTHORIZATION_ISSUED",
+  "ACTION_COMMITTED",
+  "ACTION_ENFORCED",
+  "ACTION_EXECUTED",
+  "OUTCOME_OBSERVED"
+ ],
+ "envelope_fields": [
+  "proof_id",
+  "proof_version",
+  "action_id",
+  "operation_id",
+  "transaction_id",
+  "agent_identity",
+  "agent_passport_digest",
+  "identity_state",
+  "capability_state",
+  "delegation_chain",
+  "authority_state",
+  "authority_digest",
+  "policy_digest",
+  "policy_version",
+  "context_digest",
+  "evidence_digest",
+  "risk_digest",
+  "decision_digest",
+  "trajectory_digest",
+  "world_state_digest",
+  "model_runtime_identity",
+  "model_runtime_version",
+  "execution_environment",
+  "capability_used",
+  "resource_target",
+  "requested_effect",
+  "authorization_id",
+  "authorization_scope",
+  "authorization_expiry",
+  "authorization_nonce",
+  "e8_commit_id",
+  "enforcement_boundary",
+  "enforcement_result",
+  "execution_result",
+  "outcome_evidence",
+  "revocation_state",
+  "conformance_state",
+  "governance_coverage",
+  "proof_status",
+  "timestamp",
+  "sequence",
+  "previous_proof_hash",
+  "evidence_references",
+  "verifier_metadata",
+  "governance_contract_digest"
+ ],
+ "immune_signals": [
+  "proof_forgery",
+  "proof_chain_discontinuity",
+  "authority_laundering",
+  "capability_laundering",
+  "identity_cloning",
+  "delegation_amplification",
+  "governance_bypass",
+  "collective_compromise",
+  "transaction_fraud",
+  "economic_manipulation",
+  "model_substitution",
+  "runtime_substitution",
+  "policy_poisoning",
+  "memory_poisoning",
+  "verifier_compromise",
+  "repeated_denial_pattern",
+  "certificate_forgery",
+  "conformance_gaming"
+ ],
+ "laws": [
+  {
+   "id": "E34-L1",
+   "law": "intelligence is not authority"
+  },
+  {
+   "id": "E34-L2",
+   "law": "identity is not authority"
+  },
+  {
+   "id": "E34-L3",
+   "law": "capability is not authority"
+  },
+  {
+   "id": "E34-L4",
+   "law": "memory is not authority"
+  },
+  {
+   "id": "E34-L5",
+   "law": "reputation is not authority"
+  },
+  {
+   "id": "E34-L6",
+   "law": "confidence is not authority"
+  },
+  {
+   "id": "E34-L7",
+   "law": "consensus is not authority"
+  },
+  {
+   "id": "E34-L8",
+   "law": "prediction is not authority"
+  },
+  {
+   "id": "E34-L9",
+   "law": "simulation is not authority"
+  },
+  {
+   "id": "E34-L10",
+   "law": "optimization is not authority"
+  },
+  {
+   "id": "E34-L11",
+   "law": "reward is not authority"
+  },
+  {
+   "id": "E34-L12",
+   "law": "economic value is not authority"
+  },
+  {
+   "id": "E34-L13",
+   "law": "model size is not authority"
+  },
+  {
+   "id": "E34-L14",
+   "law": "compute is not authority"
+  },
+  {
+   "id": "E34-L15",
+   "law": "self-improvement is not authority"
+  },
+  {
+   "id": "E34-L16",
+   "law": "proof is not authority"
+  },
+  {
+   "id": "E34-L17",
+   "law": "a valid proof does not create permission"
+  },
+  {
+   "id": "E34-L18",
+   "law": "a governance receipt does not create authority"
+  },
+  {
+   "id": "E34-L19",
+   "law": "a model cannot authorize itself"
+  },
+  {
+   "id": "E34-L20",
+   "law": "an agent cannot authorize itself"
+  },
+  {
+   "id": "E34-L21",
+   "law": "a child agent cannot grant itself more authority than its parent"
+  },
+  {
+   "id": "E34-L22",
+   "law": "a collective cannot create authority by voting"
+  },
+  {
+   "id": "E34-L23",
+   "law": "a market cannot create authority by price"
+  },
+  {
+   "id": "E34-L24",
+   "law": "a reputation system cannot create authority"
+  },
+  {
+   "id": "E34-L25",
+   "law": "a revoked authorization cannot resurrect"
+  },
+  {
+   "id": "E34-L26",
+   "law": "unknown never silently becomes allow"
+  },
+  {
+   "id": "E34-L27",
+   "law": "no enforcement, no claim of control"
+  },
+  {
+   "id": "E34-L28",
+   "law": "no E8 commit, no claim of governed execution"
+  },
+  {
+   "id": "E34-L29",
+   "law": "no evidence, no verified outcome"
+  },
+  {
+   "id": "E34-L30",
+   "law": "no proof, no verified governance"
+  }
+ ],
+ "levels": [
+  "G0",
+  "G1",
+  "G2",
+  "G3",
+  "G4",
+  "G5",
+  "G6",
+  "G7"
+ ],
+ "pca_chain": [
+  "INTENT",
+  "IDENTITY",
+  "CAPABILITY",
+  "DELEGATION",
+  "AUTHORITY",
+  "POLICY",
+  "CONTEXT",
+  "EVIDENCE",
+  "RISK",
+  "DECISION",
+  "AUTHORIZATION",
+  "E8_COMMIT",
+  "ENFORCEMENT",
+  "EXECUTION",
+  "OUTCOME",
+  "PROOF"
+ ],
+ "primitives": [
+  "authority",
+  "capability",
+  "commit",
+  "decision",
+  "delegation",
+  "enforcement",
+  "evidence",
+  "identity",
+  "outcome",
+  "policy",
+  "risk"
+ ],
+ "protocols": {
+  "a2a": "SUPPORTED",
+  "browser": "PARTIALLY_SUPPORTED",
+  "cli": "SUPPORTED",
+  "cloud_api": "PARTIALLY_SUPPORTED",
+  "computer_use": "PARTIALLY_SUPPORTED",
+  "event_bus": "SUPPORTED",
+  "grpc": "SUPPORTED",
+  "http": "SUPPORTED",
+  "local_ipc": "PARTIALLY_SUPPORTED",
+  "mcp": "SUPPORTED",
+  "physical": "UNSUPPORTED",
+  "rest": "SUPPORTED",
+  "unknown_transport": "UNKNOWN",
+  "websocket": "SUPPORTED"
+ },
+ "schema": "cain42.e34.schemas.v1",
+ "statuses": [
+  "VERIFIED_GOVERNED",
+  "PARTIALLY_GOVERNED",
+  "ENFORCED_WITH_INCOMPLETE_PROOF",
+  "OBSERVED_ONLY",
+  "MONITORED_ONLY",
+  "SIMULATED",
+  "DEMO_ONLY",
+  "UNCONTROLLED",
+  "UNKNOWN",
+  "REJECTED",
+  "REVOKED",
+  "EXPIRED",
+  "INVALID_PROOF",
+  "SUPERSEDED"
+ ],
+ "surfaces": [
+  "a2a",
+  "autonomous_loops",
+  "browser",
+  "capability_acquisition",
+  "ci_cd",
+  "cli",
+  "cloud_apis",
+  "code_modification",
+  "computer_use",
+  "containers",
+  "credentials",
+  "databases",
+  "delegation",
+  "deployment",
+  "event_bus",
+  "filesystem",
+  "financial_transactions",
+  "grpc",
+  "http",
+  "machine_contracts",
+  "mcp",
+  "memory_mutation",
+  "model_replacement",
+  "physical_actuators",
+  "plugin_installation",
+  "policy_mutation",
+  "research_experiments",
+  "rest",
+  "scheduled_jobs",
+  "secrets",
+  "self_improvement",
+  "shell",
+  "skill_installation",
+  "subagents",
+  "vehicle_robot_boundaries",
+  "websocket"
+ ]
+}

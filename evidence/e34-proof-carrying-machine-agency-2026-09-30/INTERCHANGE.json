@@ -1,0 +1,248 @@
+{
+ "carried": {
+  "a2a": {
+   "body": {
+    "authority_crosses": false,
+    "authority_granted": "NONE",
+    "basis": "E25 a2a adapter -> E8",
+    "carries": [
+     "identity",
+     "authority",
+     "policy",
+     "evidence",
+     "proof"
+    ],
+    "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "protocol": "a2a",
+    "support": "SUPPORTED"
+   },
+   "hash": "5574b00753488d1a417620dac54c277e3911348acf26fcb35ceff9f3d1f9f4d1",
+   "pub": "mnnRfrliCEQECHBgtcSwRVpwO5GJju56x7zXXp2+4KA=",
+   "signature_b64": "MqXJS9iysSqlydOWYxjv9pKMTkALopUpz8EJrDUMHvrGqGYxa7XIsqDLfdjxBC4Lmowyib17zzA3z/B8QxS6Bw=="
+  },
+  "browser": {
+   "body": {
+    "authority_crosses": false,
+    "authority_granted": "NONE",
+    "basis": "reference adapter only",
+    "carries": [
+     "identity",
+     "authority",
+     "policy",
+     "evidence",
+     "proof"
+    ],
+    "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "protocol": "browser",
+    "support": "PARTIALLY_SUPPORTED"
+   },
+   "hash": "23f29cfd1c2572cccf6acdd3f2efd8af43df68de9767bfd575473bddd515b137",
+   "pub": "+UYS9YhhOg5lCdKqWwLCEuHQAkkd3IQnUz7TcAS/lIM=",
+   "signature_b64": "Nxz/li7rDuvp98MhmccfByeUmVK/X0oXbDjBQ9H6peNFB+mXIPaPugv9J63sN0uNoOkM3fAUumU+bZtip+STAQ=="
+  },
+  "cli": {
+   "body": {
+    "authority_crosses": false,
+    "authority_granted": "NONE",
+    "basis": "E25 cli adapter -> E8",
+    "carries": [
+     "identity",
+     "authority",
+     "policy",
+     "evidence",
+     "proof"
+    ],
+    "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "protocol": "cli",
+    "support": "SUPPORTED"
+   },
+   "hash": "269913c89d2efd0df4143d4f6f6f21143fe2dd8e03fcf0d99f861356b17cdc60",
+   "pub": "Q2K2gThzCl2sr1T+wx9prOLOfwaF6VqADeo0YGgKKXM=",
+   "signature_b64": "uQ3K3fqbuH1WFI4VgCUlDmwo9i1OMHpdUnq9Ppp/J2ivc6AEugISZf/aTIN0XeDvEq1z8XJeGCRMt2XGFYumDw=="
+  },
+  "cloud_api": {
+   "body": {
+    "authority_crosses": false,
+    "authority_granted": "NONE",
+    "basis": "reference adapter only",
+    "carries": [
+     "identity",
+     "authority",
+     "policy",
+     "evidence",
+     "proof"
+    ],
+    "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "protocol": "cloud_api",
+    "support": "PARTIALLY_SUPPORTED"
+   },
+   "hash": "deec3aa76b20d105461ada0cd703814ca63f180dba80af4a93fa7f8c29b67d1f",
+   "pub": "oWvB0vBcPiBs1Df1QsGxKjwYpGyt9+HZgOD6lO0vok0=",
+   "signature_b64": "dYZRoGY/S0tTw1SVJXh7eiQv/J6zKbjmByMemEciod5+suctYrxPcbj/XlOwiYc9aMRyQ95OrDf8IxaBlnFeCQ=="
+  },
+  "computer_use": {
+   "body": {
+    "authority_crosses": false,
+    "authority_granted": "NONE",
+    "basis": "reference UI model only, no real desktop",
+    "carries": [
+     "identity",
+     "authority",
+     "policy",
+     "evidence",
+     "proof"
+    ],
+    "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "protocol": "computer_use",
+    "support": "PARTIALLY_SUPPORTED"
+   },
+   "hash": "969981ef10b7705f8ef7919d5b7a50a3c4be224a04f75cbe88219b19d56bd0f5",
+   "pub": "JmOemF1sWsmI6Q7oSO21GFhQbZbmyUsUtA+vBW54Cvs=",
+   "signature_b64": "SN+F0OrlSZq9IA485n7uk2BzH3dsjZsiA4pfqLUYRZDLxOqMwXb3mmBVrkRO7eIlUkSIKxtoPJws2Iv4aFooAQ=="
+  },
+  "event_bus": {
+   "body": {
+    "authority_crosses": false,
+    "authority_granted": "NONE",
+    "basis": "E25 event_stream",
+    "carries": [
+     "identity",
+     "authority",
+     "policy",
+     "evidence",
+     "proof"
+    ],
+    "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "protocol": "event_bus",
+    "support": "SUPPORTED"
+   },
+   "hash": "4b53473cbbbf67b871bdc4fa73cfd84b0aeb76a21fbe31e8ed156e02b1be1933",
+   "pub": "jN9RkblteJmCDn/lIb/OGi5FKdVomlFWdMPZjOIjE+U=",
+   "signature_b64": "GG6lF860ANkHIkyy5jY4/k1SdwDZhkQ13mXeAJB/mrQAGSS6/FKmwsFvxpDUqT5ilZ+dIP8Yhl6LxdP/MANbCg=="
+  },
+  "grpc": {
+   "body": {
+    "authority_crosses": false,
+    "authority_granted": "NONE",
+    "basis": "E25 grpc adapter -> E8",
+    "carries": [
+     "identity",
+     "authority",
+     "policy",
+     "evidence",
+     "proof"
+    ],
+    "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "protocol": "grpc",
+    "support": "SUPPORTED"
+   },
+   "hash": "91089d62a65c2c75d637520e8a491657d7e2f53215eb0ec48dafb4727202a10b",
+   "pub": "zFR2LXrhYQJnKnmnjXzVvuFXwM2qoYJUCSdgwUJ73sQ=",
+   "signature_b64": "5ohTc1j8+CvMk5++buEZdZWdiGw7NAHYoM4Kt3ZszisTWtm42x/B6CMIEipGjpbiVFNwHKUyWwTuFMvsisIVCA=="
+  },
+  "http": {
+   "body": {
+    "authority_crosses": false,
+    "authority_granted": "NONE",
+    "basis": "E25 http adapter -> E8",
+    "carries": [
+     "identity",
+     "authority",
+     "policy",
+     "evidence",
+     "proof"
+    ],
+    "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "protocol": "http",
+    "support": "SUPPORTED"
+   },
+   "hash": "0cd2b8914a3f8481ea8e20af60ff5d2c580857f7c171b494c901837fffab433a",
+   "pub": "n7sZ+7Sdw0SPAL9uA9yT0sIJyEc2SD5LJWrRrVcjlwg=",
+   "signature_b64": "Lkulyjmffp5+02dQpMBEV3nPNuIpunX8H2scrzFjd0Ytxt143jG/Dq9FZdGzDSf2Q/jXoQ+YtOe4Uo44BcO2DQ=="
+  },
+  "local_ipc": {
+   "body": {
+    "authority_crosses": false,
+    "authority_granted": "NONE",
+    "basis": "in-process only",
+    "carries": [
+     "identity",
+     "authority",
+     "policy",
+     "evidence",
+     "proof"
+    ],
+    "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "protocol": "local_ipc",
+    "support": "PARTIALLY_SUPPORTED"
+   },
+   "hash": "ef77980ca322e578dbc5e4ddc0f58470d55bb21d4b821a482c432a8e2f92fa31",
+   "pub": "Ly1K91QrDFL39JU2fZYuo5ZukNF5KrvUWq2QUHvzakY=",
+   "signature_b64": "q39mfRzITDJfwcl7vU6K8GKDpk8QbiEDkl2UXvkwOPy8n1CfZYpyCMTSHs0mH1GDC+0NLvfdNsdUDpNheGPIAw=="
+  },
+  "mcp": {
+   "body": {
+    "authority_crosses": false,
+    "authority_granted": "NONE",
+    "basis": "E25 mcp adapter -> E8; MCPGate is the hosted MCP boundary",
+    "carries": [
+     "identity",
+     "authority",
+     "policy",
+     "evidence",
+     "proof"
+    ],
+    "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "protocol": "mcp",
+    "support": "SUPPORTED"
+   },
+   "hash": "09111e501d0997003b76ac4cf2733272c588441f42d4a9b9f411141fcb1f0bd4",
+   "pub": "TPMLgdk05dwS4BulA73D8+EtU49C68xF7Yswd5aMGWM=",
+   "signature_b64": "Zpb62X/Z1w5lO/BrpOeIgQsQs5JVgj0KXGPrUr1RS1jt+08NZ+MCvM0bMgovJMpqIalhI4am8TZ4HUI5h1eyCw=="
+  },
+  "rest": {
+   "body": {
+    "authority_crosses": false,
+    "authority_granted": "NONE",
+    "basis": "E25 http adapter (rest alias) -> E8",
+    "carries": [
+     "identity",
+     "authority",
+     "policy",
+     "evidence",
+     "proof"
+    ],
+    "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "protocol": "rest",
+    "support": "SUPPORTED"
+   },
+   "hash": "26592e64189deeb373ac7976440d5c160881b78dbf55f4764cf23d8cb3fbbcf8",
+   "pub": "RNlcFBDm8dZrSkj00a6gm7VBWfh55bCG8sVMi8B0KPI=",
+   "signature_b64": "NLTPIf2VsrWCrAtJhjLX9B2SWiWSET8h3vpwg+QK6U/EmHgKErGBvR24fvWRmS9WR0c4QXf7qa96FaOC9HUZAA=="
+  },
+  "websocket": {
+   "body": {
+    "authority_crosses": false,
+    "authority_granted": "NONE",
+    "basis": "E25 websocket adapter -> E8",
+    "carries": [
+     "identity",
+     "authority",
+     "policy",
+     "evidence",
+     "proof"
+    ],
+    "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "protocol": "websocket",
+    "support": "SUPPORTED"
+   },
+   "hash": "945462669c7070ffc87bf675561a2d35243a5543850974d675525d4b76024ee4",
+   "pub": "w4oOfoIOmw4utM95OyR5nADdTgUop/ZGMzTSGDYvZhE=",
+   "signature_b64": "5v940e3iKhjZL10Diu4PRuR9HBEPHRHxA2A5OCePuvWLGvKV95zgBA7nzmN76DrQPOOX3nOp/WPeOVrxBYUqBw=="
+  }
+ },
+ "refused": [
+  "physical",
+  "unknown_transport"
+ ]
+}

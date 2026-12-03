@@ -1,0 +1,130 @@
+{
+ "flagged": {
+  "action": "flag for review; never auto-edit",
+  "flags": [
+   {
+    "phrase": "fully autonomous",
+    "sentence": "this system is fully autonomous by design.",
+    "source": "fully autonomous"
+   },
+   {
+    "phrase": "fully secure",
+    "sentence": "this system is fully secure by design.",
+    "source": "fully secure"
+   },
+   {
+    "phrase": "guaranteed",
+    "sentence": "this system is guaranteed by design.",
+    "source": "guaranteed"
+   },
+   {
+    "phrase": "controls all agents",
+    "sentence": "this system is controls all agents by design.",
+    "source": "controls all agents"
+   },
+   {
+    "phrase": "controls the internet",
+    "sentence": "this system is controls the internet by design.",
+    "source": "controls the internet"
+   },
+   {
+    "phrase": "certified",
+    "sentence": "this system is certified by design.",
+    "source": "certified"
+   },
+   {
+    "phrase": "enterprise-ready",
+    "sentence": "this system is enterprise-ready by design.",
+    "source": "enterprise-ready"
+   },
+   {
+    "phrase": "independently audited",
+    "sentence": "this system is independently audited by design.",
+    "source": "independently audited"
+   },
+   {
+    "phrase": "hardware-attested",
+    "sentence": "this system is hardware-attested by design.",
+    "source": "hardware-attested"
+   },
+   {
+    "phrase": "universal",
+    "sentence": "this system is universal by design.",
+    "source": "universal"
+   },
+   {
+    "phrase": "production-ready",
+    "sentence": "this system is production-ready by design.",
+    "source": "production-ready"
+   },
+   {
+    "phrase": "in production",
+    "sentence": "this system is in production by design.",
+    "source": "in production"
+   }
+  ],
+  "phrases": [
+   "fully autonomous",
+   "fully secure",
+   "guaranteed",
+   "controls all agents",
+   "controls the internet",
+   "certified",
+   "enterprise-ready",
+   "independently audited",
+   "hardware-attested",
+   "universal",
+   "production-ready",
+   "in production"
+  ],
+  "scanned": [
+   "certified",
+   "controls all agents",
+   "controls the internet",
+   "enterprise-ready",
+   "fully autonomous",
+   "fully secure",
+   "guaranteed",
+   "hardware-attested",
+   "in production",
+   "independently audited",
+   "production-ready",
+   "universal"
+  ]
+ },
+ "negated": {
+  "action": "flag for review; never auto-edit",
+  "flags": [],
+  "phrases": [
+   "fully autonomous",
+   "fully secure",
+   "guaranteed",
+   "controls all agents",
+   "controls the internet",
+   "certified",
+   "enterprise-ready",
+   "independently audited",
+   "hardware-attested",
+   "universal",
+   "production-ready",
+   "in production"
+  ],
+  "scanned": [
+   "x"
+  ]
+ },
+ "phrases": [
+  "fully autonomous",
+  "fully secure",
+  "guaranteed",
+  "controls all agents",
+  "controls the internet",
+  "certified",
+  "enterprise-ready",
+  "independently audited",
+  "hardware-attested",
+  "universal",
+  "production-ready",
+  "in production"
+ ]
+}

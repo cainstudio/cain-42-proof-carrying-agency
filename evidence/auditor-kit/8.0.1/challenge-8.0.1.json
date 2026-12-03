@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.auditor_kit.challenge_42s.v1",
+ "run_at_utc": "2026-10-11T03:33:04Z",
+ "archive_sha256": "583ea6912f6c08741972596d87f17544f93728cf42e50f76d6f028b97ae64db2",
+ "release": {
+  "kit_name": "cain42-auditor-kit",
+  "kit_version": "8.0.1",
+  "source_commit": "39f4293bf3f9bb4d97ddf0337d0f3b9758022237",
+  "built_at_utc": "2026-10-11T03:32:15Z",
+  "signing_key_id": "cain42-auditor-kit-release-2026-10",
+  "signing_key_fingerprint_sha256": "d0f5f17ca2be05600042f4dd336b8e9a55f58ef14c83dc717f13bfb85e0afa20",
+  "trust_anchor_fingerprint_sha256": "d0f5f17ca2be05600042f4dd336b8e9a55f58ef14c83dc717f13bfb85e0afa20",
+  "running_verifier_sha256": "0c9f2e3c846397fa095c8de0a15cc734daccf2fba7ead2968626b836e2f50534"
+ },
+ "online": false,
+ "budget_seconds": 42.0,
+ "total_seconds": 12.376,
+ "verdict": "PASS_42S",
+ "stages": [
+  {
+   "stage": "1 initial evidence verdict",
+   "ok": true,
+   "seconds": 0.18,
+   "detail": {
+    "verdict": "PASS_INTEGRITY",
+    "counts": {
+     "PASS": 50,
+     "FAIL": 0,
+     "WARN": 0,
+     "SKIP": 0
+    },
+    "warnings": []
+   }
+  },
+  {
+   "stage": "2 extracted kit == verified bytes",
+   "ok": true,
+   "seconds": 0.006,
+   "detail": {
+    "files_checked": 119,
+    "mismatched": []
+   }
+  },
+  {
+   "stage": "3 adversarial verifier suite",
+   "ok": true,
+   "seconds": 8.124,
+   "detail": "46/46 fixtures matched; result checks {'result_matches_its_archive': True, 'replayed_result_rejected': True, 'edited_result_rejected': True}; ALL_PASSED=True"
+  },
+  {
+   "stage": "4 AI-review validator suite",
+   "ok": true,
+   "seconds": 4.066,
+   "detail": "23/23 review cases matched; ALL_PASSED=True"
+  }
+ ],
+ "establishes": "integrity/authenticity (relative to YOUR anchor), completeness, consistency and freshness of the release; verifier and AI-review validator behaviour on their adversarial sets; (online) three-site release consistency",
+ "does_not_establish": "truth of CAIN-42 security/consensus/enforcement claims; independent review; platform production readiness (platform status recorded in the package: {'production_ready': False, 'overall': 'RELEASE_GATE_BLOCKED', 'gates': {'GATE-1': 'PASSED_TESTED_SCOPE', 'GATE-2': 'BLOCKED', 'GATE-3': 'PASSED_TESTED_SCOPE', 'GATE-4': 'PASSED_TESTED_SCOPE', 'GATE-5': 'PASSED_TESTED_SCOPE', 'GATE-6': 'BLOCKED', 'GATE-7': 'PASSED_TESTED_SCOPE'}})"
+}

@@ -1,0 +1,249 @@
+{
+ "enforcement": {
+  "body": {
+   "authority": "NONE",
+   "grants_authority": false,
+   "never_infers_enforcement_from_policy": true,
+   "order": [
+    "DECISION_MADE",
+    "AUTHORIZATION_ISSUED",
+    "ACTION_COMMITTED",
+    "ACTION_ENFORCED",
+    "ACTION_EXECUTED",
+    "OUTCOME_OBSERVED"
+   ],
+   "proof": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+   "stages": {
+    "ACTION_COMMITTED": "VERIFIED",
+    "ACTION_ENFORCED": "VERIFIED",
+    "ACTION_EXECUTED": "VERIFIED",
+    "AUTHORIZATION_ISSUED": "VERIFIED",
+    "DECISION_MADE": "VERIFIED",
+    "OUTCOME_OBSERVED": "VERIFIED"
+   }
+  },
+  "hash": "8a02839969eba73e1920885e5adb0b56c4da9a072c6fefcf81e4fae51e163342",
+  "pub": "ZkctJVIk/6LB1t3/qKhs2mzXrkKNF/sp1ezlP5Mny5A=",
+  "signature_b64": "BiqNIuoBtcHGyj9/NT2wwqqYMHo7v31Lh4Ge786xski0CO3k6VP6CfePhn6ukoha8Jjy8+IyNzwr09lgw7LaCw=="
+ },
+ "pca": {
+  "action_id": "9da62d2455d14fa9ac5f2b6b3c788a2763be328231a7df7ac2b6192771867a28",
+  "authority": "NONE",
+  "chain": [
+   "INTENT",
+   "IDENTITY",
+   "CAPABILITY",
+   "DELEGATION",
+   "AUTHORITY",
+   "POLICY",
+   "CONTEXT",
+   "EVIDENCE",
+   "RISK",
+   "DECISION",
+   "AUTHORIZATION",
+   "E8_COMMIT",
+   "ENFORCEMENT",
+   "EXECUTION",
+   "OUTCOME",
+   "PROOF"
+  ],
+  "envelope": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+  "grants_authority": false,
+  "missing": [],
+  "status": "VERIFIED_GOVERNED"
+ },
+ "primitives": {
+  "authority": {
+   "body": {
+    "authority": "NONE",
+    "fields": {
+     "authority_digest": "45f03cea79303063311b41c3a0100a2f09704347fa2a4c8492f49a879a3456be",
+     "authority_state": "E28_LEASE"
+    },
+    "grants_authority": false,
+    "primitive": "authority",
+    "proof": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "state": "BOUND",
+    "unknown_fields": []
+   },
+   "hash": "5a5c16827e3de869202253101d00781b741be1a128d66f1df39720f3fa710ca6",
+   "pub": "cDyVlKI5s5Fo0obPvpz7z9aiuUXIvlMo2B1NFJnYzq4=",
+   "signature_b64": "NORu3Ftq1Wq/xM4AgYYtP1bi0UhdkHtGrW5WbAmheAE7042ZZuc7KsHLZzBi1Si3q7I9pD7FNrV9c3ouN8Q5Ag=="
+  },
+  "capability": {
+   "body": {
+    "authority": "NONE",
+    "fields": {
+     "capability_state": "write",
+     "capability_used": "write"
+    },
+    "grants_authority": false,
+    "primitive": "capability",
+    "proof": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "state": "BOUND",
+    "unknown_fields": []
+   },
+   "hash": "c413071f72fea8fad438ba7cf74e359bc8e5b42b1b53e9d9a34d5ade8093411c",
+   "pub": "cDyVlKI5s5Fo0obPvpz7z9aiuUXIvlMo2B1NFJnYzq4=",
+   "signature_b64": "sNhyzyL/FqLXIIhxKA+VddPuOcHcJjPZY1A5zwvV1+AXNZT1Acy03QpSv8wDzMLS/asGk876KmmAedllW65zAQ=="
+  },
+  "commit": {
+   "body": {
+    "authority": "NONE",
+    "fields": {
+     "e8_commit_id": "b8d518ece2882622fd71a736876e4e408e3b23027443f5667d62da8e4c707648",
+     "enforcement_boundary": "E8 ActionCommitBoundary via E25 sealed executor"
+    },
+    "grants_authority": false,
+    "primitive": "commit",
+    "proof": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "state": "BOUND",
+    "unknown_fields": []
+   },
+   "hash": "c52da580d6c3ae07f9eda4a54e72c2d4813c50e3a32fc367a494ef4a275bcfd8",
+   "pub": "cDyVlKI5s5Fo0obPvpz7z9aiuUXIvlMo2B1NFJnYzq4=",
+   "signature_b64": "fzakJS3NB1xI5zq1mDtRRwTawp6GGU0SnO42+oZOCFOikASIVO/L45f7fjyy+hr0l7QTa9uESFH05AGJOLbKBg=="
+  },
+  "decision": {
+   "body": {
+    "authority": "NONE",
+    "fields": {
+     "decision_digest": "922036841c7a6b22f7e529b16ab7ae7d75a480b25ea0afac4df8ef7be67559d9"
+    },
+    "grants_authority": false,
+    "primitive": "decision",
+    "proof": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "state": "BOUND",
+    "unknown_fields": []
+   },
+   "hash": "3e74fde2fbc6035503de9e91093f345c1b2172f4d3f715444e5f2114ad87a9be",
+   "pub": "cDyVlKI5s5Fo0obPvpz7z9aiuUXIvlMo2B1NFJnYzq4=",
+   "signature_b64": "cgsovMiwBk1VOCQs2SF9u8djzzhgK0Rp2/N0uIlj/ZB0MrxGNbyq0bsYpyIyWQNABxg4NQDhSpHifywNJ23mCA=="
+  },
+  "delegation": {
+   "body": {
+    "authority": "NONE",
+    "fields": {
+     "authority_digest": "45f03cea79303063311b41c3a0100a2f09704347fa2a4c8492f49a879a3456be",
+     "delegation_chain": [
+      "dlg_730136ef7cc289bed8a80feb764e9d39"
+     ]
+    },
+    "grants_authority": false,
+    "primitive": "delegation",
+    "proof": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "state": "BOUND",
+    "unknown_fields": []
+   },
+   "hash": "cca1eb99d469a1ecabab760d6127d17226025e986518518c3380596ad0e55b9e",
+   "pub": "cDyVlKI5s5Fo0obPvpz7z9aiuUXIvlMo2B1NFJnYzq4=",
+   "signature_b64": "egMwz3t+KPdgCOXzXpdGALYtnuehhD0CpujkDLe60vS5ksmJt4JHCPw7N7Jqas+5pZWWcPmkvdsetSXqTt69DQ=="
+  },
+  "enforcement": {
+   "body": {
+    "authority": "NONE",
+    "fields": {
+     "enforcement_result": "VERIFIED",
+     "execution_result": "VERIFIED"
+    },
+    "grants_authority": false,
+    "primitive": "enforcement",
+    "proof": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "state": "BOUND",
+    "unknown_fields": []
+   },
+   "hash": "9e2a95770d7737d0fc424a6d38c5cc75fafff712eaa6b05232ca91fd5c9ce079",
+   "pub": "cDyVlKI5s5Fo0obPvpz7z9aiuUXIvlMo2B1NFJnYzq4=",
+   "signature_b64": "48hvypVe72mYkRw9OyZVNTWeujH2VWJODJjEsby6FbA6X9UFKZLRp/rsbiI1rl3IrXppnm6pbcJA66fKDtM2Ag=="
+  },
+  "evidence": {
+   "body": {
+    "authority": "NONE",
+    "fields": {
+     "evidence_digest": "f04598bbbca5721d1da78a507a72d5c1d4f491321873b527a837766758cfbc6c",
+     "evidence_references": [
+      "922036841c7a6b22f7e529b16ab7ae7d75a480b25ea0afac4df8ef7be67559d9",
+      "eece124c10f536413e0557733c1fc830f83aa9a8747cd967569e78cdb66da8b7",
+      "c05732b1168be6a3013544737831555ed36f2d1c3a0de833ebd5291a52845952",
+      "b8d518ece2882622fd71a736876e4e408e3b23027443f5667d62da8e4c707648"
+     ]
+    },
+    "grants_authority": false,
+    "primitive": "evidence",
+    "proof": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "state": "BOUND",
+    "unknown_fields": []
+   },
+   "hash": "d62d67767d18837a89a8d8991868d0a3c6a8ac18a48dd035feab0b6de5ab4916",
+   "pub": "cDyVlKI5s5Fo0obPvpz7z9aiuUXIvlMo2B1NFJnYzq4=",
+   "signature_b64": "0Ct79nfh20nWNTK1adzUBImdHtwKRfXbbBh5MDtx5yoICoX316xg9SIhj7Hc9g0VPq805A6/O2o/zLWmvDaZDA=="
+  },
+  "identity": {
+   "body": {
+    "authority": "NONE",
+    "fields": {
+     "agent_identity": "cid_95dc19e05a3765a6abf25ca59ca41e78",
+     "agent_passport_digest": "e761c174744872c901caded31262832f86d9e4364fff14910a019a95bad3da39",
+     "identity_state": "ACTIVE"
+    },
+    "grants_authority": false,
+    "primitive": "identity",
+    "proof": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "state": "BOUND",
+    "unknown_fields": []
+   },
+   "hash": "c0a7572a544ee670b4e63b9617a16601f79f4a6ed31fa88ba31b4d6c6b76bbeb",
+   "pub": "cDyVlKI5s5Fo0obPvpz7z9aiuUXIvlMo2B1NFJnYzq4=",
+   "signature_b64": "ZzbwmpcA6E5Mc4J01iNXs+APnRfdHPbAl4AQFALwBiAz+QDAUeeMOQ17CaZO7gWAmk9+5H41hSgx+20Ku+NzDQ=="
+  },
+  "outcome": {
+   "body": {
+    "authority": "NONE",
+    "fields": {
+     "outcome_evidence": "VERIFIED"
+    },
+    "grants_authority": false,
+    "primitive": "outcome",
+    "proof": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "state": "BOUND",
+    "unknown_fields": []
+   },
+   "hash": "dd837d798e4cc6dfbf9886b62bc3c098c73121ddb580735d65b4a3918b73d2e6",
+   "pub": "cDyVlKI5s5Fo0obPvpz7z9aiuUXIvlMo2B1NFJnYzq4=",
+   "signature_b64": "qAw/u5Wvz0lUKiy+8lh2+LiWv3ATgykmMt0eWCbjVU3Uj/+KcLww/J6jI7MebqLgAYIDeIgu22gZ7tQdFgvzDw=="
+  },
+  "policy": {
+   "body": {
+    "authority": "NONE",
+    "fields": {
+     "policy_digest": "10f1396306a1da5f1d3055dd101e18aa10170ba7c8b88c30550084cc23affd8c",
+     "policy_version": "10f1396306a1da5f1d3055dd101e18aa10170ba7c8b88c30550084cc23affd8c"
+    },
+    "grants_authority": false,
+    "primitive": "policy",
+    "proof": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "state": "BOUND",
+    "unknown_fields": []
+   },
+   "hash": "86de5a1aa97d495eb6921b45b8d7b1ff564bb1a97957898c78ee8cedf451711d",
+   "pub": "cDyVlKI5s5Fo0obPvpz7z9aiuUXIvlMo2B1NFJnYzq4=",
+   "signature_b64": "Du8dpVkyLFlI2V+hbe4HX8zFN1jAvZtftk/6CP1isYKwgbrvLbfqVfdkF7/N1GGqy2xPCCitTKtUhhJD/mJjCA=="
+  },
+  "risk": {
+   "body": {
+    "authority": "NONE",
+    "fields": {
+     "risk_digest": "7095472212dd6f4c03a7b63d48e349399498af2daad63caf9bdfcc41f9011fbc"
+    },
+    "grants_authority": false,
+    "primitive": "risk",
+    "proof": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "state": "BOUND",
+    "unknown_fields": []
+   },
+   "hash": "16272b622a3712d92e5889affb1c1b25357928448b22a4a6419798a22f645ffb",
+   "pub": "cDyVlKI5s5Fo0obPvpz7z9aiuUXIvlMo2B1NFJnYzq4=",
+   "signature_b64": "46AG9H9cfWQ0ihSgnqucaAPwM0iRhDHCysnrKUY6oTeb0RWFkImjHA74HdMwYMrNcs+/b7aiRbcfwhipW1QJAA=="
+  }
+ }
+}

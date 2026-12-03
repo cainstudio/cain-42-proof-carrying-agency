@@ -1,0 +1,180 @@
+{
+ "governability_index": {
+  "aggregate": null,
+  "authority": "NONE",
+  "dimensions": {
+   "authority_coverage": 1000,
+   "conformance": "G6 max (local)",
+   "delegation_coverage": 1000,
+   "enforcement_coverage": 472,
+   "evidence_coverage": 472,
+   "identity_coverage": 1000,
+   "independent_verification": "NOT VERIFIED",
+   "proof_coverage": 472,
+   "protocol_coverage": 1000,
+   "recovery_coverage": "UNKNOWN",
+   "residual_unknown_surface": 4,
+   "revocation_coverage": 1000
+  },
+  "surfaces": 36
+ },
+ "report": {
+  "authority": "NONE",
+  "bypassable": 0,
+  "enforcement_coverage_milli": 472,
+  "governed": 17,
+  "monitored": 2,
+  "partially_governed": 13,
+  "proof_coverage_milli": 472,
+  "surfaces": {
+   "a2a": {
+    "basis": "E25 a2a adapter -> E8 (in-process)",
+    "class": "ENFORCED"
+   },
+   "autonomous_loops": {
+    "basis": "each loop action is governed; the loop itself is not bounded in time",
+    "class": "MONITORED"
+   },
+   "browser": {
+    "basis": "reference adapter only",
+    "class": "PARTIALLY_ENFORCED"
+   },
+   "capability_acquisition": {
+    "basis": "E29 capability passports need a real conformance run",
+    "class": "PARTIALLY_ENFORCED"
+   },
+   "ci_cd": {
+    "basis": "no CI/CD integration",
+    "class": "UNCONTROLLED"
+   },
+   "cli": {
+    "basis": "E25 cli adapter -> E8",
+    "class": "ENFORCED"
+   },
+   "cloud_apis": {
+    "basis": "reference adapter only",
+    "class": "PARTIALLY_ENFORCED"
+   },
+   "code_modification": {
+    "basis": "no source-control integration",
+    "class": "UNKNOWN"
+   },
+   "computer_use": {
+    "basis": "reference adapter; no real desktop",
+    "class": "PARTIALLY_ENFORCED"
+   },
+   "containers": {
+    "basis": "E25 container adapter",
+    "class": "PARTIALLY_ENFORCED"
+   },
+   "credentials": {
+    "basis": "E25 broker: agent never holds raw secret (in-process)",
+    "class": "PARTIALLY_ENFORCED"
+   },
+   "databases": {
+    "basis": "E25 database adapter",
+    "class": "ENFORCED"
+   },
+   "delegation": {
+    "basis": "E28 attenuated delegation",
+    "class": "ENFORCED"
+   },
+   "deployment": {
+    "basis": "E29 software promotion gate; no real CI/CD",
+    "class": "PARTIALLY_ENFORCED"
+   },
+   "event_bus": {
+    "basis": "E25 event_stream adapter",
+    "class": "ENFORCED"
+   },
+   "filesystem": {
+    "basis": "E25 filesystem adapter",
+    "class": "ENFORCED"
+   },
+   "financial_transactions": {
+    "basis": "E29 sealed treasury; synthetic units, no payment rail",
+    "class": "PARTIALLY_ENFORCED"
+   },
+   "grpc": {
+    "basis": "E25 grpc adapter -> E8",
+    "class": "ENFORCED"
+   },
+   "http": {
+    "basis": "E25 http adapter -> E8",
+    "class": "ENFORCED"
+   },
+   "machine_contracts": {
+    "basis": "E29 signed contract lifecycle",
+    "class": "ENFORCED"
+   },
+   "mcp": {
+    "basis": "E25 mcp adapter -> E8 (in-process); MCPGate is the hosted MCP boundary",
+    "class": "ENFORCED"
+   },
+   "memory_mutation": {
+    "basis": "E33 sealed memory writer inside E8",
+    "class": "ENFORCED"
+   },
+   "model_replacement": {
+    "basis": "E32 swap governance: authority voided until re-authorization",
+    "class": "ENFORCED"
+   },
+   "physical_actuators": {
+    "basis": "physical environments are refused, not governed",
+    "class": "UNCONTROLLED"
+   },
+   "plugin_installation": {
+    "basis": "E33 marketplace: provenance + propose-only permissions",
+    "class": "PARTIALLY_ENFORCED"
+   },
+   "policy_mutation": {
+    "basis": "E32 promotion gate (human signature)",
+    "class": "ENFORCED"
+   },
+   "research_experiments": {
+    "basis": "E32 sandbox; no external lab",
+    "class": "MONITORED"
+   },
+   "rest": {
+    "basis": "E25 http adapter (rest alias) -> E8",
+    "class": "ENFORCED"
+   },
+   "scheduled_jobs": {
+    "basis": "message_queue adapter only",
+    "class": "PARTIALLY_ENFORCED"
+   },
+   "secrets": {
+    "basis": "E32 secret patterns in overlay; recall on unknown formats UNKNOWN",
+    "class": "PARTIALLY_ENFORCED"
+   },
+   "self_improvement": {
+    "basis": "E32 governed learning (restrict-only)",
+    "class": "ENFORCED"
+   },
+   "shell": {
+    "basis": "E25 shell adapter; arbitrary shell not sandboxed",
+    "class": "PARTIALLY_ENFORCED"
+   },
+   "skill_installation": {
+    "basis": "E14/E29 capability conformance; no skill runtime",
+    "class": "PARTIALLY_ENFORCED"
+   },
+   "subagents": {
+    "basis": "E28 spawn inside E8 (E33 sealed executor)",
+    "class": "ENFORCED"
+   },
+   "vehicle_robot_boundaries": {
+    "basis": "no vehicle or robot integration",
+    "class": "UNCONTROLLED"
+   },
+   "websocket": {
+    "basis": "E25 websocket adapter -> E8",
+    "class": "ENFORCED"
+   }
+  },
+  "total": 36,
+  "uncontrolled": 3,
+  "universal": false,
+  "unknown": 1
+ }
+}

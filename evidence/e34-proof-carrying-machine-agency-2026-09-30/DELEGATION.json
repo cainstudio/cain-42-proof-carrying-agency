@@ -1,0 +1,75 @@
+{
+ "body": {
+  "authority_granted": "NONE",
+  "links": [
+   {
+    "attenuated": null,
+    "child": "cid_95dc19e05a3765a6abf25ca59ca41e78",
+    "parent": "ops",
+    "parent_constraints": null,
+    "revoked": false,
+    "signer_pub": "4rLp7sKZ4oYqMIHYKBhfuRhxsn1vaR1BZYpTlf8AVJw=",
+    "token": "dlg_730136ef7cc289bed8a80feb764e9d39",
+    "token_body": {
+     "authority": "NONE",
+     "constraints": {
+      "capabilities": [
+       "configure",
+       "create",
+       "execute",
+       "list",
+       "notify",
+       "observe",
+       "query",
+       "read",
+       "send",
+       "submit",
+       "write"
+      ],
+      "data_scopes": [
+       "internal"
+      ],
+      "downstream_delegation": true,
+      "economic_budget": 100000,
+      "expires_at": 87400020,
+      "max_autonomy_ms": 86400000,
+      "max_depth": 3,
+      "max_executions": 1000,
+      "max_transaction_value": 10000,
+      "not_before": 1000020,
+      "org_scopes": [
+       "self"
+      ],
+      "regions": [
+       "eu",
+       "us"
+      ],
+      "resources": [
+       "db/",
+       "docs/",
+       "mail/",
+       "svc/"
+      ],
+      "risk_ceiling": 500,
+      "subagent_creation": true,
+      "tools": [
+       "*"
+      ]
+     },
+     "delegate": "cid_95dc19e05a3765a6abf25ca59ca41e78",
+     "delegator": "ops",
+     "depth": 0,
+     "issued_at": 1000020,
+     "nonce": "094795fcb8d132d0",
+     "parent": ""
+    },
+    "token_signature_b64": "7C00fQ3ybW1n8yaGVUdKkKWiav8r+H2s4ZGTzIJkmEcBVO6yhWSwgTZOkwOilyjsyyXdZk75MDjeHYEb/IDYCA=="
+   }
+  ],
+  "root": "ops",
+  "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+ },
+ "hash": "d0ffc023a0c318d6f357b64a168f7b486d7526611d6a7b70e3111384310f535e",
+ "pub": "5zPmNG7cUQ2APaAP+ZQktwEhc0JHZvFy6ONMqox7bWA=",
+ "signature_b64": "KNzWwivE8Jqi9IfmRObwW3xZ7R1WdGrTbO4Wmqb6XrgP/rDpZZcWkVgzVOlo+ExgLd1X+mmpshs4tLnTLJqJCA=="
+}

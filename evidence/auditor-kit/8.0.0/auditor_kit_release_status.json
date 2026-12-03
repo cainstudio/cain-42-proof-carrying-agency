@@ -1,0 +1,222 @@
+{
+ "schema": "cain42.auditor_kit_release_status.v1",
+ "evaluated_at_utc": "2026-10-11T03:30:42Z",
+ "kit_version": "8.0.0",
+ "zip": "cain42-auditor-kit-8.0.0.zip",
+ "zip_sha256": "07b66a4ea2660936d1ce3625c26ad5986b8ce18ed4bf6d6ff3a8f3881b4f1543",
+ "source_commit": "c109245678d5d8894eccefde5b26e54211561422",
+ "status": "AUDITOR_KIT_RELEASE_READY",
+ "gates": [
+  {
+   "id": "K1",
+   "title": "authoritative source commit and version identified",
+   "status": "PASS",
+   "evidence": {
+    "source_commit": "c109245678d5d8894eccefde5b26e54211561422",
+    "commit_exists_in_repository": true,
+    "kit_sources_in_commit": true,
+    "kit_version": "8.0.0",
+    "build_dirty": false
+   },
+   "blockers": [],
+   "detail": "Provenance is checkable only with repository access; outside auditors see it as DECLARED."
+  },
+  {
+   "id": "K2",
+   "title": "manifest, hashes, signature and contents agree",
+   "status": "PASS",
+   "evidence": {
+    "verifier_verdict": "PASS_INTEGRITY",
+    "signature_valid": "PASS",
+    "counts": {
+     "PASS": 50,
+     "FAIL": 0,
+     "WARN": 0,
+     "SKIP": 0
+    },
+    "zip_sha256": "07b66a4ea2660936d1ce3625c26ad5986b8ce18ed4bf6d6ff3a8f3881b4f1543",
+    "result_digest_sha256": "82cfb45828f51583aa26f60a0a52674609a724d294cc69f5a99734b610725fd0"
+   },
+   "blockers": [],
+   "detail": null
+  },
+  {
+   "id": "K3",
+   "title": "verifier source and runtime reproducible",
+   "status": "PASS",
+   "evidence": {
+    "rebuilds": [
+     {
+      "zip": "/tmp/cain42-b0-l5gxfx5y/cain42-auditor-kit-8.0.0.zip",
+      "sha256": "07b66a4ea2660936d1ce3625c26ad5986b8ce18ed4bf6d6ff3a8f3881b4f1543",
+      "bytes": 432637,
+      "signed": true,
+      "source_commit": "c109245678d5d8894eccefde5b26e54211561422",
+      "built_at_utc": "2026-10-11T03:25:58Z",
+      "manifest_sha256": "ee68af3ca2be69c5c6c435d6180ed346371a4fc67f3e8a7bfc74ea6f459d3c15",
+      "files": 119,
+      "dirty": false
+     },
+     {
+      "zip": "/tmp/cain42-b1-ptjrr6jj/cain42-auditor-kit-8.0.0.zip",
+      "sha256": "07b66a4ea2660936d1ce3625c26ad5986b8ce18ed4bf6d6ff3a8f3881b4f1543",
+      "bytes": 432637,
+      "signed": true,
+      "source_commit": "c109245678d5d8894eccefde5b26e54211561422",
+      "built_at_utc": "2026-10-11T03:25:58Z",
+      "manifest_sha256": "ee68af3ca2be69c5c6c435d6180ed346371a4fc67f3e8a7bfc74ea6f459d3c15",
+      "files": 119,
+      "dirty": false
+     }
+    ],
+    "rebuilds_equal_release_zip": true,
+    "manifest_identical": true,
+    "runtime": "CPython standard library only; no third-party dependency in the verification path",
+    "rebuild_environment": "clean git worktree on the developer host (same machine: NOT independent)"
+   },
+   "blockers": [],
+   "detail": null
+  },
+  {
+   "id": "K4",
+   "title": "positive and negative fixtures pass",
+   "status": "PASS",
+   "evidence": {
+    "verifier_fixtures": "46/46 fixtures matched; result checks {'result_matches_its_archive': True, 'replayed_result_rejected': True, 'edited_result_rejected': True}; ALL_PASSED=True",
+    "ai_review_fixtures": "23/23 review cases matched; ALL_PASSED=True"
+   },
+   "blockers": [],
+   "detail": null
+  },
+  {
+   "id": "K5",
+   "title": "offline verification under declared conditions",
+   "status": "PASS",
+   "evidence": {
+    "network_namespace_proof": "BLOCKED 101",
+    "offline_verdict": "PASS_INTEGRITY",
+    "online_verdict": "PASS_INTEGRITY",
+    "dependencies_installed": "none (stdlib only)"
+   },
+   "blockers": [],
+   "detail": null
+  },
+  {
+   "id": "K6",
+   "title": "42-second initial verdict meets threshold",
+   "status": "PASS",
+   "evidence": {
+    "benchmark": "benchmark-8.0.0.json",
+    "runs": 30,
+    "stats": {
+     "min": 0.1415,
+     "median": 0.162,
+     "p95": 0.1989,
+     "max": 0.2743,
+     "mean": 0.1682
+    },
+    "failure_count": 0,
+    "expected_verdict": "PASS_INTEGRITY",
+    "bound_to_zip": true,
+    "network_isolated": true
+   },
+   "blockers": [],
+   "detail": null
+  },
+  {
+   "id": "K7",
+   "title": "auditor documentation complete and consistent",
+   "status": "PASS",
+   "evidence": {
+    "required_files": 47,
+    "missing": [],
+    "dangling_doc_references": [],
+    "entry_docs_reference_current_release": "PASS"
+   },
+   "blockers": [],
+   "detail": null
+  },
+  {
+   "id": "K8",
+   "title": "all three sites link to the correct current kit",
+   "status": "PASS",
+   "evidence": {
+    "probe_at": "2026-10-11T03:29:17Z",
+    "required_checks": 27,
+    "failed": [],
+    "served_zip_sha256": {
+     "cainstudio.online": "07b66a4ea2660936d1ce3625c26ad5986b8ce18ed4bf6d6ff3a8f3881b4f1543",
+     "mcpgate.online": "07b66a4ea2660936d1ce3625c26ad5986b8ce18ed4bf6d6ff3a8f3881b4f1543",
+     "clawx.click": "07b66a4ea2660936d1ce3625c26ad5986b8ce18ed4bf6d6ff3a8f3881b4f1543"
+    }
+   },
+   "blockers": [],
+   "detail": null
+  },
+  {
+   "id": "K9",
+   "title": "safe to distribute; no secrets; no implementation source",
+   "status": "PASS",
+   "evidence": {
+    "secret_pattern_hits": [],
+    "python_files": [
+     "AI_REVIEW/make_review_fixtures.py",
+     "AI_REVIEW/validate_ai_review.py",
+     "BENCHMARKS/run_benchmark.py",
+     "CHALLENGE_42S.py",
+     "FIXTURES/make_fixtures.py",
+     "HUMAN_REVIEW/sign_review_record.py",
+     "PLATFORM_AUDIT/site_probe.py",
+     "TESTS/run_ai_review_suite.py",
+     "TESTS/run_fixture_suite.py",
+     "VERIFIER/cain42_verify.py"
+    ],
+    "non_allowlisted_code": [],
+    "archive_entries_safe": "PASS",
+    "note": "fixture/test seeds are derived from public strings and documented as never-trust"
+   },
+   "blockers": [],
+   "detail": null
+  },
+  {
+   "id": "K10",
+   "title": "limitations, unsupported claims and defects documented",
+   "status": "PASS",
+   "evidence": {
+    "claims": 13,
+    "claim_statuses": [
+     "CONTRADICTED",
+     "NOT_VERIFIED",
+     "PARTIALLY_SUPPORTED",
+     "PENDING_EXTERNAL_REVIEW",
+     "SUPPORTED_WITHIN_TESTED_SCOPE"
+    ],
+    "findings_register": "IRONCLAD_PROMPT8/15_FINDINGS_REGISTER.json",
+    "open_findings": [
+     "P8-001",
+     "P8-002",
+     "P8-003",
+     "P8-004",
+     "P8-005",
+     "P8-006",
+     "P8-007",
+     "P8-008",
+     "P8-009",
+     "P8-010",
+     "P8-011",
+     "P8-012",
+     "P8-013",
+     "P8-014",
+     "P8-015",
+     "P8-016"
+    ]
+   },
+   "blockers": [],
+   "detail": null
+  }
+ ],
+ "blockers": [],
+ "independent_reproduction": "NOT_INDEPENDENTLY_REPRODUCED",
+ "external_review": "PENDING_EXTERNAL_REVIEW",
+ "scope_note": "Kit readiness concerns the verification resource only. It does not and cannot change the CAIN-42 platform release status (see cain42_platform_release_status.json)."
+}

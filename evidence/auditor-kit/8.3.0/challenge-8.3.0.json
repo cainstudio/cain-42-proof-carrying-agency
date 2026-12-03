@@ -1,0 +1,70 @@
+{
+ "schema": "cain42.auditor_kit.challenge_42s.v1",
+ "run_at_utc": "2026-10-12T04:15:46Z",
+ "archive_sha256": "8cc8816f5835d522f565f1e803c5f14285e71f5e1a9e9ce444cad29522219819",
+ "release": {
+  "kit_name": "cain42-auditor-kit",
+  "kit_version": "8.3.0",
+  "source_commit": "79e860a74b0a7c8125847393f6334aede44adf8d",
+  "built_at_utc": "2026-10-12T04:10:31Z",
+  "signing_key_id": "cain42-auditor-kit-release-2026-10",
+  "signing_key_fingerprint_sha256": "d0f5f17ca2be05600042f4dd336b8e9a55f58ef14c83dc717f13bfb85e0afa20",
+  "trust_anchor_fingerprint_sha256": "d0f5f17ca2be05600042f4dd336b8e9a55f58ef14c83dc717f13bfb85e0afa20",
+  "running_verifier_sha256": "1e0a96f50cee33c7abb401f513d0a2dd6dfac6a0d6a7dcc80c9bb038b8276761"
+ },
+ "online": true,
+ "budget_seconds": 42.0,
+ "total_seconds": 17.731,
+ "verdict": "PASS_42S",
+ "stages": [
+  {
+   "stage": "1 initial evidence verdict",
+   "ok": true,
+   "seconds": 4.008,
+   "detail": {
+    "verdict": "PASS_INTEGRITY",
+    "counts": {
+     "PASS": 56,
+     "FAIL": 0,
+     "WARN": 0,
+     "SKIP": 0
+    },
+    "warnings": []
+   }
+  },
+  {
+   "stage": "2 extracted kit == verified bytes",
+   "ok": true,
+   "seconds": 0.043,
+   "detail": {
+    "files_checked": 211,
+    "mismatched": []
+   }
+  },
+  {
+   "stage": "3 adversarial verifier suite",
+   "ok": true,
+   "seconds": 8.585,
+   "detail": "51/51 fixtures matched; result checks {'result_matches_its_archive': True, 'replayed_result_rejected': True, 'edited_result_rejected': True}; ALL_PASSED=True"
+  },
+  {
+   "stage": "4 AI-review validator suite",
+   "ok": true,
+   "seconds": 3.968,
+   "detail": "23/23 review cases matched; ALL_PASSED=True"
+  },
+  {
+   "stage": "5 three-site release consistency",
+   "ok": true,
+   "seconds": 1.124,
+   "detail": {
+    "release_checks_failed": [],
+    "platform_findings": [
+     "ALL:hosting_independence = {'cainstudio.online': '45.76.60.231', 'mcpgate.online': '45.76.60.231', 'clawx.click': '45.76.60.231'}"
+    ]
+   }
+  }
+ ],
+ "establishes": "integrity/authenticity (relative to YOUR anchor), completeness, consistency and freshness of the release; verifier and AI-review validator behaviour on their adversarial sets; (online) three-site release consistency",
+ "does_not_establish": "truth of CAIN-42 security/consensus/enforcement claims; independent review; platform production readiness (platform status recorded in the package: {'production_ready': False, 'overall': 'RELEASE_GATE_BLOCKED', 'gates': {'GATE-1': 'PASSED_TESTED_SCOPE', 'GATE-2': 'BLOCKED', 'GATE-3': 'PASSED_TESTED_SCOPE', 'GATE-4': 'PASSED_TESTED_SCOPE', 'GATE-5': 'PASSED_TESTED_SCOPE', 'GATE-6': 'BLOCKED', 'GATE-7': 'PASSED_TESTED_SCOPE'}})"
+}

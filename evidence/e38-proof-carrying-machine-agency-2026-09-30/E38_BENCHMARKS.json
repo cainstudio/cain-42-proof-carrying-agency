@@ -1,0 +1,186 @@
+{
+ "labels": {
+  "performance": "ACTUAL TEST (this host, in-process)",
+  "scale": "ACTUAL TEST (in-process; network NOT TESTED)"
+ },
+ "performance": {
+  "action_proof_verify": {
+   "max_us": 107325,
+   "n": 400,
+   "p50_us": 14951,
+   "p95_us": 44436,
+   "p99_us": 63594
+  },
+  "coverage_calculation": {
+   "max_us": 2861,
+   "n": 400,
+   "p50_us": 50,
+   "p95_us": 90,
+   "p99_us": 2098
+  },
+  "cross_domain_translation": {
+   "max_us": 54255,
+   "n": 400,
+   "p50_us": 222,
+   "p95_us": 2456,
+   "p99_us": 11650
+  },
+  "governance_handshake": {
+   "max_us": 42451,
+   "n": 400,
+   "p50_us": 770,
+   "p95_us": 4722,
+   "p99_us": 13657
+  },
+  "proof_generation": {
+   "max_us": 15344,
+   "n": 400,
+   "p50_us": 175,
+   "p95_us": 2284,
+   "p99_us": 5482
+  },
+  "proof_resolution": {
+   "max_us": 18,
+   "n": 400,
+   "p50_us": 1,
+   "p95_us": 2,
+   "p99_us": 3
+  },
+  "proof_verification": {
+   "max_us": 10344,
+   "n": 400,
+   "p50_us": 217,
+   "p95_us": 2322,
+   "p99_us": 6390
+  },
+  "receipt_append": {
+   "max_us": 10524,
+   "n": 400,
+   "p50_us": 132,
+   "p95_us": 2163,
+   "p99_us": 7204
+  },
+  "receipt_verification": {
+   "max_us": 482,
+   "n": 1,
+   "p50_us": 482,
+   "p95_us": 482,
+   "p99_us": 482
+  },
+  "revocation_lookup": {
+   "max_us": 4155,
+   "n": 400,
+   "p50_us": 4,
+   "p95_us": 7,
+   "p99_us": 16
+  },
+  "signature": {
+   "max_us": 16537,
+   "n": 400,
+   "p50_us": 73,
+   "p95_us": 175,
+   "p99_us": 2257
+  }
+ },
+ "scale": {
+  "agents": [
+   {
+    "agents": 10,
+    "identity_proofs_per_s": 1181,
+    "label": "ACTUAL TEST (in-process; no network)",
+    "revocation_fanout_s": 0.013,
+    "revocation_latency_p50_ns": 608,
+    "revocation_latency_p95_ns": 4643,
+    "revocation_latency_p99_ns": 480128,
+    "revocations": 10,
+    "subscriber_domains": 10
+   },
+   {
+    "agents": 100,
+    "identity_proofs_per_s": 2425,
+    "label": "ACTUAL TEST (in-process; no network)",
+    "revocation_fanout_s": 0.136,
+    "revocation_latency_p50_ns": 374,
+    "revocation_latency_p95_ns": 985,
+    "revocation_latency_p99_ns": 187121,
+    "revocations": 100,
+    "subscriber_domains": 100
+   },
+   {
+    "agents": 1000,
+    "identity_proofs_per_s": 1594,
+    "label": "ACTUAL TEST (in-process; no network)",
+    "revocation_fanout_s": 1.852,
+    "revocation_latency_p50_ns": 495,
+    "revocation_latency_p95_ns": 1219,
+    "revocation_latency_p99_ns": 9697,
+    "revocations": 200,
+    "subscriber_domains": 1000
+   },
+   {
+    "agents": 10000,
+    "identity_proofs_per_s": 2259,
+    "label": "ACTUAL TEST (in-process; no network)",
+    "revocation_fanout_s": 0.616,
+    "revocation_latency_p50_ns": 414,
+    "revocation_latency_p95_ns": 976,
+    "revocation_latency_p99_ns": 2599,
+    "revocations": 200,
+    "subscriber_domains": 1000
+   },
+   {
+    "agents": 100000,
+    "identity_proofs_per_s": 3143,
+    "label": "ACTUAL TEST (in-process; no network)",
+    "revocation_fanout_s": 0.617,
+    "revocation_latency_p50_ns": 517,
+    "revocation_latency_p95_ns": 1120,
+    "revocation_latency_p99_ns": 1919,
+    "revocations": 200,
+    "subscriber_domains": 1000
+   }
+  ],
+  "network_overhead": "NOT TESTED (single process, no network)",
+  "proof_levels": [
+   {
+    "approx_storage_bytes": 635780,
+    "generate_s": 0.29,
+    "invalid": 0,
+    "label": "ACTUAL TEST",
+    "proofs": 1000,
+    "rss_mb": 49,
+    "verify_per_s": 2596,
+    "verify_s": 0.39
+   },
+   {
+    "approx_storage_bytes": 6357800,
+    "generate_s": 3.09,
+    "invalid": 0,
+    "label": "ACTUAL TEST",
+    "proofs": 10000,
+    "rss_mb": 63,
+    "verify_per_s": 1472,
+    "verify_s": 6.79
+   },
+   {
+    "approx_storage_bytes": 63578000,
+    "generate_s": 27.36,
+    "invalid": 0,
+    "label": "ACTUAL TEST",
+    "proofs": 100000,
+    "rss_mb": 214,
+    "verify_per_s": 2702,
+    "verify_s": 37.01
+   }
+  ],
+  "rss_mb_peak": 214,
+  "stream": {
+   "invalid": 0,
+   "label": "ACTUAL TEST (streamed; not stored)",
+   "proofs": 1000000,
+   "retained": false,
+   "seconds": 805.6,
+   "sign_and_verify_per_s": 1241
+  }
+ }
+}

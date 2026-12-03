@@ -1,0 +1,208 @@
+{
+ "checkpoint": {
+  "body": {
+   "at": 1017425,
+   "grants_authority": false,
+   "root": "5f1fd1a45aa86bbb2ae67701863f442ae192c35c0a97a3edb5e24d5fc6487643",
+   "size": 5
+  },
+  "hash": "9fc1de992079d93ecad67569194bfb23a92c862bb2adac4c89cb4ab3167ea3e3",
+  "pub": "Uy4v2jR/nzcd5K6qw9mHkhhHnkMf/MgIhxvRPtZ9ucY=",
+  "signature_b64": "8gy/cMMaLp5zzxHiSstwUFDYY689Qux9QS8Rp/urbTiqf8KavEQc9nwTGUEBbX5I7XEznMnDA/W/Y4JJlSz/Bw=="
+ },
+ "entries": [
+  {
+   "artifact_digest": "d81a90dbdb8a68ade5e5d92a996efd96335b2a98340a4607f9c241160bbf250b",
+   "bundle_digest": "UNKNOWN",
+   "claim_class": "ENFORCED",
+   "index": 0,
+   "proof_id": "ap_d81a90dbdb8a68ade5e5d92a",
+   "proof_type": "ACTION",
+   "revocation_state": "NOT_REVOKED",
+   "status": "SIGNED",
+   "timestamp": 1007825,
+   "verification_result": "VALID",
+   "version": "1.0"
+  },
+  {
+   "artifact_digest": "d613275fdaf8709b7725700f1ce31ed7c6a2d4a38557cdde7f037d876f22a298",
+   "bundle_digest": "UNKNOWN",
+   "claim_class": "ENFORCED",
+   "index": 1,
+   "proof_id": "ap_d613275fdaf8709b7725700f",
+   "proof_type": "ACTION",
+   "revocation_state": "NOT_REVOKED",
+   "status": "SIGNED",
+   "timestamp": 1010225,
+   "verification_result": "VALID",
+   "version": "1.0"
+  },
+  {
+   "artifact_digest": "a1f9054ffa85d96403457704c9d83b15759aaff6a2d32cd3478bc5cbce9d6583",
+   "bundle_digest": "UNKNOWN",
+   "claim_class": "ENFORCED",
+   "index": 2,
+   "proof_id": "ap_a1f9054ffa85d96403457704",
+   "proof_type": "ACTION",
+   "revocation_state": "NOT_REVOKED",
+   "status": "SIGNED",
+   "timestamp": 1012625,
+   "verification_result": "VALID",
+   "version": "1.0"
+  },
+  {
+   "artifact_digest": "255a6c1b7137e73ba3273af75a909d54647ae0a2616e85ed38fc5038a0792fd1",
+   "bundle_digest": "UNKNOWN",
+   "claim_class": "ENFORCED",
+   "index": 3,
+   "proof_id": "ap_255a6c1b7137e73ba3273af7",
+   "proof_type": "ACTION",
+   "revocation_state": "NOT_REVOKED",
+   "status": "SIGNED",
+   "timestamp": 1015025,
+   "verification_result": "VALID",
+   "version": "1.0"
+  },
+  {
+   "artifact_digest": "817ea8264006cb59711327bf08808a8e3b049aa367da3f903ce52385d1dab51d",
+   "bundle_digest": "UNKNOWN",
+   "claim_class": "ENFORCED",
+   "index": 4,
+   "proof_id": "ap_817ea8264006cb59711327bf",
+   "proof_type": "ACTION",
+   "revocation_state": "NOT_REVOKED",
+   "status": "SIGNED",
+   "timestamp": 1015425,
+   "verification_result": "VALID",
+   "version": "1.0"
+  }
+ ],
+ "inclusions": [
+  {
+   "entry": {
+    "artifact_digest": "d81a90dbdb8a68ade5e5d92a996efd96335b2a98340a4607f9c241160bbf250b",
+    "bundle_digest": "UNKNOWN",
+    "claim_class": "ENFORCED",
+    "index": 0,
+    "proof_id": "ap_d81a90dbdb8a68ade5e5d92a",
+    "proof_type": "ACTION",
+    "revocation_state": "NOT_REVOKED",
+    "status": "SIGNED",
+    "timestamp": 1007825,
+    "verification_result": "VALID",
+    "version": "1.0"
+   },
+   "index": 0,
+   "path": [
+    "df3ef9a5a6e2c85a640133232ba70fa4f5dcd5a86031386392f51604cb590b16",
+    "c46ff1818d67625d3194f5ef1d69e5420f468533d22ba2edd4c218fc84c5ef87",
+    "2c020a9ac679a9326ced602d0485add7b3a9e31fad2fde8b93489dbae5ff03f8"
+   ],
+   "root": "5f1fd1a45aa86bbb2ae67701863f442ae192c35c0a97a3edb5e24d5fc6487643",
+   "size": 5
+  },
+  {
+   "entry": {
+    "artifact_digest": "d613275fdaf8709b7725700f1ce31ed7c6a2d4a38557cdde7f037d876f22a298",
+    "bundle_digest": "UNKNOWN",
+    "claim_class": "ENFORCED",
+    "index": 1,
+    "proof_id": "ap_d613275fdaf8709b7725700f",
+    "proof_type": "ACTION",
+    "revocation_state": "NOT_REVOKED",
+    "status": "SIGNED",
+    "timestamp": 1010225,
+    "verification_result": "VALID",
+    "version": "1.0"
+   },
+   "index": 1,
+   "path": [
+    "f31d4cedb7aaff7118257de5a2867752aea4a8d6bbab513c849fec01d6746475",
+    "c46ff1818d67625d3194f5ef1d69e5420f468533d22ba2edd4c218fc84c5ef87",
+    "2c020a9ac679a9326ced602d0485add7b3a9e31fad2fde8b93489dbae5ff03f8"
+   ],
+   "root": "5f1fd1a45aa86bbb2ae67701863f442ae192c35c0a97a3edb5e24d5fc6487643",
+   "size": 5
+  },
+  {
+   "entry": {
+    "artifact_digest": "a1f9054ffa85d96403457704c9d83b15759aaff6a2d32cd3478bc5cbce9d6583",
+    "bundle_digest": "UNKNOWN",
+    "claim_class": "ENFORCED",
+    "index": 2,
+    "proof_id": "ap_a1f9054ffa85d96403457704",
+    "proof_type": "ACTION",
+    "revocation_state": "NOT_REVOKED",
+    "status": "SIGNED",
+    "timestamp": 1012625,
+    "verification_result": "VALID",
+    "version": "1.0"
+   },
+   "index": 2,
+   "path": [
+    "a796d50ad93c2ac7188ba1e0dfa86ee348554818f00b34e2f27a2503df314a66",
+    "82244225dd53f6f2f3ac7ce62f84e22d5108de8103891eed63ab245cc1f84a7a",
+    "2c020a9ac679a9326ced602d0485add7b3a9e31fad2fde8b93489dbae5ff03f8"
+   ],
+   "root": "5f1fd1a45aa86bbb2ae67701863f442ae192c35c0a97a3edb5e24d5fc6487643",
+   "size": 5
+  },
+  {
+   "entry": {
+    "artifact_digest": "255a6c1b7137e73ba3273af75a909d54647ae0a2616e85ed38fc5038a0792fd1",
+    "bundle_digest": "UNKNOWN",
+    "claim_class": "ENFORCED",
+    "index": 3,
+    "proof_id": "ap_255a6c1b7137e73ba3273af7",
+    "proof_type": "ACTION",
+    "revocation_state": "NOT_REVOKED",
+    "status": "SIGNED",
+    "timestamp": 1015025,
+    "verification_result": "VALID",
+    "version": "1.0"
+   },
+   "index": 3,
+   "path": [
+    "d9cf4fcc454647931929078eca272c661c31e37f5eed053f8a0708bd0c9d0e80",
+    "82244225dd53f6f2f3ac7ce62f84e22d5108de8103891eed63ab245cc1f84a7a",
+    "2c020a9ac679a9326ced602d0485add7b3a9e31fad2fde8b93489dbae5ff03f8"
+   ],
+   "root": "5f1fd1a45aa86bbb2ae67701863f442ae192c35c0a97a3edb5e24d5fc6487643",
+   "size": 5
+  },
+  {
+   "entry": {
+    "artifact_digest": "817ea8264006cb59711327bf08808a8e3b049aa367da3f903ce52385d1dab51d",
+    "bundle_digest": "UNKNOWN",
+    "claim_class": "ENFORCED",
+    "index": 4,
+    "proof_id": "ap_817ea8264006cb59711327bf",
+    "proof_type": "ACTION",
+    "revocation_state": "NOT_REVOKED",
+    "status": "SIGNED",
+    "timestamp": 1015425,
+    "verification_result": "VALID",
+    "version": "1.0"
+   },
+   "index": 4,
+   "path": [
+    "0a3a27b52e42d91a25a92d7262623ebe79d270b85f2b005e90de0000232f7548"
+   ],
+   "root": "5f1fd1a45aa86bbb2ae67701863f442ae192c35c0a97a3edb5e24d5fc6487643",
+   "size": 5
+  }
+ ],
+ "pub": "Uy4v2jR/nzcd5K6qw9mHkhhHnkMf/MgIhxvRPtZ9ucY=",
+ "public_fields": [
+  "proof_id",
+  "proof_type",
+  "version",
+  "timestamp",
+  "status",
+  "verification_result",
+  "claim_class",
+  "artifact_digest",
+  "bundle_digest",
+  "revocation_state"
+ ]
+}

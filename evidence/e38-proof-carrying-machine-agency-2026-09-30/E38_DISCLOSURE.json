@@ -1,0 +1,56 @@
+{
+ "hidden_fields": [
+  "agent_identity",
+  "authority_grant",
+  "execution_boundary",
+  "outcome",
+  "policy_digest"
+ ],
+ "package": {
+  "commitment": {
+   "body": {
+    "envelope": "d81a90dbdb8a68ade5e5d92a996efd96335b2a98340a4607f9c241160bbf250b",
+    "fields": [
+     "agent_identity",
+     "authority_grant",
+     "authorized",
+     "e8_commit",
+     "execution_boundary",
+     "outcome",
+     "policy_digest"
+    ],
+    "n": 7,
+    "root": "302460da77df07f1a0255dc69ca8131c7d43c09de55172d918fe6d943dc6cc36"
+   },
+   "pub": "CGjp+MONzUo2WUvvvaPE4Few2NwfxjBSdNjgFqqC6Qo=",
+   "signature_b64": "HbRTTbeYogZUnOQx24BehNAvYA8DWJxF70eqcGFMIlJt/Og7luBfMwZX4esY9+XwzlMXVKrkgksrdjdzTD6iBw=="
+  },
+  "disclosed": [
+   {
+    "field": "authorized",
+    "index": 2,
+    "path": [
+     "e29baa78afab86fa30e31a17eb54f1c85ec1071a89fc144f0499ddd4d922146d",
+     "fd94f80617aae17326b0a1108dbf33628051a6edfe84dc025607eaefe5c7cee7",
+     "ce0b1049cbfe08d1a5510fc914ed0da42dc065f9296d6c3bddc085ac1bea1fef"
+    ],
+    "salt": "8123aee5b041c977c1c4309c1d096a71",
+    "value": true
+   },
+   {
+    "field": "e8_commit",
+    "index": 3,
+    "path": [
+     "0b5c7a861d7775505d7b51a4531b96a475f26269e7c613bf038bb35f368ef98a",
+     "fd94f80617aae17326b0a1108dbf33628051a6edfe84dc025607eaefe5c7cee7",
+     "ce0b1049cbfe08d1a5510fc914ed0da42dc065f9296d6c3bddc085ac1bea1fef"
+    ],
+    "salt": "72cb46c6fff16eaf71177032e3426ceb",
+    "value": "f1806692f720d9b9e72f0e0d6cda7e2dbcf083d87dae26c5eea447a982155f40"
+   }
+  ]
+ },
+ "pub": "CGjp+MONzUo2WUvvvaPE4Few2NwfxjBSdNjgFqqC6Qo=",
+ "verify": [],
+ "zk": "NOT_IMPLEMENTED"
+}

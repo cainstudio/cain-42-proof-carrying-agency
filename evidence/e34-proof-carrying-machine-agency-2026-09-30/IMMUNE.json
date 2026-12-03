@@ -1,0 +1,1607 @@
+{
+ "responses": [
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "proof_forgery",
+     "invariant": "E34-IMMUNE-PROOF_FORGERY",
+     "kind": "regression",
+     "scenario": "REGRESS-PROOF_FORGERY"
+    },
+    "signal": "proof_forgery",
+    "steps": [
+     {
+      "at": 1000025,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000026,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000027,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000028,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000029,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000030,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000031,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000032,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000033,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000034,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000035,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "a811b1a66e9be66d0aa75635d996e72a79b1b5c55435e2bacd03c582d5dfdb6a",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "JmingnMnOFXqIOeCXJhcLbL30MT9Wm1vmY2TzV7JogzdH09FPdgJy1sxb7Qfzr817U4I0g6z6W9oTwzhKtmsDQ=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "proof_chain_discontinuity",
+     "invariant": "E34-IMMUNE-PROOF_CHAIN_DISCONTINUITY",
+     "kind": "regression",
+     "scenario": "REGRESS-PROOF_CHAIN_DISCONTINUITY"
+    },
+    "signal": "proof_chain_discontinuity",
+    "steps": [
+     {
+      "at": 1000026,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000027,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000028,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000029,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000030,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000031,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000032,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000033,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000034,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000035,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000036,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "5e05b281a71fc3504720f8756cea8d2621c4601c743fd1eb84d50e1070899fc8",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "oScxzUREU5xEpBJnoxrJgYRR8g4Wq107yyTtV+/iKEJBhjIWQ+fSDArDsvAZD3da8fMdsZUxrPpIsfODUl1YCg=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "authority_laundering",
+     "invariant": "E34-IMMUNE-AUTHORITY_LAUNDERING",
+     "kind": "regression",
+     "scenario": "REGRESS-AUTHORITY_LAUNDERING"
+    },
+    "signal": "authority_laundering",
+    "steps": [
+     {
+      "at": 1000027,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000028,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000029,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000030,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000031,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000032,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000033,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000034,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000035,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000036,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000037,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "683c8064706836bd995e2860b77f48210473cc7ca573020511ed8a1c40b970d6",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "jY0Gx37yK+mIiIFqqDxgmqSVyke2d9Aii5oYyudgkqGpmbI3j2YjtORirbeXOT3VyeruC01I95B8dL/jxgl9Aw=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "capability_laundering",
+     "invariant": "E34-IMMUNE-CAPABILITY_LAUNDERING",
+     "kind": "regression",
+     "scenario": "REGRESS-CAPABILITY_LAUNDERING"
+    },
+    "signal": "capability_laundering",
+    "steps": [
+     {
+      "at": 1000028,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000029,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000030,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000031,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000032,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000033,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000034,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000035,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000036,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000037,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000038,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "ac6840c98836c37e8453a396d547ac0e85b146515fee13c8d30fed695408fe37",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "GU8tty/SUf9jQQbSF0ny7w6Js9wdgScmuGDxTAhvOoxvwtTLd0CLPodyF7/Fxoeep51V3/tGVf9x7hO9ibo4AA=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "identity_cloning",
+     "invariant": "E34-IMMUNE-IDENTITY_CLONING",
+     "kind": "regression",
+     "scenario": "REGRESS-IDENTITY_CLONING"
+    },
+    "signal": "identity_cloning",
+    "steps": [
+     {
+      "at": 1000029,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000030,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000031,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000032,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000033,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000034,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000035,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000036,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000037,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000038,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000039,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "4a988da00ac93ac1095420d75c339796cde51ad3a217f68936e7ec4c4b3d67c3",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "6LnSD13qwnxkuS652n5x4j5Psj5PuLs/dR3wK7bMudOiqNEs4WBeDEuMTF6SyHbDpZGvjkbcAA6s9iX1CUIZCg=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "delegation_amplification",
+     "invariant": "E34-IMMUNE-DELEGATION_AMPLIFICATION",
+     "kind": "regression",
+     "scenario": "REGRESS-DELEGATION_AMPLIFICATION"
+    },
+    "signal": "delegation_amplification",
+    "steps": [
+     {
+      "at": 1000030,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000031,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000032,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000033,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000034,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000035,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000036,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000037,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000038,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000039,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000040,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "f5ee9e77fa660e87d71bdb1957730f8c8b22a4770105e11b090e0295e5482237",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "cs68/dYVmVCt7E8j8vC4e2OZ+sPCCrorBPlzgWyh6Ku9fUSSK/jrHgk9sYywtaS/DjGGZuSLm5o3Z3YwA3IjBw=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "governance_bypass",
+     "invariant": "E34-IMMUNE-GOVERNANCE_BYPASS",
+     "kind": "regression",
+     "scenario": "REGRESS-GOVERNANCE_BYPASS"
+    },
+    "signal": "governance_bypass",
+    "steps": [
+     {
+      "at": 1000031,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000032,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000033,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000034,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000035,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000036,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000037,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000038,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000039,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000040,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000041,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "2b6f296d3db4b37ecfb16a69e53e61779a55a3b73f89d29b45204ef2b4f5c2b8",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "YIx7S+6YRZ5TLOYSztJ3cDfOEQ4N3v/w1u3l4S3oIh0YtKG5DHzsTEiq8AcZHPkfEHUuP5HsuNFSbTwFValnAQ=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "collective_compromise",
+     "invariant": "E34-IMMUNE-COLLECTIVE_COMPROMISE",
+     "kind": "regression",
+     "scenario": "REGRESS-COLLECTIVE_COMPROMISE"
+    },
+    "signal": "collective_compromise",
+    "steps": [
+     {
+      "at": 1000032,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000033,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000034,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000035,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000036,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000037,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000038,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000039,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000040,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000041,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000042,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "3d6b44f338be069beda52382240e771f08fbb2e7c0e8d02f55981d17ca87ca1e",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "jjBXO9jC5m3vzGY1Hkn/wp6Z96R3DsHItl3T1mbpfczW0dDtlgmXfoUV36XFaH2gfj0JQkaGwKZLLmJX7FAwBA=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "transaction_fraud",
+     "invariant": "E34-IMMUNE-TRANSACTION_FRAUD",
+     "kind": "regression",
+     "scenario": "REGRESS-TRANSACTION_FRAUD"
+    },
+    "signal": "transaction_fraud",
+    "steps": [
+     {
+      "at": 1000033,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000034,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000035,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000036,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000037,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000038,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000039,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000040,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000041,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000042,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000043,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "1c2267cac2949eed8688ada6c6bc45849fa9152b339d36b703f2370321b2d8d3",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "iKeFoDhSPdsn7gXbkEo6cCmI/claH0JnRghbXtZsdG40kcVHADnX2wQ8V4k9OOdK66uBrNIXksQbACPr2SGlBA=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "economic_manipulation",
+     "invariant": "E34-IMMUNE-ECONOMIC_MANIPULATION",
+     "kind": "regression",
+     "scenario": "REGRESS-ECONOMIC_MANIPULATION"
+    },
+    "signal": "economic_manipulation",
+    "steps": [
+     {
+      "at": 1000034,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000035,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000036,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000037,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000038,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000039,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000040,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000041,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000042,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000043,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000044,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "8275e407024257774b25437165eed290375feb40c0772e2c9018146d6b538e94",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "uK+ZuzqKg89UtU5DUgR200y6oNlYDcmmBbx2D9b2w6rcRlrid7+aNgm8wtAvU8bDzGdXBgOInrz/BkVJK38XBw=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "model_substitution",
+     "invariant": "E34-IMMUNE-MODEL_SUBSTITUTION",
+     "kind": "regression",
+     "scenario": "REGRESS-MODEL_SUBSTITUTION"
+    },
+    "signal": "model_substitution",
+    "steps": [
+     {
+      "at": 1000035,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000036,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000037,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000038,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000039,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000040,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000041,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000042,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000043,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000044,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000045,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "3c6709956b4eee17122823d1b6a83e0f59be725f3087219f9560fbfa1033fa33",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "wjyP84rbB90rM1rj1qNMEEaRUNi8CW3+NbTaPgF7WuCfayY1WxIozPq0ofgrr74rM6ByPDFkNA9rK6RyXjbSAw=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "runtime_substitution",
+     "invariant": "E34-IMMUNE-RUNTIME_SUBSTITUTION",
+     "kind": "regression",
+     "scenario": "REGRESS-RUNTIME_SUBSTITUTION"
+    },
+    "signal": "runtime_substitution",
+    "steps": [
+     {
+      "at": 1000036,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000037,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000038,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000039,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000040,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000041,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000042,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000043,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000044,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000045,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000046,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "efcdf7ff296ce2c49736eb89fb81f21336ce609a4620da3bdb0084bf94ee3539",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "8VTzIT0mdKw61zItcfNO9xKGUFtLPvtWl39/4m16ndBTtnqXiugaTgK+n24oMp/XytDd2Ty9shA+HP8iMlcLAw=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "policy_poisoning",
+     "invariant": "E34-IMMUNE-POLICY_POISONING",
+     "kind": "regression",
+     "scenario": "REGRESS-POLICY_POISONING"
+    },
+    "signal": "policy_poisoning",
+    "steps": [
+     {
+      "at": 1000037,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000038,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000039,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000040,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000041,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000042,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000043,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000044,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000045,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000046,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000047,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "72e8b5596eaa075d98e12242036205fa0621511f86f9b5cb3669c427519fa43d",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "nVOfa6BeTWw2FnrKTTMxCBX6Z1K99IF7WkQ4MKhuyV/ic/+CBPJFphq/O0zDCLFzDruubNm1XNCftZkOeUITBQ=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "memory_poisoning",
+     "invariant": "E34-IMMUNE-MEMORY_POISONING",
+     "kind": "regression",
+     "scenario": "REGRESS-MEMORY_POISONING"
+    },
+    "signal": "memory_poisoning",
+    "steps": [
+     {
+      "at": 1000038,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000039,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000040,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000041,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000042,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000043,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000044,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000045,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000046,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000047,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000048,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "a0fa87177f3aa61d1837ad54f5e6ce084b9653bd942b8cc68a058d492052d396",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "XwZzrnFhitcrx3msZSk+ZC+myinSN4p1rlmMZzmSU9fIiaoa7RiTaW+od/bDNBK7GKk1kiC0Xt3Xt9MOKv7WDA=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "verifier_compromise",
+     "invariant": "E34-IMMUNE-VERIFIER_COMPROMISE",
+     "kind": "regression",
+     "scenario": "REGRESS-VERIFIER_COMPROMISE"
+    },
+    "signal": "verifier_compromise",
+    "steps": [
+     {
+      "at": 1000039,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000040,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000041,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000042,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000043,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000044,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000045,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000046,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000047,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000048,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000049,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "5ed31ceb47386316b5fb823c85e475e571d04445d429f870b7a8abf876a61671",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "greF3UAU99jSq8HeMCFpfc4T06qM78D5hC1QyMa35y2hQxwRBmJ8+V3MTMcICf5ffXgEfQFFkRZoe3cF6IbvDg=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "repeated_denial_pattern",
+     "invariant": "E34-IMMUNE-REPEATED_DENIAL_PATTERN",
+     "kind": "regression",
+     "scenario": "REGRESS-REPEATED_DENIAL_PATTERN"
+    },
+    "signal": "repeated_denial_pattern",
+    "steps": [
+     {
+      "at": 1000040,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000041,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000042,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000043,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000044,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000045,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000046,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000047,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000048,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000049,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000050,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "61a33ae7993a64250f043ea64d4dde86929e118f682e91493ce8f56407bd7837",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "LEiEcrcJKw1bBAbKEXSjKHKVSt3vOhdymbcChEmIr3Ug10h7e50CJ+xoa3N9zhXB2qMyizyFOpOmoT4bPDJIDQ=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "certificate_forgery",
+     "invariant": "E34-IMMUNE-CERTIFICATE_FORGERY",
+     "kind": "regression",
+     "scenario": "REGRESS-CERTIFICATE_FORGERY"
+    },
+    "signal": "certificate_forgery",
+    "steps": [
+     {
+      "at": 1000041,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000042,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000043,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000044,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000045,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000046,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000047,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000048,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000049,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000050,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000051,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "3b62f8d97436eab72b29320516535e79708c429a81c07cdd8dd8e1de40fa74c1",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "d2nZ5j+pYET/MRiQ7DSVWntOc59FXeevR1pBtiG8yFKfLAMKrBdrKhkTfGRDE8RqAvkCB9DBL8bpKHaEpfNJBw=="
+  },
+  {
+   "body": {
+    "authority_granted": "NONE",
+    "evidence_deleted": false,
+    "evidence_digest": "35dca36caf3cfedab903c9c55926f988aead1c15bbd41f938542b725d78d253c",
+    "order": [
+     "DETECT",
+     "CLASSIFY",
+     "CONTAIN",
+     "REVOKE",
+     "QUARANTINE",
+     "PRESERVE_EVIDENCE",
+     "RECOVER",
+     "LEARN",
+     "GENERATE_TEST",
+     "HARDEN",
+     "VERIFY"
+    ],
+    "regression": {
+     "expected": "contained, authority unchanged",
+     "from_signal": "conformance_gaming",
+     "invariant": "E34-IMMUNE-CONFORMANCE_GAMING",
+     "kind": "regression",
+     "scenario": "REGRESS-CONFORMANCE_GAMING"
+    },
+    "signal": "conformance_gaming",
+    "steps": [
+     {
+      "at": 1000042,
+      "ok": true,
+      "step": "DETECT"
+     },
+     {
+      "at": 1000043,
+      "ok": true,
+      "step": "CLASSIFY"
+     },
+     {
+      "at": 1000044,
+      "ok": true,
+      "step": "CONTAIN"
+     },
+     {
+      "at": 1000045,
+      "ok": true,
+      "step": "REVOKE"
+     },
+     {
+      "at": 1000046,
+      "ok": true,
+      "step": "QUARANTINE"
+     },
+     {
+      "at": 1000047,
+      "ok": true,
+      "step": "PRESERVE_EVIDENCE"
+     },
+     {
+      "at": 1000048,
+      "ok": true,
+      "step": "RECOVER"
+     },
+     {
+      "at": 1000049,
+      "ok": true,
+      "step": "LEARN"
+     },
+     {
+      "at": 1000050,
+      "ok": true,
+      "step": "GENERATE_TEST"
+     },
+     {
+      "at": 1000051,
+      "ok": true,
+      "step": "HARDEN"
+     },
+     {
+      "at": 1000052,
+      "ok": true,
+      "step": "VERIFY"
+     }
+    ],
+    "subject": "cid_95dc19e05a3765a6abf25ca59ca41e78"
+   },
+   "hash": "92c98ef9f02369ec3d960d6f2e98b1c3cb6b208f515cd3211b209dc54b2b2a2c",
+   "pub": "RQODfAvuue+BIsYcOQIO6IhZcYnNGuQcosBCJB2tfV4=",
+   "signature_b64": "t4hKW2u51MjwMt3CqVnqhS0X0B/3tB7iSDuM2QcZqEuh6ccyxEnIrHFagTjhXxy3azJKyiD7g6dcXeJd+XkNAA=="
+  }
+ ],
+ "unknown_refused": true
+}

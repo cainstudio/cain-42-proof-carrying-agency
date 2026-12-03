@@ -1,0 +1,47 @@
+{
+ "files": {
+  "ATTACK_MANIFEST.json": "535d83d7007061ffc7ad51ff49b305f326bb13ce9ff2783c890e6e844c477150",
+  "E31_PUBLIC_CLAIMS.json": "c2141de4ce982d402b314e676841b02617ddfcab5344e070ef3bc452bfc8cec4",
+  "END_TO_END.json": "3570d04c544f7894c7e1af0464b19dfd1039e73ea69af5168ea5d11d05bb607e",
+  "GOVERNANCE_OBJECTS.json": "a6fd7fd1a29ed4216b542f0df4dfc35dbffb14af664b3220d73f3fd6f1f5fa77",
+  "INVARIANTS.json": "2e491f258a4c95ebc823c9952e2ecada3c0799836784422410d2174c18212bdb",
+  "KNOWN_LIMITATIONS.json": "d95ac793d8bfc4550c0831656b249140d94554dcab5a18031964327e33d891ac",
+  "MALICIOUS_PROOFS.json": "e8b9e02124109c4698029c710d0c47cee6403eef091f0a0fc06b8761e37d1e1f",
+  "MUTATION_RESULTS.json": "e369e92d60ee2357e3d122a7948b80c9ff5d796c79b7b63ea43e93405b90ccc8",
+  "PROOF_EXAMPLES.json": "60982ee573f895fd95c4d7ee415da2f79854cb73356793b11f9bbb52005899c4",
+  "PROOF_EXPLORER.json": "7c7819ce69061749e9e9dd4bc26638a90b7316b646ace2cc8dfcc953b5b36b6d",
+  "REGISTERS.json": "20a4120c94a2e5b72a557d230514acc65d986bbbe01eadf6fdb72598759ee7c2",
+  "SCALE_RESULTS.json": "f5d109f534b07bee9a0208a14be1cdfa20fe7d411e7b677c544dc05a73a5fcd3",
+  "SCHEMAS.json": "ed7992d66968b7361b5e23b97e35ec7c2fdff898e270c0378e41a1c77a419bc0",
+  "SECURITY_RESULTS.json": "7e1a4bb47534f334bbee6e032f6c477df33a869a195f6f63ca5e62a19ee70fde",
+  "TEST_RESULTS.json": "f1108cfef942db3e6e3e60b0ca953310264619862570559179b04428bc1d983f",
+  "THREAT_MODEL.json": "6e1063dd3fa3a679f0e701bf929c99c857041aaafe966db5d46fbb71dad03da0",
+  "TRANSPARENCY_LOG.json": "8c293680bd3c01b119a5620c56ab36ab9dcad7c377ec889d68dc7d3e98273793",
+  "TRUST_ANCHORS.json": "265ff83f94c68da17ca1042d085b993107407ae2bef440f225e2320b1af204eb",
+  "TYPESCRIPT_SDK_RESULTS.json": "5fc84eb3336c8ce5edfe1f63a8910a032820f77e413cceba157067804ae5b38d",
+  "cain-verify.js.txt": "8ee5ad817a0ead83ddafeba68f55e98a2d090d842b0501bf8804a9f7c463bc0e",
+  "cain-verify.ts.txt": "c2ce7ab8f4f5a6a55d2d975bffde09109feebd98ab7cd39001d139f2d09ec3a3",
+  "verify_e31.py.txt": "b3c6994800e686e9564673d0d51546e48c05d68da847f6af51dd45e2a6127ea7"
+ },
+ "key_class": "EPHEMERAL",
+ "master": {
+  "bundle": "e31-universal-proof-of-governance-2026-09-30",
+  "commit": "e0060118a0eedc87370f5e8a7d8957b331f1ae24",
+  "generated_at": "2026-09-30T15:28:03Z",
+  "hashes_digest": "9bebb917e0b558634b7d854b4536c9cc66e6f517fab3788bb47ca9784f39c381",
+  "module_commitments": {
+   "cain45/l5/agency_fabric.py": "7bb2218e016b4cbf510f1b44fee2e931219516c9eb926b240cdc143e3c39a378",
+   "cain45/l5/autonomy_kernel.py": "937181073a859fbc473fcd80323dc6ac0b76337295fd51ab3616b27a514cbc88",
+   "cain45/l5/governance_proof.py": "3e7248000710d3a81b3d850eb2c80c7697bd639b7e89050f9b1c3537d633947a",
+   "cain45/l5/governance_proof_bench.py": "f29e1f4904ca0007360da809b7d6bf5415e9f62ab7c5229b0c29bed30a61b436",
+   "cain45/l5/governance_proof_evidence.py": "f1ae5c44a02bfde7ed26e852520b3be0622503214571b1f3f1ab1d84c7c38705",
+   "cain45/l5/identity_fabric.py": "7ccc85ea9fb222fb58ae63a91bdd1adde30939f3378bd1d79e74c1307366e8e2",
+   "cain45/l5/kernel.py": "e70cc8cd43d1a1f2a32f3aba7733298aea0cda19495676662091ec04d380b673",
+   "sdk/typescript/cain-verify.ts": "c2ce7ab8f4f5a6a55d2d975bffde09109feebd98ab7cd39001d139f2d09ec3a3",
+   "sdk/typescript/dist/cain-verify.js": "8ee5ad817a0ead83ddafeba68f55e98a2d090d842b0501bf8804a9f7c463bc0e"
+  }
+ },
+ "schema": "cain42.e31.signature.v1",
+ "signature_b64": "1+8L8R7CWCb6WUhzJVOECzLRv330K31GIkQtOSSeCuqqcUxrbnGPTZsYP+SE8eizLiQLyvTaKUHha4WNjKvKCQ==",
+ "signer_public_key_b64": "Qegk8Ln/RrEaH/8byABjOzO3hiqqj0XncIIeaxz4bUs="
+}

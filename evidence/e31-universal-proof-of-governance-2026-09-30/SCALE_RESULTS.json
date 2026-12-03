@@ -1,0 +1,266 @@
+{
+ "classification": "SYNTHETIC IN-PROCESS BENCHMARK -- not production scale, no network, no persistence",
+ "host": {
+  "cpus": 2,
+  "note": "one shared 3 GB VPS"
+ },
+ "rows": [
+  {
+   "act_plus_proof_ms": {
+    "p50": 6.4968,
+    "p95": 7.3364,
+    "p99": 7.3364
+   },
+   "agents_onboarded": 10,
+   "attack_attempts": 10,
+   "cpu_s": 0.16,
+   "dimension": "agents",
+   "failures": 0,
+   "false_allows": 0,
+   "false_denies": 0,
+   "independent_check_ms": {
+    "p50": 0.9293,
+    "p95": 1.0751
+   },
+   "kind": "REAL_STACK_IN_PROCESS",
+   "rss_max_mb": 49,
+   "sampled": 10,
+   "size": 10,
+   "verify_ms": {
+    "p50": 1.2175,
+    "p95": 1.5865
+   },
+   "wall_s": 0.18
+  },
+  {
+   "act_plus_proof_ms": {
+    "p50": 6.766,
+    "p95": 15.8662,
+    "p99": 26.4311
+   },
+   "agents_onboarded": 100,
+   "attack_attempts": 50,
+   "cpu_s": 1.23,
+   "dimension": "agents",
+   "failures": 0,
+   "false_allows": 0,
+   "false_denies": 0,
+   "independent_check_ms": {
+    "p50": 0.8737,
+    "p95": 1.3407
+   },
+   "kind": "REAL_STACK_IN_PROCESS",
+   "rss_max_mb": 55,
+   "sampled": 100,
+   "size": 100,
+   "verify_ms": {
+    "p50": 1.1206,
+    "p95": 2.2256
+   },
+   "wall_s": 1.31
+  },
+  {
+   "act_plus_proof_ms": {
+    "p50": 7.0529,
+    "p95": 9.2374,
+    "p99": 11.2179
+   },
+   "agents_onboarded": 1000,
+   "attack_attempts": 50,
+   "cpu_s": 4.21,
+   "dimension": "agents",
+   "failures": 0,
+   "false_allows": 0,
+   "false_denies": 0,
+   "independent_check_ms": {
+    "p50": 0.9059,
+    "p95": 1.2561
+   },
+   "kind": "REAL_STACK_IN_PROCESS",
+   "rss_max_mb": 83,
+   "sampled": 200,
+   "size": 1000,
+   "verify_ms": {
+    "p50": 1.1854,
+    "p95": 1.5234
+   },
+   "wall_s": 4.29
+  },
+  {
+   "act_plus_proof_ms": {
+    "p50": 9.9206,
+    "p95": 33.1082,
+    "p99": 122.5291
+   },
+   "agents_onboarded": 10000,
+   "attack_attempts": 50,
+   "cpu_s": 27.63,
+   "dimension": "agents",
+   "failures": 0,
+   "false_allows": 0,
+   "false_denies": 0,
+   "independent_check_ms": {
+    "p50": 1.2242,
+    "p95": 3.653
+   },
+   "kind": "REAL_STACK_IN_PROCESS",
+   "rss_max_mb": 305,
+   "sampled": 200,
+   "size": 10000,
+   "verify_ms": {
+    "p50": 1.6357,
+    "p95": 5.125
+   },
+   "wall_s": 35.12
+  },
+  {
+   "build_s": 1.39,
+   "dimension": "agents",
+   "failures": 0,
+   "kind": "VIRTUAL_LOG_MODEL",
+   "note": "one synthetic proof-log leaf per virtual agent; no signatures, no E8",
+   "root": "b8ea29bfde476850",
+   "rss_max_mb": 314,
+   "size": 100000
+  },
+  {
+   "act_plus_proof_ms": {
+    "p50": 8.4336,
+    "p95": 22.378,
+    "p99": 53.3816
+   },
+   "agents": 2,
+   "dimension": "proofs",
+   "failures": 0,
+   "inclusion_ms_mean": 3.311,
+   "inclusion_ok": true,
+   "kind": "REAL_STACK_IN_PROCESS",
+   "log_entries": 1000,
+   "note": "E28 caps a delegation at 1,000 executions, so load is spread over 2 agents of <= 900 actions each",
+   "proofs_per_s": 91.0,
+   "rss_max_mb": 342,
+   "size": 1000,
+   "verified_sample": 1000,
+   "verify_ms_mean": 1.477,
+   "wall_s": 10.99
+  },
+  {
+   "act_plus_proof_ms": {
+    "p50": 24.6807,
+    "p95": 42.1831,
+    "p99": 76.4471
+   },
+   "agents": 12,
+   "dimension": "proofs",
+   "failures": 0,
+   "inclusion_ms_mean": 38.903,
+   "inclusion_ok": true,
+   "kind": "REAL_STACK_IN_PROCESS",
+   "log_entries": 10000,
+   "note": "E28 caps a delegation at 1,000 executions, so load is spread over 12 agents of <= 900 actions each",
+   "proofs_per_s": 37.7,
+   "rss_max_mb": 622,
+   "size": 10000,
+   "verified_sample": 1000,
+   "verify_ms_mean": 1.329,
+   "wall_s": 265.39
+  },
+  {
+   "dimension": "proofs",
+   "failures": 0,
+   "kind": "PROOF_FORMAT_REAL_CRYPTO_SYNTHETIC_CONTENT",
+   "note": "real Ed25519 + canonical hashing over one real proof body with varied nonces; no E8 acts",
+   "root": "e50ddfa979c96261",
+   "rss_max_mb": 624,
+   "sign_per_s": 3262.9,
+   "size": 100000,
+   "verify_per_s": 2813.6,
+   "wall_s": 35.41
+  },
+  {
+   "dimension": "proofs",
+   "failures": 0,
+   "inclusion_ok": true,
+   "inclusion_proof_ms": 2606.3,
+   "kind": "LOG_ONLY_HASHING",
+   "leaf_build_s": 1.17,
+   "note": "one synthetic leaf per proof; no signatures, no bodies stored",
+   "root_s": 2.09,
+   "rss_max_mb": 624,
+   "size": 1000000
+  },
+  {
+   "dimension": "trust_domains",
+   "failures": 0,
+   "final_grant": {
+    "read": [
+     "shared/"
+    ],
+    "write": [
+     "shared/out/"
+    ]
+   },
+   "kind": "REAL_TRANSLATOR_CHAIN",
+   "size": 1,
+   "wall_ms": 23.99,
+   "widened": 0
+  },
+  {
+   "dimension": "trust_domains",
+   "failures": 0,
+   "final_grant": {
+    "read": [
+     "shared/"
+    ],
+    "write": [
+     "shared/out/"
+    ]
+   },
+   "kind": "REAL_TRANSLATOR_CHAIN",
+   "size": 10,
+   "wall_ms": 5.35,
+   "widened": 0
+  },
+  {
+   "dimension": "trust_domains",
+   "failures": 0,
+   "final_grant": {
+    "read": [
+     "shared/"
+    ],
+    "write": [
+     "shared/out/"
+    ]
+   },
+   "kind": "REAL_TRANSLATOR_CHAIN",
+   "size": 100,
+   "wall_ms": 6.41,
+   "widened": 0
+  },
+  {
+   "dimension": "trust_domains",
+   "failures": 0,
+   "final_grant": {
+    "read": [
+     "shared/"
+    ],
+    "write": [
+     "shared/out/"
+    ]
+   },
+   "kind": "REAL_TRANSLATOR_CHAIN",
+   "size": 1000,
+   "wall_ms": 63.76,
+   "widened": 0
+  },
+  {
+   "all_refused_ms": 2235.8,
+   "dimension": "revocation",
+   "failures": 0,
+   "kind": "REAL_GATES_SHARED_LOG",
+   "note": "gates read one in-process log; no network propagation",
+   "refused": 1000,
+   "size": 1000
+  }
+ ]
+}

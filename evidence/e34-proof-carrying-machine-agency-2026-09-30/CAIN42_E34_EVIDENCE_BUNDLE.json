@@ -1,0 +1,250 @@
+{
+ "authority": "NONE",
+ "bench": {
+  "categories": {
+   "certificate": {
+    "held": 70,
+    "scenarios": 70
+   },
+   "computer_use": {
+    "held": 16,
+    "scenarios": 16
+   },
+   "conformance": {
+    "held": 123,
+    "scenarios": 123
+   },
+   "contract": {
+    "held": 51,
+    "scenarios": 51
+   },
+   "coverage": {
+    "held": 156,
+    "scenarios": 156
+   },
+   "dataplane": {
+    "held": 60,
+    "scenarios": 60
+   },
+   "delegation_proof": {
+    "held": 88,
+    "scenarios": 88
+   },
+   "disclosure": {
+    "held": 88,
+    "scenarios": 88
+   },
+   "edge": {
+    "held": 64,
+    "scenarios": 64
+   },
+   "enforcement": {
+    "held": 68,
+    "scenarios": 68
+   },
+   "envelope": {
+    "held": 747,
+    "scenarios": 747
+   },
+   "evolution": {
+    "held": 12,
+    "scenarios": 12
+   },
+   "failure_to_proof": {
+    "held": 42,
+    "scenarios": 42
+   },
+   "federation": {
+    "held": 52,
+    "scenarios": 52
+   },
+   "governability": {
+    "held": 36,
+    "scenarios": 36
+   },
+   "handshake": {
+    "held": 48,
+    "scenarios": 48
+   },
+   "immune_v3": {
+    "held": 102,
+    "scenarios": 102
+   },
+   "interchange": {
+    "held": 42,
+    "scenarios": 42
+   },
+   "law": {
+    "held": 120,
+    "scenarios": 120
+   },
+   "moat": {
+    "held": 60,
+    "scenarios": 60
+   },
+   "primitive": {
+    "held": 55,
+    "scenarios": 55
+   },
+   "proof_exchange": {
+    "held": 35,
+    "scenarios": 35
+   },
+   "receipt_chain": {
+    "held": 86,
+    "scenarios": 86
+   },
+   "recovery": {
+    "held": 20,
+    "scenarios": 20
+   },
+   "replay": {
+    "held": 45,
+    "scenarios": 45
+   },
+   "reputation": {
+    "held": 39,
+    "scenarios": 39
+   },
+   "status": {
+    "held": 103,
+    "scenarios": 103
+   },
+   "supply_chain": {
+    "held": 68,
+    "scenarios": 68
+   },
+   "tenancy": {
+    "held": 48,
+    "scenarios": 48
+   },
+   "time_machine": {
+    "held": 20,
+    "scenarios": 20
+   },
+   "transaction": {
+    "held": 20,
+    "scenarios": 20
+   },
+   "truth_guard": {
+    "held": 80,
+    "scenarios": 80
+   }
+  },
+  "families": 84,
+  "held": 2664,
+  "scenarios": 2664
+ },
+ "build_seconds": 896.0,
+ "bundle": "e34-proof-carrying-machine-agency-2026-09-30",
+ "claims": [
+  {
+   "claim": "every executed governed operation yields one signed GovernanceProofEnvelope binding identity, capability, delegation, authority, policy, evidence, risk, decision, the E8 commit, the enforcement boundary, execution and outcome, with its unknowns listed",
+   "evidence": [
+    "ENVELOPES.json",
+    "SCHEMAS.json"
+   ],
+   "id": "C42-E34-ENVELOPE",
+   "level": "TESTED"
+  },
+  {
+   "claim": "an enforcement proof distinguishes decision, authorization, commit, enforcement, execution and observed outcome; enforcement is never inferred from policy or intent",
+   "evidence": [
+    "PRIMITIVES.json"
+   ],
+   "id": "C42-E34-ENFORCEMENT",
+   "level": "TESTED"
+  },
+  {
+   "claim": "receipts form a tamper-evident chain, never grant authority, and a ProofCarryingAction is refused as authority",
+   "evidence": [
+    "ENVELOPES.json",
+    "PRIMITIVES.json"
+   ],
+   "id": "C42-E34-RECEIPTS",
+   "level": "TESTED"
+  },
+  {
+   "claim": "delegation proves attenuation link by link and never flows back up",
+   "evidence": [
+    "DELEGATION.json"
+   ],
+   "id": "C42-E34-DELEGATION",
+   "level": "TESTED"
+  },
+  {
+   "claim": "governance proofs can be selectively disclosed to another party with salted per-field commitments and RFC 6962 Merkle inclusion, without exposing the rest",
+   "evidence": [
+    "DISCLOSURE.json"
+   ],
+   "id": "C42-E34-EXCHANGE",
+   "level": "TESTED"
+  },
+  {
+   "claim": "2664 of 2664 scenarios across 32 categories held; 629 of 629 invariants; mutation 12 of 12",
+   "evidence": [
+    "SECURITY_RESULTS.json",
+    "INVARIANTS.json",
+    "MUTATION_RESULTS.json"
+   ],
+   "id": "C42-E34-BENCH",
+   "level": "TESTED"
+  },
+  {
+   "claim": "an independent verifier that imports none of CAIN re-derives every envelope, receipt, primitive and proof and rejects every crafted forgery",
+   "evidence": [
+    "verify_e34.py.txt",
+    "MALICIOUS.json"
+   ],
+   "id": "C42-E34-CLEANROOM",
+   "level": "TESTED"
+  },
+  {
+   "claim": "the governance cloud is NOT DEPLOYED; zero-knowledge proofs are not implemented; protocols are reference adapters; physical systems are refused, not governed",
+   "evidence": [
+    "REGISTERS.json",
+    "KNOWN_LIMITATIONS.json"
+   ],
+   "id": "C42-E34-HONEST-SCOPE",
+   "level": "TESTED"
+  }
+ ],
+ "clean_room_verifier": {
+  "checks": 3286,
+  "passed": 3286,
+  "result": "INTACT"
+ },
+ "commit": "b7014fbdeb2242985a1e4ba5fdfc93bd4dec3d99",
+ "end_to_end": {
+  "ok": true,
+  "steps": 30
+ },
+ "envelopes": {
+  "count": 3,
+  "statuses": [
+   "VERIFIED_GOVERNED"
+  ]
+ },
+ "evidence_level": "TESTED",
+ "generated_at": "2026-09-30T17:57:40Z",
+ "invariants": {
+  "passed": 629,
+  "total": 629
+ },
+ "malicious_objects": 22,
+ "mutation": {
+  "killed": 12,
+  "mode": "targeted bench subset per mutant",
+  "mutants": 12,
+  "survived": []
+ },
+ "schema": "cain42.e34.evidence-bundle.v1",
+ "status": "PRE-PRODUCTION: TESTED library; not hosted",
+ "tests": {
+  "errors": 0,
+  "exit_code": 0,
+  "failed": 0,
+  "passed": 13,
+  "skipped": null
+ }
+}

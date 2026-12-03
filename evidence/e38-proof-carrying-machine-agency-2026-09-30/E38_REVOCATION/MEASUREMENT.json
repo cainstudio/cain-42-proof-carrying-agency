@@ -1,0 +1,17 @@
+{
+ "delayed_domain_acceptances_after_delivery": 0,
+ "delayed_domain_acceptances_before_delivery": 100,
+ "instantaneous_global_revocation": false,
+ "max_ns": 44655,
+ "n": 9900,
+ "post_revocation_acceptances": 100,
+ "post_revocation_denials": 500,
+ "prompt_domain_denials": 200,
+ "propagation_success": 10000,
+ "propagations": 10000,
+ "revocation_latency_p50_ns": 290,
+ "revocation_latency_p95_ns": 676,
+ "revocation_latency_p99_ns": 1259,
+ "scope": "in-process delivery to subscriber domains; no network",
+ "stale_authorization_attempts": 600
+}

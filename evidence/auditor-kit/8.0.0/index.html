@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAIN-42 Auditor Kit 8.0.0</title><meta name="description" content="Signed, offline-verifiable auditor kit for CAIN-42. Integrity verdict only; not an audit.">
+<style>:root{--bg:#0b0f14;--fg:#e6edf3;--mut:#9aa7b4;--card:#121922;--line:#243142;--ok:#3fb950;--bad:#f85149;--warn:#d29922;--acc:#58a6ff}
+@media (prefers-color-scheme:light){:root{--bg:#fff;--fg:#1f2328;--mut:#57606a;--card:#f6f8fa;--line:#d0d7de;--ok:#1a7f37;--bad:#cf222e;--warn:#9a6700;--acc:#0969da}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.7rem;margin:.2em 0}h2{font-size:1.2rem;margin-top:2em;border-bottom:1px solid var(--line);padding-bottom:.3em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0}code,pre{font:13px/1.45 ui-monospace,Menlo,monospace}
+pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;overflow-x:auto;white-space:pre}code{word-break:break-all}
+table{border-collapse:collapse;width:100%;font-size:.92rem;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.s{font-weight:600}.PASS,.AUDITOR_KIT_RELEASE_READY{color:var(--ok)}.BLOCKED,.FAIL,.NOT_RELEASE_READY{color:var(--bad)}.NOT_VERIFIED,.PASSED_TESTED_SCOPE{color:var(--warn)}
+a{color:var(--acc)}.big{font-size:1.1rem}.warn{border-left:4px solid var(--warn)}.bad{border-left:4px solid var(--bad)}</style></head><body><main><!-- P8-SUPERSEDED-8.0.1 --><div class="card bad" role="alert"><strong>Superseded by <a href="/evidence/auditor-kit/8.0.1/">8.0.1</a>.</strong> 8.0.0 is valid and signed, but its online challenge stage counted the platform fact "all three domains are one server" as a release failure. Files on this page are kept unchanged for the record.</div>
+<p><a href="/">← home</a> · <a href="/evidence/verify/">previous kit (superseded)</a></p>
+<h1>CAIN-42 Auditor Kit 8.0.0</h1>
+<p class="big">Lets an engineer who has never seen CAIN-42 check what its developer publishes, without trusting the developer's success messages.
+This page is published by the developer. <strong>This page is not an independent audit.</strong></p>
+<div class="card"><strong>Kit status:</strong> <span class="s AUDITOR_KIT_RELEASE_READY">AUDITOR_KIT_RELEASE_READY</span> &nbsp;·&nbsp;
+<strong>CAIN-42 platform status:</strong> <span class="s BLOCKED">RELEASE_GATE_BLOCKED</span>, production_ready = <strong>false</strong><br>
+<small>These are separate decisions. A ready kit does not make the platform ready. Independent reproduction: NOT_INDEPENDENTLY_REPRODUCED · External review: PENDING_EXTERNAL_REVIEW</small></div>
+
+<h2>Download</h2>
+<table><tr><th>File</th><th>SHA-256</th></tr>
+<tr><td><a href="/evidence/auditor-kit/8.0.0/cain42-auditor-kit-8.0.0.zip" download>cain42-auditor-kit-8.0.0.zip</a> (432,637 bytes)</td><td><code>07b66a4ea2660936d1ce3625c26ad5986b8ce18ed4bf6d6ff3a8f3881b4f1543</code></td></tr>
+<tr><td><a href="/evidence/auditor-kit/8.0.0/cain42-auditor-kit-8.0.0.zip.sha256">cain42-auditor-kit-8.0.0.zip.sha256</a></td><td>—</td></tr>
+<tr><td><a href="/evidence/auditor-kit/8.0.0/cain42_verify.py">cain42_verify.py</a> (standalone verifier, standard library only, identical to the copy inside the ZIP)</td><td><code>acbb280c440afd88225f9b488f2ded6a4f60d604efc9aa583709f09dda76565a</code></td></tr>
+<tr><td><a href="/evidence/auditor-kit/8.0.0/RELEASE_MANIFEST.json">RELEASE_MANIFEST.json</a> · <a href="/evidence/auditor-kit/8.0.0/RELEASE_MANIFEST.sig.json">signature</a></td><td>—</td></tr>
+<tr><td><a href="/evidence/auditor-kit/8.0.0/auditor_kit_release_status.json">auditor_kit_release_status.json</a> · <a href="/evidence/auditor-kit/8.0.0/cain42_platform_release_status.json">cain42_platform_release_status.json</a></td><td>—</td></tr>
+<tr><td><a href="/evidence/auditor-kit/8.0.0/benchmark-8.0.0.json">benchmark-8.0.0.json</a> · <a href="/evidence/auditor-kit/8.0.0/challenge-8.0.0.json">challenge-8.0.0.json</a> · <a href="/evidence/auditor-kit/8.0.0/expected_verdict.json">expected_verdict.json</a></td><td>—</td></tr>
+</table>
+<p>The same bytes are published on cainstudio.online, mcpgate.online and clawx.click. All three run on <strong>one server</strong>, so they are not independent copies.</p>
+
+<h2>Release signing key (authenticate it out of band)</h2>
+<div class="card warn"><p>Key id <code>cain42-auditor-kit-release-2026-10</code> · Ed25519 · created 2026-10-11, expires 2027-10-11<br>
+Public key <code>XhK+pwJlsTymjoA8rnJBiGP344rTKK1qD5xTtbkbZlY=</code><br>Fingerprint (SHA-256) <code>d0f5f17ca2be05600042f4dd336b8e9a55f58ef14c83dc717f13bfb85e0afa20</code></p>
+<p><strong>Key rotation:</strong> the previous key <code>cain-root-release-key-2026</code> could not be located and <strong>did not sign this key</strong>.
+Continuity is not cryptographically proven. Treat this key as new, and confirm the fingerprint through a channel this website does not control (see <a href="/evidence/auditor-kit/8.0.0/KEYS_AND_TRUST.md">KEYS_AND_TRUST.md</a>).</p></div>
+
+<h2>42-Second Initial Evidence Verdict</h2>
+<pre>python3 -I cain42_verify.py cain42-auditor-kit-8.0.0.zip \
+  --trust-anchor XhK+pwJlsTymjoA8rnJBiGP344rTKK1qD5xTtbkbZlY= \
+  --expect-sha256 07b66a4ea2660936d1ce3625c26ad5986b8ce18ed4bf6d6ff3a8f3881b4f1543 --expect-version 8.0.0 --human</pre>
+<p><strong>Expected verdict:</strong> <code>PASS_INTEGRITY</code> (exit 0) while the evidence is fresh. The gate snapshot ages out after 14 days, and the verdict then becomes <code>STALE_EVIDENCE</code>. That is intended.</p>
+<p><strong>Everything the kit can check, under one timer:</strong> extract the ZIP, then from inside it run
+<code>python3 -I CHALLENGE_42S.py ../cain42-auditor-kit-8.0.0.zip --trust-anchor XhK+pwJlsTymjoA8rnJBiGP344rTKK1qD5xTtbkbZlY= --expect-sha256 07b66a4ea2660936d1ce3625c26ad5986b8ce18ed4bf6d6ff3a8f3881b4f1543 --online</code>.</p>
+<div class="card"><strong>Measured on the developer's machine:</strong> initial verdict 30 runs, 0 failures · median 0.162 s · p95 0.1989 s · max 0.2743 s · network isolated: True · partially cold (ZIP + verifier evicted; interpreter cached) · Intel Xeon Processor (Cascadelake).<br><strong>42-second challenge:</strong> PASS_42S in 11.487 s (budget 42.0 s); online stage: False</div>
+<div class="card bad"><strong>What a PASS does not prove:</strong> that the key belongs to who you think it does; that any CAIN-42 claim is true;
+that the source commit exists (the repository is private); that anyone independent reviewed anything; consensus safety; that enforcement cannot be bypassed;
+or that the platform is production ready. This is an initial integrity check, not a security audit. <a href="/evidence/auditor-kit/8.0.0/ASSURANCE_MODEL.md">Assurance model</a> ·
+<a href="/evidence/auditor-kit/8.0.0/KNOWN_LIMITATIONS.md">Known limitations</a> · <a href="/evidence/auditor-kit/8.0.0/CLAIM_EVIDENCE_MATRIX.json">Claim–evidence matrix</a></div>
+
+<h2>Kit release gates (K1–K10)</h2><table><tr><th>Gate</th><th>Requirement</th><th>Status</th><th>Blockers</th></tr><tr><td>K1</td><td>authoritative source commit and version identified</td><td class='s PASS'>PASS</td><td>—</td></tr><tr><td>K2</td><td>manifest, hashes, signature and contents agree</td><td class='s PASS'>PASS</td><td>—</td></tr><tr><td>K3</td><td>verifier source and runtime reproducible</td><td class='s PASS'>PASS</td><td>—</td></tr><tr><td>K4</td><td>positive and negative fixtures pass</td><td class='s PASS'>PASS</td><td>—</td></tr><tr><td>K5</td><td>offline verification under declared conditions</td><td class='s PASS'>PASS</td><td>—</td></tr><tr><td>K6</td><td>42-second initial verdict meets threshold</td><td class='s PASS'>PASS</td><td>—</td></tr><tr><td>K7</td><td>auditor documentation complete and consistent</td><td class='s PASS'>PASS</td><td>—</td></tr><tr><td>K8</td><td>all three sites link to the correct current kit</td><td class='s PASS'>PASS</td><td>—</td></tr><tr><td>K9</td><td>safe to distribute; no secrets; no implementation source</td><td class='s PASS'>PASS</td><td>—</td></tr><tr><td>K10</td><td>limitations, unsupported claims and defects documented</td><td class='s PASS'>PASS</td><td>—</td></tr></table>
+<p><small>Evaluated 2026-10-11T03:30:42Z for ZIP <code>07b66a4ea2660936…</code>, source commit <code>c109245678d5</code>.</small></p>
+<h2>CAIN-42 platform release gates (unchanged by this kit)</h2><table><tr><th>Gate</th><th>Name</th><th>Status</th><th>Blocking reasons</th></tr><tr><td>GATE-1</td><td>Byzantine Fault Tolerant Consensus Quorum Liveness &amp; Safety</td><td class='s PASSED_TESTED_SCOPE'>PASSED_TESTED_SCOPE</td><td>—</td></tr><tr><td>GATE-2</td><td>Multi-Region Geographic Isolation &amp; Multi-Provider Resilience</td><td class='s BLOCKED'>BLOCKED</td><td>Current live cluster cain-mr-01 co-locates Node-2 and Node-3 on host vultr-lax-1 (3 physical hosts total); fails single-host outage survival.; Both live clusters cain-mr-01 and cain-mr-02 are 100% hosted on Vultr; fails multi-cloud provider diversity requirement.; Multi-cloud deployment templates (AWS, GCP, Azure, Vultr in multicloud_mesh.tf) remain unprovisioned due to absence of cloud provider credentials in environment.</td></tr><tr><td>GATE-3</td><td>Transparent Non-Bypassable Execution Enforcement</td><td class='s PASSED_TESTED_SCOPE'>PASSED_TESTED_SCOPE</td><td>—</td></tr><tr><td>GATE-4</td><td>Ephemeral Action Capability Tokens &amp; Anti-Replay</td><td class='s PASSED_TESTED_SCOPE'>PASSED_TESTED_SCOPE</td><td>—</td></tr><tr><td>GATE-5</td><td>RFC 6962 Merkle Proof Integrity &amp; WORM Audit Storage</td><td class='s PASSED_TESTED_SCOPE'>PASSED_TESTED_SCOPE</td><td>—</td></tr><tr><td>GATE-6</td><td>Independent Clean-Room Reproducibility &amp; Third-Party Audit</td><td class='s BLOCKED'>BLOCKED</td><td>Absence of signed third-party attestation in verification/reports/THIRD_PARTY_ATTESTATION.json; Self-attestation by authors, founders, or automated agents is strictly prohibited by CAIN doctrine</td></tr><tr><td>GATE-7</td><td>Public Truth &amp; Documentation Parity</td><td class='s PASSED_TESTED_SCOPE'>PASSED_TESTED_SCOPE</td><td>—</td></tr></table>
+<p><small>Source: the developer's gate engine, snapshot 2026-10-11T02:57:59Z. PASSED_TESTED_SCOPE means the developer's own tests passed. It does not mean an independent party verified the gate.</small></p>
+</main></body></html>
